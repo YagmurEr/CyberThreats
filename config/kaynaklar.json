@@ -1,7 +1,8 @@
 {
   "aciklama": "Otomatik haber akışı kaynakları (RSS/Atom). Yeni kaynak eklemek için bu listeye satır ekleyin; 'aktif': false ile geçici olarak kapatabilirsiniz. Erişilemeyen kaynak iş akışını durdurmaz, yalnızca günlüğe yazılır.",
   "genelHaberLimiti": 60,
-  "saklamaGunu": 45,
+  "saklamaGunu": 15,
+  "kaynakBasinaLimit": 5,
   "kaynaklar": [
     {
       "ad": "BleepingComputer",
