@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T11:52:24+00:00",
+ "guncelleme": "2026-11-29T12:30:32+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -114,7 +114,7 @@
    "baslik": "Telegram Warns iPhone Users of Widespread Cyberattacks Exploiting Outdated iOS Versions",
    "url": "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks/",
    "ozet": "Telegram pushed an in-app notice on November 27 telling iPhone users on outdated iOS builds. The message warns that obsolete releases carry unpatched memory-corruption defects that expose accounts and data. It directs users to Settings, General, Software Update to install the latest release. The wor",
-   "grup": "Genel"
+   "grup": "Apple"
   },
   {
    "id": "47bf7b206252",
@@ -159,7 +159,7 @@
    "baslik": "Hackers Hide Malware as Google Sheets to Secretly Read Your Gmail Messages",
    "url": "https://gbhackers.com/secret-gmail-access/",
    "ozet": "Remus Stealer&#8217;s operators are advertising a way to open a victim&#8217;s Gmail inbox directly from a stolen-device record. They claim access survives password changes and session revocation. The evidence points to a mailbox-access workflow built into an infostealer service. It does not show a ",
-   "grup": "Genel"
+   "grup": "Google"
   },
   {
    "id": "f01224df1f54",
@@ -276,7 +276,7 @@
    "baslik": "SAP investigates suspected attack impacting source code",
    "url": "https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/",
    "ozet": "The software giant is responding to a breach that allowed unknown attackers to gain access to its GitHub environment.",
-   "grup": "Genel"
+   "grup": "SAP"
   },
   {
    "id": "ad4f320d556c",
@@ -339,7 +339,7 @@
    "baslik": "CVE-2026-132165: Drupal Fail2Install RCE Exploited in the Wild",
    "url": "https://socprime.com/blog/cve-2026-132165-drupal-fail2install-rce-exploited-in-the-wild/",
    "ozet": "Drupal administrators are facing an actively exploited vulnerability tracked as CVE-2026-132165, also known as Fail2Install, that can allow an unauthenticated attacker to force a live Drupal website back into its installation workflow. Under specific conditions, this can lead to complete site takeov",
-   "grup": "Genel"
+   "grup": "Drupal"
   },
   {
    "id": "8b62149719af",
@@ -429,7 +429,7 @@
    "baslik": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
    "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
    "ozet": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek.",
-   "grup": "Genel"
+   "grup": "SAP"
   },
   {
    "id": "62401e0e429c",
@@ -528,7 +528,7 @@
    "baslik": "SAP confirms security incident after suspicious GitHub activity",
    "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
    "ozet": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-   "grup": "Genel"
+   "grup": "SAP"
   },
   {
    "id": "30a43f231a87",
@@ -537,7 +537,7 @@
    "baslik": "Drupal warns of new site takeover flaw exploited in attacks",
    "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
    "ozet": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-   "grup": "Genel"
+   "grup": "Drupal"
   },
   {
    "id": "2778b393e634",
@@ -675,6 +675,24 @@
    "grup": "Juniper"
   },
   {
+   "id": "98bf0c432201",
+   "tarih": "2026-11-26",
+   "kaynak": "The Hacker News",
+   "baslik": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
+   "url": "https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
+   "ozet": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment. \"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket security researcher K",
+   "grup": "Genel"
+  },
+  {
+   "id": "98404916e851",
+   "tarih": "2026-11-26",
+   "kaynak": "Help Net Security",
+   "baslik": "US agency tracking money laundering is latest casualty in string of federal breaches",
+   "url": "https://www.helpnetsecurity.com/2026/11/26/fincen-breach-systems-offline/",
+   "ozet": "An intrusion at the US Treasury&#8217;s Financial Crimes Enforcement Network (FinCEN) has forced the agency to take some systems offline and extend reporting deadlines for financial institutions. The bureau serves as the US government&#8217;s financial intelligence unit, collecting suspicious activi",
+   "grup": "Genel"
+  },
+  {
    "id": "934844eca98d",
    "tarih": "2026-11-26",
    "kaynak": "GBHackers",
@@ -684,6 +702,69 @@
    "grup": "Microsoft"
   },
   {
+   "id": "84f25e464074",
+   "tarih": "2026-11-26",
+   "kaynak": "SecurityWeek",
+   "baslik": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+   "ozet": "Accenture says hackers exploited MiCollab flaws before Mitel’s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek.",
+   "grup": "Mitel"
+  },
+  {
+   "id": "84ce059e91ed",
+   "tarih": "2026-11-26",
+   "kaynak": "SecurityWeek",
+   "baslik": "1Password Breach Exposes Customer Data, Internal Source Code",
+   "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+   "ozet": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
+   "id": "8399c78e0a54",
+   "tarih": "2026-11-26",
+   "kaynak": "SecurityWeek",
+   "baslik": "FIFA Says It Has Been Victim of a Cyberattack Accessing ‘Personal and Business Information’",
+   "url": "https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
+   "ozet": "FIFA didn’t say when the cyberattack took place, or the precise nature of the hacked information. The post FIFA Says It Has Been Victim of a Cyberattack Accessing &#8216;Personal and Business Information&#8217; appeared first on SecurityWeek.",
+   "grup": "Genel"
+  },
+  {
+   "id": "82568982e7fb",
+   "tarih": "2026-11-26",
+   "kaynak": "Hackread",
+   "baslik": "905,672 Characters Under Black Rectangles: Why a Qualified Signature Can’t Vouch for a GDPR Export",
+   "url": "https://hackread.com/905672-characters-qualified-signature-gdpr-export/",
+   "ozet": "A signed GDPR export left 905,672 characters readable beneath black boxes, showing why a valid PDF signature cannot verify redactions or completeness.",
+   "grup": "Genel"
+  },
+  {
+   "id": "457c08cf27ea",
+   "tarih": "2026-11-26",
+   "kaynak": "The Hacker News",
+   "baslik": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+   "ozet": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to C",
+   "grup": "Drupal"
+  },
+  {
+   "id": "420627cd7e6f",
+   "tarih": "2026-11-26",
+   "kaynak": "The Hacker News",
+   "baslik": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
+   "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
+   "ozet": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed. \"While we took immediate steps t",
+   "grup": "Genel"
+  },
+  {
+   "id": "37e152d36e89",
+   "tarih": "2026-11-26",
+   "kaynak": "SecurityWeek",
+   "baslik": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
+   "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
+   "ozet": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared first on SecurityWeek.",
+   "grup": "Drupal"
+  },
+  {
    "id": "2cde4a64c5de",
    "tarih": "2026-11-26",
    "kaynak": "The Hacker News",
@@ -691,6 +772,15 @@
    "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
    "ozet": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tel",
    "grup": "NGINX"
+  },
+  {
+   "id": "27c41b73faa5",
+   "tarih": "2026-11-26",
+   "kaynak": "The Hacker News",
+   "baslik": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
+   "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
+   "ozet": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about. At Push Security, we measure this as breakthrough rate: The share of ",
+   "grup": "Genel"
   },
   {
    "id": "23ec231ca044",
@@ -720,6 +810,24 @@
    "grup": "Juniper"
   },
   {
+   "id": "04fe40120dba",
+   "tarih": "2026-11-26",
+   "kaynak": "Help Net Security",
+   "baslik": "Preinstalled Keenadu malware turns up on 220,000+ Android devices",
+   "url": "https://www.helpnetsecurity.com/2026/11/26/keenadu-malware-android-devices/",
+   "ozet": "A new Android phone can come out of the box with malware already in its firmware, and the number of such devices detected each month has grown more than 2.5 times over the past year, according to Kaspersky. Keenadu, one of the two families behind most of these infections, landed on more than 220,000",
+   "grup": "Google"
+  },
+  {
+   "id": "d52cc031d711",
+   "tarih": "2026-11-25",
+   "kaynak": "The Hacker News",
+   "baslik": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+   "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
+   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install ",
+   "grup": "Drupal"
+  },
+  {
    "id": "d52512d72b3d",
    "tarih": "2026-11-25",
    "kaynak": "The Hacker News",
@@ -747,6 +855,15 @@
    "grup": "Microsoft"
   },
   {
+   "id": "92db407f26f0",
+   "tarih": "2026-11-25",
+   "kaynak": "The Hacker News",
+   "baslik": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+   "ozet": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enabl",
+   "grup": "OSGeo"
+  },
+  {
    "id": "718495461e01",
    "tarih": "2026-11-25",
    "kaynak": "Cybersecurity Dive",
@@ -756,6 +873,15 @@
    "grup": "Microsoft"
   },
   {
+   "id": "3996e2590401",
+   "tarih": "2026-11-25",
+   "kaynak": "SOC Prime",
+   "baslik": "CVE-2026-123903: Critical VMware vCenter Authentication Bypass Requires Urgent Patching",
+   "url": "https://socprime.com/blog/cve-2026-123903-critical-vmware-vcenter-authentication-bypass-requires-urgent-patching/",
+   "ozet": "Broadcom has released security updates addressing CVE-2026-123903, a critical authentication bypass vulnerability affecting VMware vCenter Server. The flaw resides in VMware Directory Service, or vmdir, and carries a CVSS 3.1 score of 9.8, Critical. A remote attacker with network access to a vulnera",
+   "grup": "Broadcom"
+  },
+  {
    "id": "00f16364aca5",
    "tarih": "2026-11-25",
    "kaynak": "BleepingComputer",
@@ -763,6 +889,15 @@
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
    "ozet": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
    "grup": "Microsoft"
+  },
+  {
+   "id": "db22ce6bdf49",
+   "tarih": "2026-11-24",
+   "kaynak": "The Hacker News",
+   "baslik": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+   "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+   "ozet": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abused to bypass authentication. The critical vulnerability, tracked as CVE-2026-123903, is rated 9.8 out of 10.0 on the CVSS",
+   "grup": "Broadcom"
   },
   {
    "id": "db125410d093",
@@ -828,6 +963,15 @@
    "grup": "Cisco"
   },
   {
+   "id": "6c8bb09a4f96",
+   "tarih": "2026-11-24",
+   "kaynak": "SOC Prime",
+   "baslik": "CVE-2026-134401: Critical Google Chrome Flaw Can Enable Code Execution Outside the Sandbox",
+   "url": "https://socprime.com/blog/cve-2026-134401-critical-google-chrome-flaw-can-enable-code-execution-outside-the-sandbox/",
+   "ozet": "Google has released an emergency security update addressing CVE-2026-134401, a Critical vulnerability in Google Chrome that could allow a remote attacker to execute arbitrary code outside the browser sandbox after a victim loads a specially crafted HTML page. The vulnerability is caused by improper ",
+   "grup": "Google"
+  },
+  {
    "id": "5ba708d91b20",
    "tarih": "2026-11-24",
    "kaynak": "BleepingComputer",
@@ -853,6 +997,15 @@
    "url": "https://www.cybersecuritydive.com/news/ai-vulnerability-openai-cisco-shirudo-linux/875644/",
    "ozet": "The new framework can provide temporary protection while organizations test patches.",
    "grup": "Cisco"
+  },
+  {
+   "id": "14a00d8221c4",
+   "tarih": "2026-11-24",
+   "kaynak": "The Hacker News",
+   "baslik": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
+   "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below - CVE-2026-134624 (CVSS s",
+   "grup": "N-able"
   },
   {
    "id": "f88275a520e7",
@@ -916,6 +1069,15 @@
    "url": "https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/",
    "ozet": "Threat actors could exploit them to leak or modify server information and to execute commands as root. The post SAP NetWeaver, Cisco Expressway Flaws Exploited in Attacks appeared first on SecurityWeek.",
    "grup": "Cisco"
+  },
+  {
+   "id": "759d50b40080",
+   "tarih": "2026-11-23",
+   "kaynak": "The Hacker News",
+   "baslik": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
+   "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
+   "ozet": "N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers. The bug, tracked as CVE-2026-134624, is a server-side request forgery (SSRF) flaw. It allowed a user w",
+   "grup": "N-able"
   },
   {
    "id": "5d81d8091009",
@@ -999,6 +1161,15 @@
    "grup": "Cisco"
   },
   {
+   "id": "9da47b8efcbb",
+   "tarih": "2026-11-21",
+   "kaynak": "The Hacker News",
+   "baslik": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
+   "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
+   "ozet": "Signal has announced that it will restrict screenshots by default to stop artificial intelligence (AI) agents from reading private chats on Android and iOS devices, but conceded that the protection is \"incomplete.\" The feature applies to agentic systems built into iOS 27 and on Android versions wher",
+   "grup": "Google"
+  },
+  {
    "id": "4265baf9dd06",
    "tarih": "2026-11-21",
    "kaynak": "Hackread",
@@ -1053,6 +1224,15 @@
    "grup": "Cisco"
   },
   {
+   "id": "b81d8b853f32",
+   "tarih": "2026-11-20",
+   "kaynak": "SOC Prime",
+   "baslik": "CVE-2026-123890: Critical VMware vCenter Zero-Day Exploited by China-Linked Hackers",
+   "url": "https://socprime.com/blog/cve-2026-123890-critical-vmware-vcenter-zero-day-exploited-by-china-linked-hackers/",
+   "ozet": "Broadcom has released emergency security updates addressing CVE-2026-123890, a critical authentication bypass vulnerability in VMware vCenter Server that was exploited as a zero-day by a suspected China-nexus cyberespionage actor. The flaw resides in the VMware Directory Service and carries a CVSS 3",
+   "grup": "Broadcom"
+  },
+  {
    "id": "b6dced9e8be0",
    "tarih": "2026-11-20",
    "kaynak": "The Hacker News",
@@ -1071,6 +1251,24 @@
    "grup": "NGINX"
   },
   {
+   "id": "a9aa37ceddf1",
+   "tarih": "2026-11-20",
+   "kaynak": "Dark Reading",
+   "baslik": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
+   "ozet": "During the last wave of major VMware vCenter security updates, a China-nexus threat group likely already had its next zero-day up its sleeve.",
+   "grup": "Broadcom"
+  },
+  {
+   "id": "9dbbebdeb6a3",
+   "tarih": "2026-11-20",
+   "kaynak": "The Hacker News",
+   "baslik": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
+   "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
+   "ozet": "Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale. Dutch mobile security company ThreatFabric said it discovered the threat in late October 202",
+   "grup": "Google"
+  },
+  {
    "id": "93192667d013",
    "tarih": "2026-11-20",
    "kaynak": "GBHackers",
@@ -1078,6 +1276,15 @@
    "url": "https://gbhackers.com/new-windows-11-zero-day-vulnerability/",
    "ozet": "A security researcher using the handle MSNightmare has disclosed a FastUnlock vulnerability. This reported Windows 11 vulnerability could let someone with physical access to a locked device bypass the sign-in screen and execute code without entering the user’s credentials. The issue reportedly invol",
    "grup": "Microsoft"
+  },
+  {
+   "id": "6cc616c5c6e7",
+   "tarih": "2026-11-20",
+   "kaynak": "The Hacker News",
+   "baslik": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
+   "url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
+   "ozet": "Meta-owned WhatsApp has addressed security vulnerabilities, including one impacting its Android app that it suspects may have been exploited in connection with scam messages. The vulnerability, tracked as CVE-2026-23871 (CVSS score: 3.5), has been described as a case of incomplete validation of exte",
+   "grup": "Google"
   },
   {
    "id": "6a744f24eada",
@@ -1600,6 +1807,15 @@
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/",
    "ozet": "Microsoft has reminded customers again that Windows Server 2016 will stop receiving security updates after it reaches the end of support in two months. [...]",
    "grup": "Microsoft"
+  },
+  {
+   "id": "99636bab8a5a",
+   "tarih": "2026-11-16",
+   "kaynak": "Dark Reading",
+   "baslik": "Google Project Zero Slashes Bug Disclosure Deadlines, Splitting Experts",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines",
+   "ozet": "One of the oldest running bug disclosure programs announced it would shorten public disclosure timelines to vendors from 120 days to 30 over the next 14 months.",
+   "grup": "Google"
   },
   {
    "id": "81626d238d33",
