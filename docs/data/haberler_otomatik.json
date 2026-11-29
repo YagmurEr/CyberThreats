@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T19:52:15+00:00",
+ "guncelleme": "2026-11-29T22:10:59+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -43,8 +43,7 @@
   },
   {
    "kaynak": "Hackread",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "SOC Prime",
