@@ -72,18 +72,37 @@ def main():
     ceviri_sayisi = 0
     for h in haberler:
         baslik = h.get("baslik", "")
-        if not baslik or baslik in onbellek:
-            if baslik in onbellek:
-                h["baslikTR"] = onbellek[baslik]
-            continue
-        try:
-            if SAGLAYICI == "deepl":
-                cevirisi = deepl_cevir(baslik, api_key)
-                h["baslikTR"] = cevirisi
-                onbellek[baslik] = cevirisi
-                ceviri_sayisi += 1
-        except Exception as e:
-            print(f"Çeviri hatası ({baslik[:40]}...): {e}", file=sys.stderr)
+        ozet = h.get("ozet", "")
+
+        # Başlık çevirisi
+        b_key = "b:" + baslik
+        if baslik:
+            if b_key in onbellek:
+                h["baslikTr"] = onbellek[b_key]
+            else:
+                try:
+                    if SAGLAYICI == "deepl":
+                        cevirisi = deepl_cevir(baslik, api_key)
+                        h["baslikTr"] = cevirisi
+                        onbellek[b_key] = cevirisi
+                        ceviri_sayisi += 1
+                except Exception as e:
+                    print(f"Çeviri hatası (başlık: {baslik[:40]}...): {e}", file=sys.stderr)
+
+        # Özet çevirisi
+        o_key = "o:" + ozet
+        if ozet:
+            if o_key in onbellek:
+                h["ozetTr"] = onbellek[o_key]
+            else:
+                try:
+                    if SAGLAYICI == "deepl":
+                        cevirisi = deepl_cevir(ozet, api_key)
+                        h["ozetTr"] = cevirisi
+                        onbellek[o_key] = cevirisi
+                        ceviri_sayisi += 1
+                except Exception as e:
+                    print(f"Çeviri hatası (özet: {ozet[:40]}...): {e}", file=sys.stderr)
 
     # Kaydet
     haber_dosya.write_text(json.dumps(haberler, ensure_ascii=False, indent=2), encoding="utf-8")
