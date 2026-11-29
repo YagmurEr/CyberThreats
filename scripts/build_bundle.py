@@ -74,6 +74,28 @@ def main():
         haberler = haberler_ham.get("haberler", [])
     else:
         haberler = haberler_ham
+
+    # Eski haberlerde kategori alanı yoksa fallback uygula
+    KATEGORI_KURALLAR = [
+        ("Fidye Yazılımı", ["ransomware", "fidye", "ransom", "lockbit", "blackcat", "clop"]),
+        ("Veri İhlali",    ["breach", "leak", "ihlal", "sızıntı", "data leak", "exposed", "data breach"]),
+        ("Zafiyet",        ["vulnerability", "cve-", "zero-day", "0-day", "exploit", "rce",
+                            "zafiyet", "patch", "security update", "critical flaw", "actively exploited"]),
+        ("Zararlı Yazılım",["malware", "trojan", "botnet", "backdoor", "infostealer", "spyware", "rootkit"]),
+        ("APT / Tehdit Aktörü", ["apt", "threat actor", "nation-state", "lazarus", "sandworm",
+                                  "fancy bear", "turla", "volt typhoon", "cyberespionage"]),
+        ("Kimlik Avı",     ["phishing", "oltalama", "kimlik avı"]),
+        ("DDoS",           ["ddos", "denial of service"]),
+        ("Regülasyon",     ["kvkk", "gdpr", "regulation", "compliance", "ceza"]),
+    ]
+    for h in haberler:
+        if not h.get("kategori"):
+            b = (h.get("baslik") or "").lower()
+            h["kategori"] = "Genel"
+            for kat, kelimeler in KATEGORI_KURALLAR:
+                if any(k in b for k in kelimeler):
+                    h["kategori"] = kat
+                    break
     haberler_manuel = yukle("haberler_manuel.json", [])
     if isinstance(haberler_manuel, dict):
         haberler_manuel = haberler_manuel.get("haberler", haberler_manuel.get("kayitlar", []))
@@ -174,7 +196,7 @@ def main():
     paket = {
         "uretim": bugun,
         "meta": meta,
-        "gruplar": gruplar,
+        "gruplar": [{"ad": g["ad"], "renk": g["renk"], "altBaslik": g.get("altBaslik", ""), "tip": g.get("tip", "")} for g in gruplar],
         "aylik": aylik_liste,
         "kayitlar": kayitlar,
         "aktif": aktif if isinstance(aktif, list) else aktif.get("kayitlar", []),

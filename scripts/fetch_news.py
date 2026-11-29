@@ -88,6 +88,40 @@ def grupla(baslik):
     return "Genel"
 
 
+# Haber kategori sınıflandırması — başlıktaki anahtar kelimelerle eşleştirme
+KATEGORI_KURALLAR = [
+    ("Fidye Yazılımı", ["ransomware", "fidye", "ransom", "lockbit", "blackcat", "clop",
+                        "akira", "play ransomware", "rhysida", "medusa ransomware"]),
+    ("Veri İhlali",    ["breach", "leak", "ihlal", "sızıntı", "data leak", "exposed",
+                        "stolen data", "data breach", "veri sızıntısı"]),
+    ("Zafiyet",        ["vulnerability", "cve-", "zero-day", "0-day", "exploit", "rce",
+                        "zafiyet", "patch", "security update", "güvenlik güncellemesi",
+                        "critical flaw", "security flaw", "actively exploited",
+                        "remote code execution", "privilege escalation"]),
+    ("Zararlı Yazılım",["malware", "trojan", "botnet", "backdoor", "infostealer",
+                        "spyware", "rootkit", "worm", "zararlı yazılım", "rat ",
+                        "stealer", "loader"]),
+    ("APT / Tehdit Aktörü", ["apt", "threat actor", "nation-state", "lazarus",
+                              "mustang panda", "sandworm", "fancy bear", "turla",
+                              "kimsuky", "charming kitten", "volt typhoon",
+                              "threat group", "cyberespionage", "espionage"]),
+    ("Kimlik Avı",     ["phishing", "oltalama", "kimlik avı", "social engineering",
+                        "credential harvesting", "smishing", "vishing"]),
+    ("DDoS",           ["ddos", "denial of service", "dos attack"]),
+    ("Regülasyon",     ["kvkk", "gdpr", "regulation", "compliance", "regülasyon",
+                        "ceza", "fine", "sanction"]),
+]
+
+
+def kategorize(baslik):
+    """Başlık metninden haber kategorisi belirler."""
+    b = baslik.lower()
+    for kat, kelimeler in KATEGORI_KURALLAR:
+        if any(k in b for k in kelimeler):
+            return kat
+    return "Genel"
+
+
 def main():
     yol = DATA / "haberler_otomatik.json"
     eski = json.loads(yol.read_text(encoding="utf-8")).get("haberler", []) if yol.exists() else []
@@ -100,6 +134,7 @@ def main():
             yeni = akis_oku(k)
             for h in yeni:
                 h["grup"] = grupla(h["baslik"])
+                h["kategori"] = kategorize(h["baslik"])
                 hepsi[h["id"]] = h
             durum.append({"kaynak": k["ad"], "durum": "ok", "adet": len(yeni)})
         except Exception as e:

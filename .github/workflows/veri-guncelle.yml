@@ -50,6 +50,11 @@ jobs:
         run: python scripts/ceviri.py
       # ───────────────────────────────────────────────────────────
 
+      - name: Surum ve EOL bilgisi
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '15 3 * * *'
+        continue-on-error: true
+        run: python scripts/fetch_surum.py
+
       - name: RSS beslemesi
         run: python scripts/build_rss.py
 

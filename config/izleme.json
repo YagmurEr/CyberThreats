@@ -18,7 +18,8 @@
         "forticlient",
         "fortiproxy",
         "fortibleed"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Check Point",
@@ -30,7 +31,8 @@
       "anahtarKelimeler": [
         "check point",
         "checkpoint"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "WordPress",
@@ -41,7 +43,8 @@
         "wordpress",
         "woocommerce",
         "elementor"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Cisco",
@@ -52,7 +55,8 @@
       ],
       "anahtarKelimeler": [
         "cisco"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Aruba",
@@ -66,7 +70,8 @@
       ],
       "ureticiler": [
         "HPE Aruba Networking"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Juniper",
@@ -80,7 +85,8 @@
       "anahtarKelimeler": [
         "juniper",
         "junos"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Huawei",
@@ -91,7 +97,8 @@
       ],
       "anahtarKelimeler": [
         "huawei"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "SonicWall",
@@ -106,7 +113,8 @@
         "sma100",
         "sma1000",
         "ssl-vpn"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Microsoft",
@@ -130,7 +138,8 @@
         "entra",
         "entra id",
         "azure ad"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Linux Kernel",
@@ -145,7 +154,8 @@
         "kernel uaf",
         "kernel rce",
         "CVE-2026-98432"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "F5",
@@ -159,7 +169,8 @@
         "big-ip",
         "big-iq",
         "bigip"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "NGINX",
@@ -172,7 +183,8 @@
       "anahtarKelimeler": [
         "nginx",
         "ngx_"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "PHP",
@@ -190,7 +202,8 @@
         "phpunit",
         "phpmyadmin",
         "thinkphp"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Google",
@@ -205,7 +218,8 @@
         "chrome",
         "android",
         "gcp"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Mitel",
@@ -218,7 +232,8 @@
         "mitel",
         "micollab",
         "mivoice"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Citrix",
@@ -232,7 +247,8 @@
         "netscaler",
         "xenapp",
         "xenserver"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Apache",
@@ -248,7 +264,8 @@
         "struts",
         "log4j",
         "httpd"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Ivanti",
@@ -262,7 +279,8 @@
         "pulse secure",
         "connect secure",
         "epmm"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Adobe",
@@ -276,7 +294,8 @@
         "acrobat",
         "coldfusion",
         "magento"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Apple",
@@ -291,7 +310,8 @@
         "ios",
         "safari",
         "webkit"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "MikroTik",
@@ -305,7 +325,8 @@
         "routeros",
         "routerboard",
         "winbox"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Drupal",
@@ -316,7 +337,8 @@
       ],
       "anahtarKelimeler": [
         "drupal"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "GitLab",
@@ -327,7 +349,8 @@
       ],
       "anahtarKelimeler": [
         "gitlab"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Broadcom",
@@ -343,7 +366,8 @@
         "esxi",
         "vcenter",
         "symantec"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "N-able",
@@ -356,7 +380,8 @@
         "n-able",
         "n-central",
         "take control"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "JFrog",
@@ -368,7 +393,8 @@
       "anahtarKelimeler": [
         "jfrog",
         "artifactory"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Danfoss",
@@ -381,7 +407,8 @@
         "danfoss",
         "ak-sm",
         "soğutma kontrolör"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Plex",
@@ -393,7 +420,8 @@
       "anahtarKelimeler": [
         "plex",
         "plex media server"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "OSGeo",
@@ -406,7 +434,8 @@
         "osgeo",
         "geoserver",
         "geotools"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Oracle",
@@ -419,7 +448,8 @@
         "oracle",
         "weblogic",
         "e-business suite"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Palo Alto Networks",
@@ -432,7 +462,8 @@
         "palo alto",
         "pan-os",
         "globalprotect"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Atlassian",
@@ -446,7 +477,8 @@
         "confluence",
         "jira",
         "bitbucket"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "SAP",
@@ -459,7 +491,8 @@
         "sap",
         "netweaver",
         "businessobjects"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "QNAP",
@@ -472,7 +505,8 @@
         "qnap",
         "qts",
         "nas"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Synacor",
@@ -484,7 +518,8 @@
       "anahtarKelimeler": [
         "synacor",
         "zimbra"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "D-Link",
@@ -497,7 +532,8 @@
         "d-link",
         "dlink",
         "dir-"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Zyxel",
@@ -508,7 +544,8 @@
       ],
       "anahtarKelimeler": [
         "zyxel"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "SolarWinds",
@@ -521,7 +558,8 @@
         "solarwinds",
         "orion",
         "serv-u"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Trend Micro",
@@ -534,7 +572,8 @@
         "trend micro",
         "apex one",
         "officescan"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Mozilla",
@@ -547,7 +586,8 @@
         "mozilla",
         "firefox",
         "thunderbird"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Roundcube",
@@ -558,7 +598,8 @@
       ],
       "anahtarKelimeler": [
         "roundcube"
-      ]
+      ],
+      "tip": "yazilim"
     },
     {
       "ad": "Samsung",
@@ -570,7 +611,8 @@
       "anahtarKelimeler": [
         "samsung",
         "exynos"
-      ]
+      ],
+      "tip": "donanim"
     },
     {
       "ad": "Qualcomm",
@@ -582,7 +624,8 @@
       "anahtarKelimeler": [
         "qualcomm",
         "snapdragon"
-      ]
+      ],
+      "tip": "donanim"
     }
   ]
 }
