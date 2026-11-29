@@ -6,7 +6,6 @@ ortam değişkenleriyle belirlenir:
 
   CEVIRI_SAGLAYICI = deepl | google | yok
   DEEPL_API_KEY    = ...
-  CEVIRI_GUN       = 2  (varsayılan: son 2 günün haberleri)
 
 Anahtar tanımlı değilse veya API hata verirse betik 0 ile çıkar;
 GitHub Actions akışı kesilmez (continue-on-error: true).
@@ -64,22 +63,25 @@ def main():
         print("haberler_otomatik.json bulunamadı, atlanıyor.")
         return
 
-    haberler = json.loads(haber_dosya.read_text(encoding="utf-8"))
-    if isinstance(haberler, dict):
-        haberler = haberler.get("haberler", [])
+    ham_veri = json.loads(haber_dosya.read_text(encoding="utf-8"))
+    if isinstance(ham_veri, dict):
+        tum_haberler = ham_veri.get("haberler", [])
+    else:
+        tum_haberler = ham_veri
+        ham_veri = {"haberler": tum_haberler}
 
     # Önbellek
     onbellek = {}
     if ONBELLEK.exists():
         onbellek = json.loads(ONBELLEK.read_text(encoding="utf-8"))
 
-    # Sadece son N günün haberlerini çevir
+    # Sadece son N günün haberlerini çevir (ama hepsini sakla)
     esik = (datetime.now(timezone.utc) - timedelta(days=CEVIRI_GUN)).strftime("%Y-%m-%d")
-    cevrilecek = [h for h in haberler if h.get("tarih", "") >= esik]
-    print(f"Son {CEVIRI_GUN} gün filtresi: {len(cevrilecek)} / {len(haberler)} haber çevrilecek")
+    haberler = [h for h in tum_haberler if h.get("tarih", "") >= esik]
+    print(f"Son {CEVIRI_GUN} gün filtresi: {len(haberler)} haber çevrilecek (toplam {len(tum_haberler)})")
 
     ceviri_sayisi = 0
-    for h in cevrilecek:
+    for h in haberler:
         baslik = h.get("baslik", "")
         ozet = h.get("ozet", "")
 
@@ -115,8 +117,9 @@ def main():
                 except Exception as e:
                     print(f"Çeviri hatası (özet: {ozet[:40]}...): {e}", file=sys.stderr)
 
-    # Kaydet — tüm haberleri yaz (çevrilmeyenler orijinal kalır)
-    haber_dosya.write_text(json.dumps(haberler, ensure_ascii=False, indent=2), encoding="utf-8")
+    # Kaydet (orijinal dict yapısını koru)
+    ham_veri["haberler"] = tum_haberler
+    haber_dosya.write_text(json.dumps(ham_veri, ensure_ascii=False, indent=1), encoding="utf-8")
     ONBELLEK.write_text(json.dumps(onbellek, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✓ {ceviri_sayisi} haber çevrildi, önbellekte {len(onbellek)} kayıt")
 
