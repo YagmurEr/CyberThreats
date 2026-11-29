@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T12:55:28+00:00",
+ "guncelleme": "2026-11-29T13:15:01+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -43,7 +43,8 @@
   },
   {
    "kaynak": "Hackread",
-   "durum": "hata"
+   "durum": "ok",
+   "adet": 10
   },
   {
    "kaynak": "SOC Prime",
@@ -218,7 +219,8 @@
    "baslik": "Fake Car Diagnostic Tools on GitHub Target Repair Shops with Malware",
    "url": "https://hackread.com/fake-car-diagnostic-tools-github-repair-shops-malware/",
    "ozet": "16 fake GitHub repositories were found using real automotive code and AI-written READMEs to lure technicians into installing malware that could steal automaker logins.",
-   "grup": "Genel"
+   "grup": "Genel",
+   "kategori": "Zararlı Yazılım"
   },
   {
    "id": "ca0dc6333c11",
@@ -542,7 +544,8 @@
    "baslik": "What Happens When You Mine Crypto in a Game Instead of Real Life?",
    "url": "https://hackread.com/what-happens-when-you-mine-crypto-in-game/",
    "ozet": "Learn how crypto mining games work, how they differ from real cryptocurrency mining, and what to know about rewards, withdrawals, costs and risks.",
-   "grup": "Genel"
+   "grup": "Genel",
+   "kategori": "Genel"
   },
   {
    "id": "3e6c0975b139",
@@ -667,7 +670,8 @@
    "baslik": "Facebook Ads for Fake Wallpapers Spread SYS010 Malware on Windows",
    "url": "https://hackread.com/facebook-ads-fake-wallpapers-sys010-malware-windows/",
    "ozet": "Fake animated wallpaper ads on Facebook are being used to spread malware that targets Meta business accounts, steals&#8230;",
-   "grup": "Microsoft"
+   "grup": "Microsoft",
+   "kategori": "Zararlı Yazılım"
   },
   {
    "id": "ecfd160b2eed",
@@ -676,7 +680,8 @@
    "baslik": "Hackers used Hugging Face’s AI site builder to create fake Microsoft login pages",
    "url": "https://hackread.com/hackers-hugging-face-ai-site-builder-fake-microsoft-login-pages/",
    "ozet": "Researchers found 42 phishing pages on Hugging Face Spaces, 29 built via its DeepSite AI app. The pages impersonated Microsoft, PayPal and 26 other brands.",
-   "grup": "Microsoft"
+   "grup": "Microsoft",
+   "kategori": "Genel"
   },
   {
    "id": "e51dcba7db60",
@@ -792,7 +797,8 @@
    "baslik": "905,672 Characters Under Black Rectangles: Why a Qualified Signature Can’t Vouch for a GDPR Export",
    "url": "https://hackread.com/905672-characters-qualified-signature-gdpr-export/",
    "ozet": "A signed GDPR export left 905,672 characters readable beneath black boxes, showing why a valid PDF signature cannot verify redactions or completeness.",
-   "grup": "Genel"
+   "grup": "Genel",
+   "kategori": "Regülasyon"
   },
   {
    "id": "457c08cf27ea",
