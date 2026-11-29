@@ -141,8 +141,21 @@ def main():
             print(f"UYARI: {k['ad']} okunamadı: {e}", file=sys.stderr)
             durum.append({"kaynak": k["ad"], "durum": "hata"})
 
-    esik = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=KAYNAK.get("saklamaGunu", 45))).date().isoformat()
+    esik = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=KAYNAK.get("saklamaGunu", 15))).date().isoformat()
     liste = sorted((h for h in hepsi.values() if h["tarih"] >= esik), key=lambda h: (h["tarih"], h["id"]), reverse=True)
+
+    # Kaynak başına limit (en yeni N haber)
+    kaynak_limiti = KAYNAK.get("kaynakBasinaLimit", 0)
+    if kaynak_limiti > 0:
+        kaynak_sayac = {}
+        limitli = []
+        for h in liste:
+            k = h.get("kaynak", "")
+            kaynak_sayac[k] = kaynak_sayac.get(k, 0) + 1
+            if kaynak_sayac[k] <= kaynak_limiti:
+                limitli.append(h)
+        liste = limitli
+
     genel, sonuc = 0, []
     for h in liste:
         if h["grup"] == "Genel":
