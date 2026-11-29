@@ -36,13 +36,13 @@ def deepl_cevir(metin, api_key):
         url = "https://api.deepl.com/v2/translate"
 
     veri = urllib.parse.urlencode({
-        "auth_key": api_key,
         "text": metin,
         "target_lang": "TR",
         "source_lang": "EN",
     }).encode()
 
     istek = urllib.request.Request(url, data=veri)
+    istek.add_header("Authorization", f"DeepL-Auth-Key {api_key}")
     with urllib.request.urlopen(istek, timeout=30) as yanit:
         d = json.loads(yanit.read())
     return d["translations"][0]["text"]
