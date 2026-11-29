@@ -1,0 +1,347 @@
+{
+ "guncelleme": "2026-11-25T18:36:27Z",
+ "aciklama": "CISA KEV kataloğu dışında kalan veya KEV'e geç eklenen; izlenen markalarda aktif istismar edilen, PoC yayımlanan ya da doğrulanmış kritik tedarik zinciri riski oluşturan zafiyetler.",
+ "kayitlar": [
+  {
+   "cveID": "CVE-2026-135202",
+   "marka": "WordPress",
+   "urun": "WP connect eklentileri (6 eklenti)",
+   "cvss": 9.8,
+   "durum": "kritik_yama",
+   "kevDurumu": "yok",
+   "ilkIstismar": null,
+   "kevTarih": null,
+   "kevBosluk": null,
+   "ozet": "WP connect tarafından yayımlanan altı WordPress eklentisinin etkilenen sürümlerinde yerleşik arka kapı bulunuyor. Eklentiler her istekte uzak komut-kontrol sunucusundan kod alıp çalıştırabiliyor; WordPress.org eklentileri kapattı ve yamalı sürüm bulunmuyor. Etkilenen eklentileri kaldırın ve tam kötü amaçlı yazılım taraması yapın.",
+   "kaynaklar": [
+    {
+     "ad": "Wordfence",
+     "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/2bda1d59-0524-40ee-9427-2d31470780f9?source=cve"
+    },
+    {
+     "ad": "CVE kaydı",
+     "url": "https://www.cve.org/CVERecord?id=CVE-2026-135202"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-85097",
+   "marka": "WordPress",
+   "urun": "Bricksforge Plugin",
+   "cvss": 10.0,
+   "durum": "aktif_istismar",
+   "kevDurumu": "yok",
+   "ilkIstismar": "2026-10-07",
+   "kevTarih": null,
+   "kevBosluk": null,
+   "ozet": "Bricksforge eklentisinde kimlik doğrulama gerektirmeyen uzaktan kod yürütme (RCE). PoC yayında, aktif istismar doğrulandı.",
+   "kaynaklar": [
+    {
+     "ad": "Patchstack",
+     "url": "https://patchstack.com/articles/critical-vulnerability-in-bricksforge-plugin/"
+    },
+    {
+     "ad": "The Hacker News",
+     "url": "https://thehackernews.com/2026/10/critical-bricksforge-wordpress-plugin.html"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-21902",
+   "marka": "Juniper",
+   "urun": "Junos OS Evolved (PTX serisi)",
+   "cvss": 9.8,
+   "durum": "poc_mevcut",
+   "kevDurumu": "yok",
+   "ilkIstismar": null,
+   "kevTarih": null,
+   "kevBosluk": null,
+   "ozet": "Junos OS Evolved PTX yönlendiricilerde kimlik doğrulamayı atlatan kritik zafiyet. watchTowr tarafından PoC yayımlandı.",
+   "kaynaklar": [
+    {
+     "ad": "watchTowr Labs",
+     "url": "https://labs.watchtowr.com/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "url": "https://www.securityweek.com/juniper-patches-critical-junos-os-evolved-vulnerability/"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-73749",
+   "marka": "Aruba",
+   "urun": "AOS-CX (HPE Aruba)",
+   "cvss": 9.8,
+   "durum": "kritik_yama",
+   "kevDurumu": "yok",
+   "ilkIstismar": null,
+   "kevTarih": null,
+   "kevBosluk": null,
+   "ozet": "HPE Aruba AOS-CX anahtarlarda uzaktan kimlik doğrulamayı atlatan kritik zafiyet. Henüz aktif istismar doğrulanmamış, ancak CVSS 9.8.",
+   "kaynaklar": [
+    {
+     "ad": "HPE Advisory",
+     "url": "https://support.hpe.com/"
+    },
+    {
+     "ad": "SecurityWeek",
+     "url": "https://www.securityweek.com/hpe-aruba-patches-critical-vulnerability-in-aos-cx/"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-93616",
+   "marka": "Check Point",
+   "urun": "Security Gateways",
+   "cvss": 9.8,
+   "durum": "kev_bosluk",
+   "kevDurumu": "var",
+   "ilkIstismar": "2026-07-23",
+   "kevTarih": "2026-09-22",
+   "kevBosluk": 61,
+   "ozet": "Check Point Security Gateway'lerde uzaktan kod yürütme. İlk istismar Temmuz 2026'da tespit edildi, KEV'e Eylül'de eklendi — 61 gün açık.",
+   "kaynaklar": [
+    {
+     "ad": "Check Point Advisory",
+     "url": "https://support.checkpoint.com/"
+    },
+    {
+     "ad": "CISA KEV",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-85102",
+   "marka": "Check Point",
+   "urun": "Security Gateways",
+   "cvss": 9.8,
+   "durum": "kev_bosluk",
+   "kevDurumu": "var",
+   "ilkIstismar": "2026-09-12",
+   "kevTarih": "2026-09-22",
+   "kevBosluk": 10,
+   "ozet": "Check Point Security Gateway'lerde kritik RCE. İstismar ile KEV kaydı arasında 10 günlük boşluk.",
+   "kaynaklar": [
+    {
+     "ad": "Check Point Advisory",
+     "url": "https://support.checkpoint.com/"
+    },
+    {
+     "ad": "CISA KEV",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-24858",
+   "marka": "Fortinet",
+   "urun": "FortiOS / FortiProxy",
+   "cvss": 9.8,
+   "durum": "kev_bosluk",
+   "kevDurumu": "var",
+   "ilkIstismar": "2026-01-22",
+   "kevTarih": "2026-01-28",
+   "kevBosluk": 6,
+   "ozet": "FortiOS ve FortiProxy'de kimlik doğrulamayı atlatan kritik zafiyet. Ocak 2026'da 6 günlük KEV boşluğu.",
+   "kaynaklar": [
+    {
+     "ad": "Fortinet PSIRT",
+     "url": "https://www.fortiguard.com/psirt"
+    },
+    {
+     "ad": "CISA KEV",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-104286",
+   "marka": "Fortinet",
+   "urun": "FortiManager",
+   "cvss": 9.8,
+   "durum": "kev_bosluk",
+   "kevDurumu": "var",
+   "ilkIstismar": "2026-09-25",
+   "kevTarih": "2026-10-01",
+   "kevBosluk": 6,
+   "ozet": "FortiManager'da yeni kritik RCE, Ekim başında KEV'e eklendi. Çin bağlantılı tehdit aktörleri tarafından istismar edildi.",
+   "kaynaklar": [
+    {
+     "ad": "Fortinet PSIRT",
+     "url": "https://www.fortiguard.com/psirt"
+    },
+    {
+     "ad": "Mandiant",
+     "url": "https://www.mandiant.com/"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-98432",
+   "marka": "Linux Kernel",
+   "urun": "Linux Kernel (IPv4/TCP)",
+   "cvss": 9.8,
+   "durum": "kritik_yama",
+   "kevDurumu": "yok",
+   "ilkIstismar": "2026-10-15",
+   "kevTarih": null,
+   "kevBosluk": null,
+   "ozet": "IPv4 TCP el sıkışma kodunda use-after-free; kimlik doğrulaması gerektirmeden ağ üzerinden tetiklenebilir. Linux 4.4 ve sonrası etkileniyor. Ubuntu, RHEL henüz yamalanmadı; Debian ve Oracle Linux yamalı. Anthropic laboratuvar ortamında root yetkili sömürü kodu ürettiğini bildirdi.",
+   "kaynaklar": [
+    "kernel.org",
+    "AlmaLinux",
+    "pwn.watch"
+   ]
+  },
+  {
+   "cveID": "CVE-2026-50751",
+   "marka": "Check Point",
+   "urun": "Quantum Gateway / CloudGuard",
+   "cvss": 9.3,
+   "durum": "kev_bosluk",
+   "kevDurumu": "var",
+   "ilkIstismar": "2026-05-07",
+   "kevTarih": "2026-06-08",
+   "kevBosluk": 32,
+   "ozet": "Check Point Quantum Gateway ve CloudGuard'da arbitrary file read zafiyeti. Mayıs'tan Haziran'a 32 günlük KEV boşluğu.",
+   "kaynaklar": [
+    {
+     "ad": "Check Point Advisory",
+     "url": "https://support.checkpoint.com/"
+    },
+    {
+     "ad": "CISA KEV",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-94127",
+   "marka": "F5",
+   "urun": "BIG-IP APM",
+   "cvss": 9.3,
+   "durum": "kev_bosluk",
+   "kevDurumu": "var",
+   "ilkIstismar": "2026-09-22",
+   "kevTarih": "2026-09-22",
+   "kevBosluk": 0,
+   "ozet": "F5 BIG-IP APM OAuth Yetkilendirme Sunucusunda heap tabanlı buffer overflow ile uzaktan kod yürütme. Zero-day olarak istismar edildi; CISA aynı gün KEV'e ekledi. Boşluk: 0 gün.",
+   "kaynaklar": [
+    {
+     "ad": "F5 Advisory",
+     "url": "https://my.f5.com/manage/s/article/K000150534"
+    },
+    {
+     "ad": "CISA KEV",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "ad": "The Hacker News",
+     "url": "https://thehackernews.com/2026/09/f5-big-ip-zero-day-exploited.html"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-109618",
+   "marka": "PHP",
+   "urun": "PHP Core (5.4 – 8.5)",
+   "cvss": 9.2,
+   "durum": "aktif_istismar",
+   "kevDurumu": "yok",
+   "ilkIstismar": "2026-10-21",
+   "kevTarih": null,
+   "kevBosluk": null,
+   "ozet": "PHP2Shell: PHP çekirdeğinde out-of-memory hatası üzerinden uzaktan kod yürütme (RCE). PHP 5.4'ten 8.5'e kadar tüm sürümler etkileniyor. 21 Ekim 2026'da yama yayınlandı, aynı gün aktif istismar tespit edildi.",
+   "kaynaklar": [
+    {
+     "ad": "watchTowr Labs",
+     "url": "https://labs.watchtowr.com/"
+    },
+    {
+     "ad": "The Hacker News",
+     "url": "https://thehackernews.com/2026/10/php2shell-critical-php-rce.html"
+    },
+    {
+     "ad": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/php2shell-rce-vulnerability-exploited-in-the-wild/"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-109619",
+   "marka": "PHP",
+   "urun": "PHP Core (5.4 – 8.5)",
+   "cvss": 9.2,
+   "durum": "aktif_istismar",
+   "kevDurumu": "yok",
+   "ilkIstismar": "2026-10-21",
+   "kevTarih": null,
+   "kevBosluk": null,
+   "ozet": "PHP2Shell: PHP oturum yükleme ilerleme mekanizmasında kritik RCE zafiyeti. CVE-2026-109618 ile birlikte istismar ediliyor. Yamalı sürümler: 8.5.12, 8.4.27, 8.3.36, 8.2.35.",
+   "kaynaklar": [
+    {
+     "ad": "watchTowr Labs",
+     "url": "https://labs.watchtowr.com/"
+    },
+    {
+     "ad": "Patchstack",
+     "url": "https://patchstack.com/articles/php2shell-critical-php-vulnerability/"
+    },
+    {
+     "ad": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/php2shell-rce-vulnerability-exploited-in-the-wild/"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-42945",
+   "marka": "NGINX",
+   "urun": "NGINX Core (ngx_http_rewrite_module)",
+   "cvss": 9.2,
+   "durum": "aktif_istismar",
+   "kevDurumu": "yok",
+   "ilkIstismar": "2026-05-15",
+   "kevTarih": null,
+   "kevBosluk": null,
+   "ozet": "NGINX Rift: ngx_http_rewrite_module'de heap buffer overflow ile uzaktan kod yürütme. Mayıs 2026'da yamalandı ancak hâlâ CISA KEV kataloğuna eklenmedi. Aktif istismar doğrulandı.",
+   "kaynaklar": [
+    {
+     "ad": "SecurityWeek",
+     "url": "https://www.securityweek.com/nginx-vulnerability-exploited-in-the-wild/"
+    },
+    {
+     "ad": "The Hacker News",
+     "url": "https://thehackernews.com/2026/05/nginx-rift-heap-buffer-overflow.html"
+    },
+    {
+     "ad": "Help Net Security",
+     "url": "https://www.helpnetsecurity.com/2026/05/nginx-rift-cve-2026-42945/"
+    }
+   ]
+  },
+  {
+   "cveID": "CVE-2026-35616",
+   "marka": "Fortinet",
+   "urun": "FortiManager",
+   "cvss": 9.1,
+   "durum": "kev_bosluk",
+   "kevDurumu": "var",
+   "ilkIstismar": "2026-03-31",
+   "kevTarih": "2026-04-06",
+   "kevBosluk": 6,
+   "ozet": "FortiManager'da uzaktan kod yürütme. Mart sonunda istismar tespit, Nisan başında KEV'e eklendi — 6 gün.",
+   "kaynaklar": [
+    {
+     "ad": "Fortinet PSIRT",
+     "url": "https://www.fortiguard.com/psirt"
+    },
+    {
+     "ad": "CISA KEV",
+     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  }
+ ]
+}

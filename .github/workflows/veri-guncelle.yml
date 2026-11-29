@@ -1,0 +1,73 @@
+name: Veri güncelle
+
+on:
+  schedule:
+    - cron: "15 3 * * *"
+    - cron: "15 9,15,21 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: veri-guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: true
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Son degisiklikleri al
+        run: git pull --rebase
+
+      - name: Bagimliliklari kur
+        run: pip install defusedxml
+
+      - name: KEV + EPSS + CVSS
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '15 3 * * *'
+        run: python scripts/fetch_kev.py
+
+      - name: Haber akislari
+        run: python scripts/fetch_news.py
+
+      # ── Çeviri ─────────────────────────────────────────────────
+      # Yalnızca önbellekte olmayan haberleri çevirir. Anahtar tanımlı
+      # değilse veya API hata verirse betik 0 ile çıkar; akış kesilmez.
+      - name: Haberleri Turkceye cevir
+        env:
+          CEVIRI_SAGLAYICI: deepl
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+        continue-on-error: true
+        run: python scripts/ceviri.py
+      # ───────────────────────────────────────────────────────────
+
+      - name: RSS beslemesi
+        run: python scripts/build_rss.py
+
+      # ── Birleşik veri paketi ───────────────────────────────────
+      # Parçalı JSON dosyalarını tek sibergundem-data.json'a birleştirir.
+      # Sayfa (sibergundem.eclipta.tr) bu dosyayı GitHub Pages'ten çeker.
+      - name: Birlesik veri paketi
+        run: python scripts/build_bundle.py
+      # ───────────────────────────────────────────────────────────
+
+      - name: Degisiklikleri isle
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data docs/rss.xml
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok."
+          else
+            git commit -m "Veri guncellemesi $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi

@@ -1,0 +1,588 @@
+{
+  "aciklama": "İzlenen markalar. Sıra önemlidir: bir KEV kaydı ilk eşleşen gruba atanır. 'ureticiler' KEV vendorProject alanıyla birebir eşleşir; 'metin' ise üretici+ürün+zafiyet adında büyük/küçük harf duyarsız arama yapar. 'anahtarKelimeler' haber başlıklarını gruplamak için kullanılır. ÖNEMLİ: Buradaki gruplar KÜRATÖRLÜ gruplardır — renk, Türkçe alt başlık ve haber eşleştirmesi alırlar. Hiçbir gruba uymayan kayıt fetch_kev.py tarafından kendi üretici adıyla gruplanır, grup null kalmaz. Böylece katalog kapsamı %100'dür.",
+  "gruplar": [
+    {
+      "ad": "Fortinet",
+      "renk": "#0E3049",
+      "altBaslik": "FortiGate / FortiOS ve diğer Fortinet ürünleri",
+      "ureticiler": [
+        "Fortinet"
+      ],
+      "anahtarKelimeler": [
+        "fortinet",
+        "fortigate",
+        "fortios",
+        "fortimail",
+        "fortiweb",
+        "fortimanager",
+        "forticlient",
+        "fortiproxy",
+        "fortibleed"
+      ]
+    },
+    {
+      "ad": "Check Point",
+      "renk": "#00B4D8",
+      "altBaslik": "Quantum / Security Gateway ve yönetim ürünleri",
+      "ureticiler": [
+        "Check Point"
+      ],
+      "anahtarKelimeler": [
+        "check point",
+        "checkpoint"
+      ]
+    },
+    {
+      "ad": "WordPress",
+      "renk": "#E8863A",
+      "altBaslik": "WordPress çekirdeği ve eklentileri",
+      "metin": "wordpress",
+      "anahtarKelimeler": [
+        "wordpress",
+        "woocommerce",
+        "elementor"
+      ]
+    },
+    {
+      "ad": "Cisco",
+      "renk": "#1F6FB2",
+      "altBaslik": "IOS / ASA-FTD, ISE, SD-WAN, e-posta ağ geçidi",
+      "ureticiler": [
+        "Cisco"
+      ],
+      "anahtarKelimeler": [
+        "cisco"
+      ]
+    },
+    {
+      "ad": "Aruba",
+      "renk": "#7C5CBF",
+      "altBaslik": "HPE Aruba Networking (AOS-CX, ArubaOS)",
+      "metin": "aruba",
+      "anahtarKelimeler": [
+        "aruba",
+        "aos-cx",
+        "arubaos"
+      ],
+      "ureticiler": [
+        "HPE Aruba Networking"
+      ]
+    },
+    {
+      "ad": "Juniper",
+      "renk": "#2E9E6B",
+      "altBaslik": "Junos OS, SRX / EX / PTX serileri",
+      "ureticiler": [
+        "Juniper",
+        "Juniper Networks",
+        "Hewlett Packard Enterprise (HPE)"
+      ],
+      "anahtarKelimeler": [
+        "juniper",
+        "junos"
+      ]
+    },
+    {
+      "ad": "Huawei",
+      "renk": "#A0522D",
+      "altBaslik": "Kurumsal ağ ve güvenlik ürünleri",
+      "ureticiler": [
+        "Huawei"
+      ],
+      "anahtarKelimeler": [
+        "huawei"
+      ]
+    },
+    {
+      "ad": "SonicWall",
+      "renk": "#D64933",
+      "altBaslik": "SonicOS, SMA ve SSL-VPN cihazları",
+      "ureticiler": [
+        "SonicWall"
+      ],
+      "anahtarKelimeler": [
+        "sonicwall",
+        "sonicos",
+        "sma100",
+        "sma1000",
+        "ssl-vpn"
+      ]
+    },
+    {
+      "ad": "Microsoft",
+      "renk": "#0078D4",
+      "altBaslik": "Windows, Exchange, Outlook, Active Directory",
+      "ureticiler": [
+        "Microsoft"
+      ],
+      "anahtarKelimeler": [
+        "microsoft",
+        "windows",
+        "exchange",
+        "outlook",
+        "active directory",
+        "azure",
+        "office 365",
+        "sharepoint",
+        "mshtml",
+        "ntlm",
+        "kerberos",
+        "entra",
+        "entra id",
+        "azure ad"
+      ]
+    },
+    {
+      "ad": "Linux Kernel",
+      "renk": "#F59E0B",
+      "altBaslik": "Linux çekirdeği (IPv4/TCP, netfilter, eBPF, dosya sistemleri)",
+      "ureticiler": [
+        "Linux"
+      ],
+      "anahtarKelimeler": [
+        "linux kernel",
+        "linux çekirdek",
+        "kernel uaf",
+        "kernel rce",
+        "CVE-2026-98432"
+      ]
+    },
+    {
+      "ad": "F5",
+      "renk": "#E4002B",
+      "altBaslik": "BIG-IP, BIG-IQ ve diğer F5 ürünleri",
+      "ureticiler": [
+        "F5"
+      ],
+      "anahtarKelimeler": [
+        "f5",
+        "big-ip",
+        "big-iq",
+        "bigip"
+      ]
+    },
+    {
+      "ad": "NGINX",
+      "renk": "#009639",
+      "altBaslik": "Nginx web sunucusu ve ilgili modüller",
+      "ureticiler": [
+        "NGINX"
+      ],
+      "metin": "nginx",
+      "anahtarKelimeler": [
+        "nginx",
+        "ngx_"
+      ]
+    },
+    {
+      "ad": "PHP",
+      "renk": "#777BB4",
+      "altBaslik": "PHP çalışma zamanı ve ilgili bileşenler",
+      "ureticiler": [
+        "PHP",
+        "PHP Group",
+        "PHPUnit",
+        "phpMyAdmin"
+      ],
+      "metin": "php",
+      "anahtarKelimeler": [
+        "php",
+        "phpunit",
+        "phpmyadmin",
+        "thinkphp"
+      ]
+    },
+    {
+      "ad": "Google",
+      "renk": "#3A7BD5",
+      "altBaslik": "Chrome, Android ve Google bulut ürünleri",
+      "ureticiler": [
+        "Google",
+        "Android"
+      ],
+      "anahtarKelimeler": [
+        "google",
+        "chrome",
+        "android",
+        "gcp"
+      ]
+    },
+    {
+      "ad": "Mitel",
+      "renk": "#C2185B",
+      "altBaslik": "MiCollab, MiVoice iş iletişim sistemleri",
+      "ureticiler": [
+        "Mitel"
+      ],
+      "anahtarKelimeler": [
+        "mitel",
+        "micollab",
+        "mivoice"
+      ]
+    },
+    {
+      "ad": "Citrix",
+      "renk": "#4A7C59",
+      "altBaslik": "NetScaler ADC/Gateway, Virtual Apps",
+      "ureticiler": [
+        "Citrix"
+      ],
+      "anahtarKelimeler": [
+        "citrix",
+        "netscaler",
+        "xenapp",
+        "xenserver"
+      ]
+    },
+    {
+      "ad": "Apache",
+      "renk": "#8C5A3C",
+      "altBaslik": "HTTP Server, Tomcat, Struts, Log4j",
+      "ureticiler": [
+        "Apache",
+        "Apache Software Foundation"
+      ],
+      "anahtarKelimeler": [
+        "apache",
+        "tomcat",
+        "struts",
+        "log4j",
+        "httpd"
+      ]
+    },
+    {
+      "ad": "Ivanti",
+      "renk": "#5B6ABF",
+      "altBaslik": "Connect Secure, EPMM, Endpoint Manager",
+      "ureticiler": [
+        "Ivanti"
+      ],
+      "anahtarKelimeler": [
+        "ivanti",
+        "pulse secure",
+        "connect secure",
+        "epmm"
+      ]
+    },
+    {
+      "ad": "Adobe",
+      "renk": "#B13A3A",
+      "altBaslik": "Acrobat/Reader, ColdFusion, Commerce",
+      "ureticiler": [
+        "Adobe"
+      ],
+      "anahtarKelimeler": [
+        "adobe",
+        "acrobat",
+        "coldfusion",
+        "magento"
+      ]
+    },
+    {
+      "ad": "Apple",
+      "renk": "#6E7681",
+      "altBaslik": "macOS, iOS/iPadOS, Safari, WebKit",
+      "ureticiler": [
+        "Apple"
+      ],
+      "anahtarKelimeler": [
+        "apple",
+        "macos",
+        "ios",
+        "safari",
+        "webkit"
+      ]
+    },
+    {
+      "ad": "MikroTik",
+      "renk": "#2F8F9D",
+      "altBaslik": "RouterOS ve RouterBOARD cihazları",
+      "ureticiler": [
+        "MikroTik"
+      ],
+      "anahtarKelimeler": [
+        "mikrotik",
+        "routeros",
+        "routerboard",
+        "winbox"
+      ]
+    },
+    {
+      "ad": "Drupal",
+      "renk": "#2A6FA8",
+      "altBaslik": "Drupal çekirdeği ve modülleri",
+      "ureticiler": [
+        "Drupal"
+      ],
+      "anahtarKelimeler": [
+        "drupal"
+      ]
+    },
+    {
+      "ad": "GitLab",
+      "renk": "#D35400",
+      "altBaslik": "GitLab CE/EE sürüm kontrol platformu",
+      "ureticiler": [
+        "GitLab"
+      ],
+      "anahtarKelimeler": [
+        "gitlab"
+      ]
+    },
+    {
+      "ad": "Broadcom",
+      "renk": "#A03E52",
+      "altBaslik": "VMware ESXi, vCenter, Symantec ürünleri",
+      "ureticiler": [
+        "Broadcom",
+        "VMware"
+      ],
+      "anahtarKelimeler": [
+        "broadcom",
+        "vmware",
+        "esxi",
+        "vcenter",
+        "symantec"
+      ]
+    },
+    {
+      "ad": "N-able",
+      "renk": "#4C8577",
+      "altBaslik": "N-central, Take Control uzaktan yönetim",
+      "ureticiler": [
+        "N-able"
+      ],
+      "anahtarKelimeler": [
+        "n-able",
+        "n-central",
+        "take control"
+      ]
+    },
+    {
+      "ad": "JFrog",
+      "renk": "#6B8E23",
+      "altBaslik": "Artifactory yapı eseri deposu",
+      "ureticiler": [
+        "JFrog"
+      ],
+      "anahtarKelimeler": [
+        "jfrog",
+        "artifactory"
+      ]
+    },
+    {
+      "ad": "Danfoss",
+      "renk": "#D2691E",
+      "altBaslik": "Endüstriyel soğutma kontrolörleri (OT/ICS)",
+      "ureticiler": [
+        "Danfoss"
+      ],
+      "anahtarKelimeler": [
+        "danfoss",
+        "ak-sm",
+        "soğutma kontrolör"
+      ]
+    },
+    {
+      "ad": "Plex",
+      "renk": "#C9922E",
+      "altBaslik": "Plex Media Server",
+      "ureticiler": [
+        "Plex"
+      ],
+      "anahtarKelimeler": [
+        "plex",
+        "plex media server"
+      ]
+    },
+    {
+      "ad": "OSGeo",
+      "renk": "#556B2F",
+      "altBaslik": "GeoServer ve coğrafi bilgi sistemleri",
+      "ureticiler": [
+        "OSGeo"
+      ],
+      "anahtarKelimeler": [
+        "osgeo",
+        "geoserver",
+        "geotools"
+      ]
+    },
+    {
+      "ad": "Oracle",
+      "renk": "#8A6D3B",
+      "altBaslik": "WebLogic, Database, E-Business Suite",
+      "ureticiler": [
+        "Oracle"
+      ],
+      "anahtarKelimeler": [
+        "oracle",
+        "weblogic",
+        "e-business suite"
+      ]
+    },
+    {
+      "ad": "Palo Alto Networks",
+      "renk": "#4F7CAC",
+      "altBaslik": "PAN-OS, GlobalProtect, Expedition",
+      "ureticiler": [
+        "Palo Alto Networks"
+      ],
+      "anahtarKelimeler": [
+        "palo alto",
+        "pan-os",
+        "globalprotect"
+      ]
+    },
+    {
+      "ad": "Atlassian",
+      "renk": "#3D6BA8",
+      "altBaslik": "Confluence, Jira, Bitbucket",
+      "ureticiler": [
+        "Atlassian"
+      ],
+      "anahtarKelimeler": [
+        "atlassian",
+        "confluence",
+        "jira",
+        "bitbucket"
+      ]
+    },
+    {
+      "ad": "SAP",
+      "renk": "#1C6EA4",
+      "altBaslik": "NetWeaver, BusinessObjects",
+      "ureticiler": [
+        "SAP"
+      ],
+      "anahtarKelimeler": [
+        "sap",
+        "netweaver",
+        "businessobjects"
+      ]
+    },
+    {
+      "ad": "QNAP",
+      "renk": "#5B8C5A",
+      "altBaslik": "NAS cihazları, QTS, Photo Station",
+      "ureticiler": [
+        "QNAP"
+      ],
+      "anahtarKelimeler": [
+        "qnap",
+        "qts",
+        "nas"
+      ]
+    },
+    {
+      "ad": "Synacor",
+      "renk": "#B5651D",
+      "altBaslik": "Zimbra Collaboration Suite",
+      "ureticiler": [
+        "Synacor"
+      ],
+      "anahtarKelimeler": [
+        "synacor",
+        "zimbra"
+      ]
+    },
+    {
+      "ad": "D-Link",
+      "renk": "#2E6DA4",
+      "altBaslik": "Yönlendirici ve NAS cihazları",
+      "ureticiler": [
+        "D-Link"
+      ],
+      "anahtarKelimeler": [
+        "d-link",
+        "dlink",
+        "dir-"
+      ]
+    },
+    {
+      "ad": "Zyxel",
+      "renk": "#A0522D",
+      "altBaslik": "Güvenlik duvarı ve yönlendiriciler",
+      "ureticiler": [
+        "Zyxel"
+      ],
+      "anahtarKelimeler": [
+        "zyxel"
+      ]
+    },
+    {
+      "ad": "SolarWinds",
+      "renk": "#C06C3E",
+      "altBaslik": "Orion, Serv-U, Web Help Desk",
+      "ureticiler": [
+        "SolarWinds"
+      ],
+      "anahtarKelimeler": [
+        "solarwinds",
+        "orion",
+        "serv-u"
+      ]
+    },
+    {
+      "ad": "Trend Micro",
+      "renk": "#A03E52",
+      "altBaslik": "Apex One, OfficeScan",
+      "ureticiler": [
+        "Trend Micro"
+      ],
+      "anahtarKelimeler": [
+        "trend micro",
+        "apex one",
+        "officescan"
+      ]
+    },
+    {
+      "ad": "Mozilla",
+      "renk": "#B5533C",
+      "altBaslik": "Firefox ve Thunderbird",
+      "ureticiler": [
+        "Mozilla"
+      ],
+      "anahtarKelimeler": [
+        "mozilla",
+        "firefox",
+        "thunderbird"
+      ]
+    },
+    {
+      "ad": "Roundcube",
+      "renk": "#4C7A8C",
+      "altBaslik": "Roundcube Webmail",
+      "ureticiler": [
+        "Roundcube"
+      ],
+      "anahtarKelimeler": [
+        "roundcube"
+      ]
+    },
+    {
+      "ad": "Samsung",
+      "renk": "#3F5C8C",
+      "altBaslik": "Mobil cihazlar ve Exynos",
+      "ureticiler": [
+        "Samsung"
+      ],
+      "anahtarKelimeler": [
+        "samsung",
+        "exynos"
+      ]
+    },
+    {
+      "ad": "Qualcomm",
+      "renk": "#6E5B9E",
+      "altBaslik": "Snapdragon ve modem yongaları",
+      "ureticiler": [
+        "Qualcomm"
+      ],
+      "anahtarKelimeler": [
+        "qualcomm",
+        "snapdragon"
+      ]
+    }
+  ]
+}

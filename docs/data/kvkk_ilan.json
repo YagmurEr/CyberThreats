@@ -1,0 +1,71 @@
+{
+  "aciklama": "KVKK ilan günleri listesi; her Çarşamba ilanından sonra bir kayıt eklenir. Yalnızca son 2 ay gösterilir. kesin: 'Evet' = doğrulanmış, 'En az' = minimum sayı.",
+  "ilanlar": [
+    {
+      "tarih": "2026-10-07",
+      "ay": "2026-10",
+      "bildirim": 12,
+      "kesin": "En az",
+      "kaynak": "KVKK duyuru listesi (arama sonuçları)",
+      "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi",
+      "not": "Arama sonuçlarında görülen en az 12 bildirim; kesin toplam doğrulanmadı",
+      "saldiriOzet": "Üniversite ve şans oyunları şirketinde fidye yazılımı; pizza zinciri ve franchise'larında sistemlere yetkisiz erişim",
+      "veriOzet": "Kimlik, iletişim, lokasyon, müşteri işlem ve finans; fidye vakalarında kategoriler henüz belirlenemedi"
+    },
+    {
+      "tarih": "2026-10-21",
+      "ay": "2026-10",
+      "bildirim": 10,
+      "kesin": "Evet",
+      "kaynak": "KVKK duyuru listesi",
+      "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi",
+      "not": "Kurul kararları 2026/2271–2026/2290 arası; 3 bildirimde ortak yazılım kütüphanesi zafiyeti",
+      "saldiriOzet": "3 bildirimde üçüncü taraf yazılım kütüphanesi zafiyeti (Dermojet, Güllüoğlu, Kurukahveci Mehmet Efendi); sağlık ve spor/eğitimde fidye yazılımı; kamu kurumunda ele geçirilmiş parola ile yetkisiz erişim",
+      "veriOzet": "Kimlik, iletişim ve hash'li parola; sağlık sektöründe özel nitelikli veriler (muayene, tahlil, reçete); spor vakfında pasaport kopyaları ve fotoğraflar"
+    },
+    {
+      "tarih": "2026-10-27",
+      "ay": "2026-10",
+      "bildirim": 2,
+      "kesin": "Evet",
+      "kaynak": "KVKK duyuru listesi",
+      "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi",
+      "not": "Kurul kararları 2026/2353 ve 2026/2363; bir liman şirketi ve bir e-ticaret firması",
+      "saldiriOzet": "Tedarikçi servis destek masası zafiyeti istismarı (liman şirketi); e-ticaret altyapı sağlayıcısında güvenlik olayı",
+      "veriOzet": "Kimlik ve iletişim bilgileri; e-ticaret vakasında ek olarak adres ve hash'li parola; toplam 1.451 kişi etkilendi"
+    },
+    {
+      "tarih": "2026-11-04",
+      "ay": "2026-11",
+      "bildirim": 14,
+      "kesin": "Evet",
+      "kaynak": "KVKK duyuru listesi",
+      "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi",
+      "not": "4 Kasım 2026 duyuru grubunda 14 veri ihlali bildirimi yer aldı; NCL (Bahamas) Ltd. duyuru listesinde görülen kurumlar arasındadır.",
+      "saldiriOzet": "Saldırı yöntemi, duyuru başlığında toplu olarak belirtilmiyor.",
+      "veriOzet": "Veri kategorilerine ilişkin ayrıntılar ilgili KVKK duyurusunda yer alır."
+    },
+    {
+      "tarih": "2026-11-11",
+      "ay": "2026-11",
+      "bildirim": 7,
+      "kesin": "Evet",
+      "kaynak": "KVKK duyuru listesi",
+      "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi",
+      "not": "11 Kasım 2026 duyuru grubunda 7 veri ihlali bildirimi yer aldı; Sadunoğlu İnşaat, Air India Limited, Ethica Sigorta A.Ş., Pegasus Hava, DHL AG, Stemline Therapeutics ve Bursa Ticaret ve Sanayi duyuru listesinde görülen kurumlardır.",
+      "saldiriOzet": "Duyurular farklı kurumlara ilişkindir; saldırı yöntemleri duyurular bazında ayrıca değerlendirilmelidir.",
+      "veriOzet": "Veri kategorilerine ilişkin ayrıntılar ilgili KVKK duyurularında yer alır."
+    },
+    {
+      "tarih": "2026-11-25",
+      "ay": "2026-11",
+      "bildirim": 11,
+      "kesin": "Evet",
+      "kaynak": "KVKK duyuru listesi",
+      "url": "https://www.kvkk.gov.tr/veri-ihlali-bildirimi",
+      "not": "25 Kasım 2026 duyuru grubunda 11 veri ihlali bildirimi yer aldı.",
+      "saldiriOzet": "Fidye yazılımı, oltalama, üçüncü taraf bileşen zafiyeti, internet sunucularına ve raporlama platformlarına yetkisiz erişim.",
+      "veriOzet": "Kimlik, iletişim, finans, sağlık ve işlem güvenliği verileri; bazı duyurularda tespit çalışması sürüyor."
+    }
+  ]
+}

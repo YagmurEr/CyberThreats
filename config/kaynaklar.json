@@ -1,0 +1,57 @@
+{
+  "aciklama": "Otomatik haber akışı kaynakları (RSS/Atom). Yeni kaynak eklemek için bu listeye satır ekleyin; 'aktif': false ile geçici olarak kapatabilirsiniz. Erişilemeyen kaynak iş akışını durdurmaz, yalnızca günlüğe yazılır.",
+  "genelHaberLimiti": 60,
+  "saklamaGunu": 45,
+  "kaynaklar": [
+    {
+      "ad": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "aktif": true
+    },
+    {
+      "ad": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "aktif": true
+    },
+    {
+      "ad": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/",
+      "aktif": true
+    },
+    {
+      "ad": "Schneier on Security",
+      "url": "https://www.schneier.com/feed/atom/",
+      "aktif": true
+    },
+    {
+      "ad": "Dark Reading",
+      "url": "https://www.darkreading.com/rss.xml",
+      "aktif": true
+    },
+    {
+      "ad": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/feed/",
+      "aktif": true
+    },
+    {
+      "ad": "GBHackers",
+      "url": "https://gbhackers.com/feed/",
+      "aktif": true
+    },
+    {
+      "ad": "Cybersecurity Dive",
+      "url": "https://www.cybersecuritydive.com/feeds/news/",
+      "aktif": true
+    },
+    {
+      "ad": "Hackread",
+      "url": "https://hackread.com/feed/",
+      "aktif": true
+    },
+    {
+      "ad": "SOC Prime",
+      "url": "https://socprime.com/blog/feed/",
+      "aktif": true
+    }
+  ]
+}
