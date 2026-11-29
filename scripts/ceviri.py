@@ -14,6 +14,7 @@ import json
 import os
 import pathlib
 import sys
+import time
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
@@ -86,6 +87,7 @@ def main():
                         h["baslikTr"] = cevirisi
                         onbellek[b_key] = cevirisi
                         ceviri_sayisi += 1
+                        time.sleep(1.5)
                 except Exception as e:
                     print(f"Çeviri hatası (başlık: {baslik[:40]}...): {e}", file=sys.stderr)
 
@@ -101,6 +103,7 @@ def main():
                         h["ozetTr"] = cevirisi
                         onbellek[o_key] = cevirisi
                         ceviri_sayisi += 1
+                        time.sleep(1.5)
                 except Exception as e:
                     print(f"Çeviri hatası (özet: {ozet[:40]}...): {e}", file=sys.stderr)
 
