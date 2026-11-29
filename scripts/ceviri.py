@@ -6,6 +6,7 @@ ortam değişkenleriyle belirlenir:
 
   CEVIRI_SAGLAYICI = deepl | google | yok
   DEEPL_API_KEY    = ...
+  CEVIRI_GUN       = 2  (varsayılan: son 2 günün haberleri)
 
 Anahtar tanımlı değilse veya API hata verirse betik 0 ile çıkar;
 GitHub Actions akışı kesilmez (continue-on-error: true).
@@ -15,12 +16,14 @@ import os
 import pathlib
 import sys
 import time
+from datetime import datetime, timedelta, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
 ONBELLEK = DATA / "ceviri_onbellek.json"
 
 SAGLAYICI = os.environ.get("CEVIRI_SAGLAYICI", "yok").lower()
+CEVIRI_GUN = int(os.environ.get("CEVIRI_GUN", "2"))  # Son kaç günün haberleri çevrilsin
 
 
 def deepl_cevir(metin, api_key):
@@ -70,8 +73,13 @@ def main():
     if ONBELLEK.exists():
         onbellek = json.loads(ONBELLEK.read_text(encoding="utf-8"))
 
+    # Sadece son N günün haberlerini çevir
+    esik = (datetime.now(timezone.utc) - timedelta(days=CEVIRI_GUN)).strftime("%Y-%m-%d")
+    cevrilecek = [h for h in haberler if h.get("tarih", "") >= esik]
+    print(f"Son {CEVIRI_GUN} gün filtresi: {len(cevrilecek)} / {len(haberler)} haber çevrilecek")
+
     ceviri_sayisi = 0
-    for h in haberler:
+    for h in cevrilecek:
         baslik = h.get("baslik", "")
         ozet = h.get("ozet", "")
 
@@ -107,7 +115,7 @@ def main():
                 except Exception as e:
                     print(f"Çeviri hatası (özet: {ozet[:40]}...): {e}", file=sys.stderr)
 
-    # Kaydet
+    # Kaydet — tüm haberleri yaz (çevrilmeyenler orijinal kalır)
     haber_dosya.write_text(json.dumps(haberler, ensure_ascii=False, indent=2), encoding="utf-8")
     ONBELLEK.write_text(json.dumps(onbellek, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"✓ {ceviri_sayisi} haber çevrildi, önbellekte {len(onbellek)} kayıt")
