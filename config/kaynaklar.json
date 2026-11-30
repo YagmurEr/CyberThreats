@@ -53,6 +53,11 @@
       "ad": "SOC Prime",
       "url": "https://socprime.com/blog/feed/",
       "aktif": true
+    },
+    {
+      "ad": "Wccftech",
+      "url": "https://wccftech.com/feed/",
+      "aktif": true
     }
   ]
 }
