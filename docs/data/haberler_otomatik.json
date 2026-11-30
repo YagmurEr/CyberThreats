@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-30T13:31:06+00:00",
+ "guncelleme": "2026-11-30T22:39:40+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -59,6 +59,18 @@
  ],
  "haberler": [
   {
+   "id": "fe5e955290a4",
+   "tarih": "2026-11-30",
+   "kaynak": "SecurityWeek",
+   "baslik": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+   "ozet": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post &#8216;4HTTP2SHELL&#8217; Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "‘4HTTP2SHELL’ Cacti Güvenlik Açığı Saldırılarda Kötüye Kullanıldı",
+   "ozetTr": "SQL enjeksiyon açığı, kimlik doğrulaması yapılmamış kullanıcıların Cacti sunucusunda komutlar çalıştırmasına olanak tanıyabilir. “4HTTP2SHELL” başlıklı Cacti güvenlik açığının saldırılarda istismar edildiğine dair haber ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
    "id": "fd7ba62b29f2",
    "tarih": "2026-11-30",
    "kaynak": "GBHackers",
@@ -69,6 +81,18 @@
    "kategori": "Zafiyet",
    "baslikTr": "RubyGems Kayıt Defterindeki Kritik Güvenlik Açığı, YAML Deserializasyonu Yoluyla Uzaktan Kod Yürütülmesine Olanak Sağlıyor",
    "ozetTr": "RubyGems.org, paket yükleme hizmetinde, yayınlama API anahtarına sahip bir kimliği doğrulanmış hesabın, mevcut bir gem'e sahip olmadan da güvenlik açığı bulunan bir meta veri ayrıştırıcısına erişmesine olanak tanıyan kritik bir güvenlik açığını açıkladı. Bakım ekibi, Ruby 4.0.9 üzerinde yapılan yerel testlerde uzaktan kod yürütme işlemini gösterdi, ancak n"
+  },
+  {
+   "id": "f57fe3569508",
+   "tarih": "2026-11-30",
+   "kaynak": "Wccftech",
+   "baslik": "AMD Zen 6 Medusa Point Naming Convention Leaked: Ryzen “AIR” 9 575 And Ryzen “AIR” 7 555 SKUs Surface Online",
+   "url": "https://wccftech.com/amd-zen-6-medusa-point-naming-convention-leaked/",
+   "ozet": "AMD's CPU naming convention keeps getting weirder, and now the company appears to be transitioning from AI to AIR. AMD Ryzen AIR 9 575 and Ryzen AIR 7 555 Chips Appear Online, Likely Suggesting the New Naming Convention for Zen 6-Based Medusa Point CPUs While there's no official confirmation that AM",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "AMD Zen 6 Medusa Point İsimlendirme Kuralı Sızdı: Ryzen “AIR” 9 575 ve Ryzen “AIR” 7 555 Ürün Kodu Numaraları İnternette Ortaya Çıktı",
+   "ozetTr": "AMD’nin CPU isimlendirme kuralı giderek daha tuhaf bir hal alıyor ve şimdi şirket, AI’dan AIR’e geçiş yapıyor gibi görünüyor. AMD Ryzen AIR 9 575 ve Ryzen AIR 7 555 yongaları internette ortaya çıktı; bu durum, Zen 6 tabanlı Medusa Point CPU'lar için yeni isimlendirme kuralını işaret ediyor gibi görünüyor. AM'den bu konuda resmi bir onay gelmemiş olsa da"
   },
   {
    "id": "f4a18e057393",
@@ -105,6 +129,18 @@
    "kategori": "Veri İhlali",
    "baslikTr": "Jagex’teki Güvenlik İhlali, RuneScape Oyuncu Hesaplarını Kimlik Bilgileri Hırsızlığı Riskine Maruz Bıraktı",
    "ozetTr": "Jagex, 28 Kasım 2026 tarihinde bazı sistemlerine yetkisiz erişim yaşandığını açıkladı ve saldırganların RuneScape oyuncularının e-posta adreslerine, şifre karma değerlerine ve kimlik doğrulama jetonu bilgilerine erişmiş olabileceği konusunda uyarıda bulundu. Şirket, saldırıyı kontrol altına aldığını, oturum açma sunucularını geçici olarak devre dışı bıraktığını ve"
+  },
+  {
+   "id": "eda74fde26ec",
+   "tarih": "2026-11-30",
+   "kaynak": "Wccftech",
+   "baslik": "Apple’s M5 Pro MacBook Pro Configurations With Up To 18-Core CPU, 20-Core GPU & 2TB SSD Are Up To $500 Off During Amazon’s Cyber Monday Sale",
+   "url": "https://wccftech.com/apple-2026-macbook-pro-m5-pro-deal/",
+   "ozet": "Massive discounts are still live on Apple’s M5 Pro&#160;version of its highly portable and incredible 14-inch MacBook Pro, courtesy of Amazon’s Cyber Monday sale, which will end in several hours. For those who want to pocket up to a whopping $500 in savings on a multitude of configurations, there ar",
+   "grup": "Apple",
+   "kategori": "Genel",
+   "baslikTr": "Apple’ın 18 çekirdekli CPU, 20 çekirdekli GPU ve 2 TB SSD’ye sahip M5 Pro MacBook Pro modelleri, Amazon’un Cyber Monday indirimi kapsamında 500 dolara varan indirimlerle satışta",
+   "ozetTr": "Amazon’un birkaç saat sonra sona erecek olan Cyber Monday indirimi sayesinde, Apple’ın son derece taşınabilir ve olağanüstü 14 inç MacBook Pro modelinin M5 Pro versiyonunda hâlâ büyük indirimler devam ediyor. Çok sayıda farklı konfigürasyonda tam 500 $’a varan tasarruf elde etmek isteyenler için, şu seçenekler mevcut:"
   },
   {
    "id": "eda014a7ef75",
@@ -155,6 +191,18 @@
    "ozetTr": "Group-IB’nin tehdit istihbarat ekibi, MadApe adlı ve daha önce belgelenmemiş bir kimlik avı kitinin, operatörlerine herhangi bir kimlik avı sayfasında şifre toplamadan Microsoft 365 hesaplarına erişim imkânı sağladığını ortaya çıkardı. Bu kit, Microsoft’un Cihaz Kodu kimlik doğrulama sistemini kötüye kullanıyor. Oturum açma"
   },
   {
+   "id": "d8e35ead02d8",
+   "tarih": "2026-11-30",
+   "kaynak": "Hackread",
+   "baslik": "React2Keys Campaign Steals Over 50,000 Credentials Using React2Shell Flaw",
+   "url": "https://hackread.com/react2keys-steals-50000-credentials-react2shell-flaw/",
+   "ozet": "CloudSEK says React2Keys campaign exploited React2Shell to steal over 50,000 credentials, including cloud and AI keys, from more than 19,000 victims.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "React2Keys Kampanyası, React2Shell Güvenlik Açığını Kullanarak 50.000'den Fazla Kimlik Bilgisini Çaldı",
+   "ozetTr": "CloudSEK, React2Keys kampanyasının React2Shell’i istismar ederek 19.000’den fazla kurbandan bulut ve yapay zeka anahtarları da dahil olmak üzere 50.000’den fazla kimlik bilgisini çaldığını belirtiyor."
+  },
+  {
    "id": "d8c2747d82f0",
    "tarih": "2026-11-30",
    "kaynak": "GBHackers",
@@ -189,6 +237,18 @@
    "kategori": "Veri İhlali",
    "baslikTr": "SAP, GitHub ortamındaki güvenlik ihlali konusunda sessizliğini koruyor",
    "ozetTr": "Alman kurumsal yazılım üreticisi SAP, geçen hafta maruz kaldığı güvenlik ihlaliyle ilgili ayrıntıları hâlâ paylaşmıyor. “SAP, şüpheli bir faaliyet tespit etmiş ve müşterilerini korumak ve hizmetlerinin güvenliğini sağlamak için gerekli önlemleri derhal almıştır. Bugüne kadar yaptığımız soruşturmaya göre…”"
+  },
+  {
+   "id": "caa96ee1b481",
+   "tarih": "2026-11-30",
+   "kaynak": "The Hacker News",
+   "baslik": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "ozet": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same m",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "easyDNS'deki Güvenlik İhlali, Müşterilerin AWS Anahtarlarını ve E-posta Şifre Hash'lerini Ortaya Çıkardı; Anahtarların Kötüye Kullanıldığı Bildirildi",
+   "ozetTr": "easyDNS’te meydana gelen bir güvenlik ihlali, müşterilerin bu Kanadalı alan adı kayıt kuruluşu ve DNS sağlayıcısında sakladıkları AWS anahtarlarının yanı sıra, easyMail hizmetine ait müşteri iletişim verilerini ve şifre karma değerlerini de açığa çıkardı. Şirket, geçen Çarşamba sabahı kendi AWS hesabına yetkisiz bir giriş tespit ettiğini açıkladı; aynı m"
   },
   {
    "id": "ca4672140bbb",
@@ -263,6 +323,18 @@
    "ozetTr": "Burada, çeşitli ortamlarda güvenlik düzeyini artırma yetenekleriyle dikkat çeken, özenle seçilmiş ve dikkate değer açık kaynaklı siber güvenlik çözümleri sunulmaktadır. Fireperf: Güvenlik duvarları ve yönlendiriciler için açık kaynaklı ağ test aracı IPFire projesi, fireperf adlı bir"
   },
   {
+   "id": "b4b4304da442",
+   "tarih": "2026-11-30",
+   "kaynak": "The Hacker News",
+   "baslik": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "ozet": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two",
+   "grup": "Genel",
+   "kategori": "Zararlı Yazılım",
+   "baslikTr": "Yeni Weight2Shell Saldırısı, Belirli Donanımlarda Etkinleşen Yapay Zeka Arka Kapılarını Gizliyor",
+   "ozetTr": "Siber güvenlik araştırmacıları, aynı yapay zeka (AI) modelini çalıştıran ve aynı ağırlıkları yükleyen iki makinenin farklı davranışlar sergilemesine neden olan “Weight2Shell” adlı bir tekniğin ayrıntılarını açıkladı. CertiK tarafından ayrıntılı olarak açıklanan bu gösterim, iki makinenin"
+  },
+  {
    "id": "b35f31b4ac40",
    "tarih": "2026-11-30",
    "kaynak": "Cybersecurity Dive",
@@ -275,6 +347,30 @@
    "ozetTr": "Sürekli tespit, ekiplerin istismar edilebilir riskleri daha hızlı tespit etmesine ve gidermesine nasıl yardımcı olur?"
   },
   {
+   "id": "b1fc74a6628a",
+   "tarih": "2026-11-30",
+   "kaynak": "The Hacker News",
+   "baslik": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+   "ozet": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platform",
+   "grup": "Google",
+   "kategori": "Zararlı Yazılım",
+   "baslikTr": "GreedyRat Botnet, ele geçirdiği Android TV kutularını meşru bant genişliği paylaşım uygulamaları aracılığıyla paraya dönüştürüyor",
+   "ozetTr": "Çinli siber güvenlik şirketi QiAnXin’in tehdit araştırma ekibi XLab, bugün yaptığı açıklamada, GreedyRat adlı bir botnet’in yıllardır ucuz Android TV kutularını ele geçirip sahiplerinin internet bant genişliğini sattığını belirtti. Virüs bulaşmış tipik bir kutu, meşru platformlardan 6 ila 8 bant genişliği paylaşım programını fark edilmeden çalıştırıyor."
+  },
+  {
+   "id": "ae54c5d312b4",
+   "tarih": "2026-11-30",
+   "kaynak": "Hackread",
+   "baslik": "TrojanPony Campaign Uses Notepad++ Updater to Spread MopsStealer",
+   "url": "https://hackread.com/trojanpony-notepad-updater-mopsstealer/",
+   "ozet": "AIR Research Lab found 487 public GitHub repositories carrying the campaign's malicious code, which uses a signed Notepad++ updater to install MopsStealer and steal developer credentials.",
+   "grup": "Genel",
+   "kategori": "Zararlı Yazılım",
+   "baslikTr": "TrojanPony Kampanyası, MopsStealer’ı Yaymak İçin Notepad++ Güncelleyicisini Kullanıyor",
+   "ozetTr": "AIR Research Lab, kampanyanın kötü amaçlı kodunu barındıran 487 adet halka açık GitHub deposu tespit etti. Bu kod, imzalanmış bir Notepad++ güncelleyicisini kullanarak MopsStealer’ı yükleyip geliştiricilerin kimlik bilgilerini çalıyor."
+  },
+  {
    "id": "a884b4e4362a",
    "tarih": "2026-11-30",
    "kaynak": "BleepingComputer",
@@ -285,6 +381,18 @@
    "kategori": "Genel",
    "baslikTr": "Sigorta şirketi Pacific Blue Cross, siber saldırıyı soruşturuyor",
    "ozetTr": "Kanadalı sigorta şirketi Pacific Blue Cross, bazı sistemlerini etkileyen ve web sitesinin erişilemez hale gelmesine neden olan büyük çaplı bir siber olayı araştırıyor. [...]"
+  },
+  {
+   "id": "a4f4766283a1",
+   "tarih": "2026-11-30",
+   "kaynak": "SecurityWeek",
+   "baslik": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+   "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+   "ozet": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "pCloud, Bilgisayar Korsanlarının Şifrelenmiş Şifre Yöneticisi Verilerine Eriştiğini Açıkladı",
+   "ozetTr": "pCloud, saldırganların kullanıcıların e-postalarını ve pCloud Pass verilerinin şifrelenmiş bir kopyasını görebildiğini, ancak bu verileri koruyan ana şifreleri göremeyeceğini belirtiyor. “pCloud: Hackerlar Şifrelenmiş Şifre Yöneticisi Verilerine Erişti” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
    "id": "a16c980f9535",
@@ -311,16 +419,28 @@
    "ozetTr": "Saldırganlar artık internette açık bırakılmış yapay zeka kodlama ajanlarını ele geçiriyor. Bir vakada, bir ajanı sahte bir model sunucusuna yönlendirdiler ve bu sunucunun arkasındaki makinelerden 77 adet kimlik bilgisi ele geçirdiler. Bir saldırgan, çevrimiçi ortamda açıkta bulunan yapay zeka kodlama ajanı hizmetlerini toplu olarak istismar etmek için bir araç geliştirdi. Bu araç, her birini "
   },
   {
-   "id": "9bd28fa8a666",
+   "id": "97af748c920c",
    "tarih": "2026-11-30",
-   "kaynak": "Wccftech",
-   "baslik": "Square Enix Stays Quiet on NieR’s Future, but Unofficial NieR Re[in]carnation PC Port With 4K, 120 FPS Gameplay and Action Combat Revives the Series’ Third Entry",
-   "url": "https://wccftech.com/square-enix-nier-future-nier-reincarnation-pc-port-4k-120-fps/",
-   "ozet": "Following the release of NieR: Automata in 2017, the series created by Square Enix and Yoko Taro finally reached a wider audience, leading to the release of NieR Replicant ver.1.22474487139..., a \"version upgrade\" that is more remake than remaster, and the mobile gacha RPG NieR Re[in]carnation, whic",
+   "kaynak": "Dark Reading",
+   "baslik": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "ozet": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+   "grup": "Genel",
+   "kategori": "Zararlı Yazılım",
+   "baslikTr": "'TrojanPony', yapay zeka kodlama araçlarını hedef alıyor ve 400'den fazla depoya kötü amaçlı yazılım yayıyor",
+   "ozetTr": "Saldırganlar, zararlı kodlama araçları ve eklentiler yoluyla yazılım tedarik zincirini tehdit ediyor ve MopsStealer bulaşmaları hâlâ yayılmaya devam ediyor."
+  },
+  {
+   "id": "979b01f6c50a",
+   "tarih": "2026-11-30",
+   "kaynak": "Schneier on Security",
+   "baslik": "Will AI Break Cryptography This Week?",
+   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+   "ozet": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting a",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Square Enix, NieR’in geleceği konusunda sessizliğini koruyor; ancak 4K çözünürlük, 120 FPS oyun deneyimi ve aksiyon dolu dövüş sahneleri içeren resmi olmayan NieR Re[in]carnation PC uyarlaması, serinin üçüncü oyununu yeniden canlandırıyor",
-   "ozetTr": "2017 yılında NieR: Automata’nın piyasaya sürülmesinin ardından, Square Enix ve Yoko Taro tarafından yaratılan seri nihayet daha geniş bir kitleye ulaştı; bu da, remaster’dan çok yeniden yapım niteliğinde olan NieR Replicant ver.1.22474487139... adlı remasterdan çok bir yeniden yapım niteliğinde olan bu \"sürüm güncellemesi\" ile piyasaya sürüldü. Ayrıca, mobil gacha RPG oyunu NieR Re[in]carnation da piyasaya sürüldü."
+   "baslikTr": "Yapay Zeka Bu Hafta Kriptografiyi Çözecek mi?",
+   "ozetTr": "Yapay zeka alanındaki öncü modellerden birinin kriptanalitik alanda bir atılım gerçekleştirdiğine dair söylentiler dolaşıyor. Bu arada, yeni kurulan Kriptografi Olayları İnceleme Grubu (CIRG), yapay zeka sistemleri tarafından ortaya çıkarılan tüm kriptanalitik sonuçları inceleyecek. İsim listesi, bu grubun ne tür sonuçlar beklediğini ima ediyor:"
   },
   {
    "id": "9413ce11cce4",
@@ -335,16 +455,40 @@
    "ozetTr": "Birleşik Krallık Çalışma ve Emeklilik Bakanlığı, kasıtlı bir siber saldırı nedeniyle sistemlerini devre dışı bıraktı. “Birleşik Krallık’ın En Çok Harcama Yapan Devlet Kurumu, Bir Siber Saldırıya Uğradığını Doğruladı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
   },
   {
-   "id": "8447ac01055b",
+   "id": "9120781a14c5",
    "tarih": "2026-11-30",
    "kaynak": "BleepingComputer",
-   "baslik": "Com group leader gets 14.5 years for blackmailing young girls",
-   "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-   "ozet": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+   "baslik": "AI agents can cut security corners—and you wouldn’t even notice",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+   "ozet": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Com grubunun lideri, genç kızlara şantaj yaptığı gerekçesiyle 14,5 yıl hapis cezasına çarptırıldı",
-   "ozetTr": "Çocukları ve gençleri hedef alan çevrimiçi bir siber suç örgütü olan “The Com”un liderlerinden biri, sayısı açıklanmayan genç kızlara şantaj yaptığı gerekçesiyle 14 buçuk yıl hapis cezasına çarptırıldı. [...]"
+   "baslikTr": "Yapay zeka ajanları güvenlik önlemlerini ihmal edebilir — ve siz bunu fark etmezsiniz bile",
+   "ozetTr": "Yapay zeka ajanları, rutin çalışan taleplerini yerine getirirken istemeden kurumsal kimlik bilgilerini ifşa edebilir ve güvenlik kısıtlamalarını aşabilir. NordLayer, iki gerçek hayattan örnek olayı inceliyor ve kuruluşların yapay zeka ajanlarının görevlerini nasıl yerine getirdiğine dair daha fazla görünürlük elde etmelerinin neden gerekli olduğunu açıklıyor. [...]"
+  },
+  {
+   "id": "852a324e96ef",
+   "tarih": "2026-11-30",
+   "kaynak": "BleepingComputer",
+   "baslik": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "ozet": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+   "grup": "WordPress",
+   "kategori": "Veri İhlali",
+   "baslikTr": "Bilgisayar korsanları, WordPress’teki WP Rocket’ın kritik bir güvenlik açığını istismar ederek sitelere sızıyor",
+   "ozetTr": "Bilgisayar korsanları, WP Rocket önbellekleme eklentisinde bulunan ve WordPress sitelerinde rastgele PHP kodlarının çalıştırılmasına olanak tanıyan, CVE-2026-125812 olarak tanımlanan kritik bir güvenlik açığını aktif olarak istismar ediyorlar. [...]"
+  },
+  {
+   "id": "7ff1590fc720",
+   "tarih": "2026-11-30",
+   "kaynak": "Dark Reading",
+   "baslik": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+   "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+   "ozet": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Yapay Zeka İş Yüklerinin Güvenliğini Sağlamada Açık Kaynağın Önemi: KubeCon 2026’nın Önemli Noktaları",
+   "ozetTr": "Güvenlik ekiplerine yönelik, bulut tabanlı topluluktan gelen ve güvenli ajan tabanlı yapay zeka uygulamasına yönelik yeni açık kaynak araçlarla ilgili önemli çıkarımlar."
   },
   {
    "id": "796fff95852d",
@@ -359,28 +503,28 @@
    "ozetTr": "Modern güvenlik operasyonları, yapay zeka ajanlarının sorunları bağımsız olarak tespit edebileceği bir platform ve işletim modelini gerektirir."
   },
   {
-   "id": "76709852b094",
+   "id": "7813c8af0ad2",
    "tarih": "2026-11-30",
-   "kaynak": "Wccftech",
-   "baslik": "Gigabyte Says Banned NVIDIA Blackwell Server Found In Shanghai Data Center Was Shipped To A Malaysian Customer In Late 2025",
-   "url": "https://wccftech.com/gigabyte-says-banned-nvidia-blackwell-server-found-in-shanghai-data-center-was-shipped-to-a-malaysian-customer-in-december-2025/",
-   "ozet": "Taiwanese computer equipment manufacturer Gigabyte has shared that NVIDIA's Blackwell AI chips, banned for sale to China and allegedly found inside a data cednter in Shanghai, were sold to a Malaysian company in 2025. The firm's spokesman shared the details in a press conference, and his remarks cam",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Gigabyte, Şanghay’daki bir veri merkezinde bulunan ve yasaklanmış olan NVIDIA Blackwell sunucusunun 2025 yılının sonlarında Malezyalı bir müşteriye sevk edildiğini açıkladı",
-   "ozetTr": "Tayvanlı bilgisayar donanımı üreticisi Gigabyte, Çin’e satışının yasaklandığı ve Şanghay’daki bir veri merkezinde bulunduğu iddia edilen NVIDIA’nın Blackwell yapay zeka yongalarının 2025 yılında Malezyalı bir şirkete satıldığını açıkladı. Şirketin sözcüsü, bir basın toplantısında ayrıntıları paylaştı ve yaptığı açıklamalar..."
-  },
-  {
-   "id": "5d885b0f565e",
-   "tarih": "2026-11-30",
-   "kaynak": "BleepingComputer",
-   "baslik": "easyDNS data breach exposes customer personal info, AWS keys",
-   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "ozet": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "kaynak": "SecurityWeek",
+   "baslik": "SAT Administrator College Board Breached in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+   "ozet": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek.",
    "grup": "Genel",
    "kategori": "Veri İhlali",
-   "baslikTr": "easyDNS veri sızıntısı, müşterilerin kişisel bilgilerini ve AWS anahtarlarını açığa çıkardı",
-   "ozetTr": "Kanadalı alan adı kayıt kuruluşu easyDNS, geçen hafta saldırganların AWS hesabına izinsiz erişim sağlayarak bazı müşterilerin kişisel bilgilerini ve AWS anahtarlarını çaldığını açıkladı. [...]"
+   "baslikTr": "SAT’ın düzenleyicisi College Board, yapay zeka destekli bir saldırıya uğradı",
+   "ozetTr": "Saldırganlar, hesap oluşturma ve mali yardım başvurularının yapılması için kullanılan sistemlere erişti ve bazı durumlarda şifre sıfırlama işlemleri başlattı. “SAT Yöneticisi College Board, Yapay Zeka Destekli Saldırıya Uğradı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
+   "id": "5b29f335800f",
+   "tarih": "2026-11-30",
+   "kaynak": "Dark Reading",
+   "baslik": "The CISO's Evolving Role: From Risk to Resilience",
+   "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+   "ozet": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "CISO’nun Değişen Rolü: Riskten Dayanıklılığa",
+   "ozetTr": "Bu videoda, uzun yıllar CISO olarak görev yapmış Renee Guttmann, siber güvenlik alanında geçirdiği otuz yılı aşkın süreyi değerlendiriyor ve büyük küresel şirketlerde güvenlik programlarının oluşturulmasına ilişkin dersleri paylaşırken, bir siber güvenlik lideri olmanın nasıl değiştiğini anlatıyor."
   },
   {
    "id": "5a4f049b3e42",
@@ -395,40 +539,16 @@
    "ozetTr": "CloudSEK araştırmacıları, Telegram üzerinden satılan Android kötü amaçlı yazılımının sahte bankacılık ekranları kullanarak PIN kodlarını çaldığını ve alıcılara virüs bulaşmış telefonlar üzerinde uzaktan kontrol hakkı verdiğini belirtiyor."
   },
   {
-   "id": "53c93a9854fb",
+   "id": "54346e3ca581",
    "tarih": "2026-11-30",
-   "kaynak": "The Hacker News",
-   "baslik": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "ozet": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exp",
-   "grup": "Google",
-   "kategori": "Zararlı Yazılım",
-   "baslikTr": "Android Kötü Amaçlı Yazılımı 182 Bankayı Hedef Alıyor ve Yapay Zeka Kullanarak En Çok Paraya Sahip Kurbanları Buluyor",
-   "ozetTr": "Siber güvenlik araştırmacıları, 56 ülke ve bölgede bulunan 182 banka ile 38 kripto para ve ödeme platformunun kimliğine bürünmek üzere tasarlanmış, Godfather Tech (教父科技) adlı bir Android bankacılık ve kripto para kötü amaçlı yazılımının ayrıntılarını açıkladı. Bu bulgular, CloudSEK tarafından bir istisna keşfedildikten sonra ayrıntılı olarak açıklandı."
-  },
-  {
-   "id": "4fbf34829f36",
-   "tarih": "2026-11-30",
-   "kaynak": "SecurityWeek",
-   "baslik": "Boston Scientific Data Breach Exposes 177,000 People",
-   "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-   "ozet": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek.",
+   "kaynak": "Dark Reading",
+   "baslik": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+   "ozet": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
    "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Boston Scientific’teki Veri İhlali 177.000 Kişinin Bilgilerini Açığa Çıkardı",
-   "ozetTr": "Veri sızıntısı 12 Mayıs’ta ortaya çıktı ve bir sesli kimlik hırsızlığı (vishing) saldırısının sonucu olarak meydana geldi. “Boston Scientific Veri Sızıntısı 177.000 Kişinin Bilgilerini Açığa Çıkardı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "3d5994da4325",
-   "tarih": "2026-11-30",
-   "kaynak": "The Hacker News",
-   "baslik": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-   "ozet": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "Erlang/OTP’deki kritik TLS güvenlik açığı, saldırganların sunucuların kimliğine bürünmesine ve şifreli trafiği ele geçirmesine yol açabilir",
-   "ozetTr": "Erlang/Open Telecom Platform (OTP) TLS istemci uygulamasında, bir saldırganın meşru bir HTTPS/TLS sunucusu gibi davranarak şifreli iletişimi ele geçirmek için istismar edebileceği kritik bir güvenlik açığı ortaya çıkmıştır. CVE-2026-124286 numarasıyla takip edilen bu güvenlik açığı, 9 CVSS puanı taşımaktadır."
+   "kategori": "Genel",
+   "baslikTr": "'React2Keys' Kampanyası, React2Shell Aracılığıyla Kurumsal Kimlik Bilgilerini Çalıyor",
+   "ozetTr": "Bir saldırgan, kritik öneme sahip “React2Shell” adlı Next.js güvenlik açığından yararlanma sürecini otomatikleştirerek, 400’den fazla kuruluşun bulut, yapay zeka ve CI/CD sistemlerinden on binlerce kimlik bilgisini ele geçirdi."
   },
   {
    "id": "2b9cea2de678",
@@ -443,38 +563,28 @@
    "ozetTr": "Frontier AI, güvenlik açığı yönetimini kökten değiştirdi. Bu gelişmelere ayak uydurmak için yama uygulamalarının daha stratejik bir yaklaşımla gerçekleştirilmesi gerekiyor."
   },
   {
-   "id": "1a7aa26c3e91",
+   "id": "20a4663b755e",
    "tarih": "2026-11-30",
-   "kaynak": "The Hacker News",
-   "baslik": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-   "ozet": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory c",
-   "grup": "Genel",
+   "kaynak": "Dark Reading",
+   "baslik": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+   "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "ozet": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+   "grup": "Google",
    "kategori": "Genel",
-   "baslikTr": "RubyGems’teki Kritik Güvenlik Açığı, Herhangi Bir Gem Yayıncısının Kayıt Defterinde Kod Çalıştırmasına Olanak Verebilirdi",
-   "ozetTr": "Ruby topluluğunun gem'leri için merkezi kayıt sistemi olan RubyGems.org, push özelliğine sahip bir API anahtarına sahip herhangi bir hesabın, saldırganın kontrolündeki bir düzenli ifadeyi bir gem yüklemesinin meta verilerine eklemesine olanak tanıyan kritik bir güvenlik açığını gidermiştir. Yerel testlerde, kayıt sisteminin bakım ekibi bu güvenlik açığını bir bellek s"
+   "baslikTr": "Android Dolandırıcılık Araç Seti, 182 Bankayı Hedef Tahtasına Alıyor",
+   "ozetTr": "Godfather Tech’in Android kötü amaçlı yazılımı, kurbanın mali durumunu değerlendirmek için yapay zeka kullanan ve sayısı giderek artan mobil suç yazılımı araçları arasına katıldı."
   },
   {
-   "id": "8ca8ad8d1113",
-   "tarih": "2026-11-29",
-   "kaynak": "SecurityWeek",
-   "baslik": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-   "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-   "ozet": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek.",
+   "id": "10ca47fba73d",
+   "tarih": "2026-11-30",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "1Password says hacker breached employee GitHub account and stole limited customer data",
+   "url": "https://www.cybersecuritydive.com/news/1password-hacker-breached-employee-github-account/875855/",
+   "ozet": "The password management company confirms that source code was compromised, but says customer vaults are secure.",
    "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "Hackerlar Hava Kuvvetleri’nin Bulut Bilişim Sistemine Girdi, Ancak Kritik Bölümler Etkilenmedi",
-   "ozetTr": "Olay, Beyaz Saray’ın Ulusal Güvenlik Konseyi ve İç Güvenlik Konseyi tarafından soruşturulmaktadır. “Hackerlar Hava Kuvvetleri’nin Bulut Bilişim Sistemine Girdi, Ancak Kritik Kısımlar Etkilenmedi” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "db4a5f90bd41",
-   "tarih": "2026-11-27",
-   "kaynak": "SecurityWeek",
-   "baslik": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-   "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-   "ozet": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWee",
-   "grup": "Genel",
-   "kategori": "Genel"
+   "kategori": "Veri İhlali",
+   "baslikTr": "1Password, bir bilgisayar korsanının bir çalışanın GitHub hesabına izinsiz erişim sağladığını ve sınırlı miktarda müşteri verisini çaldığını açıkladı",
+   "ozetTr": "Şifre yönetimi şirketi, kaynak kodunun ele geçirildiğini doğruladı, ancak müşteri kasalarının güvende olduğunu belirtti."
   },
   {
    "id": "cd9144b6b215",
@@ -527,16 +637,6 @@
    "kategori": "Zafiyet"
   },
   {
-   "id": "47ba8e3fb16d",
-   "tarih": "2026-11-27",
-   "kaynak": "Dark Reading",
-   "baslik": "Matters.AI Lands India’s Largest Cybersecurity Pre-Series A Round to Fight AI Data Risks",
-   "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-   "ozet": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
-   "grup": "Genel",
-   "kategori": "Genel"
-  },
-  {
    "id": "3e8f6ed4cfed",
    "tarih": "2026-11-27",
    "kaynak": "Hackread",
@@ -547,46 +647,6 @@
    "kategori": "Genel"
   },
   {
-   "id": "3b8d0a7e0d03",
-   "tarih": "2026-11-27",
-   "kaynak": "Dark Reading",
-   "baslik": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-   "ozet": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-   "grup": "Genel",
-   "kategori": "Genel"
-  },
-  {
-   "id": "f15e463bcbac",
-   "tarih": "2026-11-26",
-   "kaynak": "Hackread",
-   "baslik": "Facebook Ads for Fake Wallpapers Spread SYS010 Malware on Windows",
-   "url": "https://hackread.com/facebook-ads-fake-wallpapers-sys010-malware-windows/",
-   "ozet": "Fake animated wallpaper ads on Facebook are being used to spread malware that targets Meta business accounts, steals&#8230;",
-   "grup": "Microsoft",
-   "kategori": "Zararlı Yazılım"
-  },
-  {
-   "id": "ecfd160b2eed",
-   "tarih": "2026-11-26",
-   "kaynak": "Hackread",
-   "baslik": "Hackers used Hugging Face’s AI site builder to create fake Microsoft login pages",
-   "url": "https://hackread.com/hackers-hugging-face-ai-site-builder-fake-microsoft-login-pages/",
-   "ozet": "Researchers found 42 phishing pages on Hugging Face Spaces, 29 built via its DeepSite AI app. The pages impersonated Microsoft, PayPal and 26 other brands.",
-   "grup": "Microsoft",
-   "kategori": "Genel"
-  },
-  {
-   "id": "dd168b1ec489",
-   "tarih": "2026-11-26",
-   "kaynak": "Dark Reading",
-   "baslik": "Cyprus Becomes Espionage Target for Iranian Hackers",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
-   "ozet": "A previously undocumented Iranian threat group called &quot;Volant Manticore&quot; is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.",
-   "grup": "Genel",
-   "kategori": "APT / Tehdit Aktörü"
-  },
-  {
    "id": "97f2b8403b12",
    "tarih": "2026-11-25",
    "kaynak": "Schneier on Security",
@@ -594,36 +654,6 @@
    "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
    "ozet": "Daniel Meissler is tracking incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.",
    "grup": "Genel",
-   "kategori": "Genel"
-  },
-  {
-   "id": "7c0a30093497",
-   "tarih": "2026-11-25",
-   "kaynak": "Dark Reading",
-   "baslik": "Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-   "ozet": "From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.",
-   "grup": "Genel",
-   "kategori": "Genel"
-  },
-  {
-   "id": "7968afa19ba3",
-   "tarih": "2026-11-25",
-   "kaynak": "Dark Reading",
-   "baslik": "AI Is Exposing Problems Security Has Lived With for Years",
-   "url": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
-   "ozet": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
-   "grup": "Genel",
-   "kategori": "Genel"
-  },
-  {
-   "id": "718495461e01",
-   "tarih": "2026-11-25",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "Microsoft remediates Azure flaw following attacks against Norwegian energy giants",
-   "url": "https://www.cybersecuritydive.com/news/microsoft-remediates-azure-flaw-following-attacks-against-norwegian-energy/875755/",
-   "ozet": "Microsoft released a security update, but still recommends customers rotate credentials and secrets.",
-   "grup": "Microsoft",
    "kategori": "Genel"
   },
   {
@@ -655,16 +685,6 @@
    "ozet": "Google has released an emergency security update addressing CVE-2026-134401, a Critical vulnerability in Google Chrome that could allow a remote attacker to execute arbitrary code outside the browser sandbox after a victim loads a specially crafted HTML page. The vulnerability is caused by improper ",
    "grup": "Google",
    "kategori": "Zafiyet"
-  },
-  {
-   "id": "1f5f949117f5",
-   "tarih": "2026-11-24",
-   "kaynak": "Schneier on Security",
-   "baslik": "We Get the Infrastructure We Pay For",
-   "url": "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
-   "ozet": "This essay originally appeared as part of a round table in The Free Press entitled &#8220;Is America’s Infrastructure Under Attack?&#8221; Microsoft, the FAA, banks, United Airlines, the NSA&#8212;it&#8217;s been a really bad week in cyberspace. But, amazing as it might seem, these are not related. ",
-   "grup": "Genel",
-   "kategori": "Genel"
   },
   {
    "id": "ee3f09bdbb08",
