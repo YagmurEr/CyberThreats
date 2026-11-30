@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-29T22:10:59+00:00",
+ "guncelleme": "2026-11-30T10:00:20+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -43,7 +43,8 @@
   },
   {
    "kaynak": "Hackread",
-   "durum": "hata"
+   "durum": "ok",
+   "adet": 10
   },
   {
    "kaynak": "SOC Prime",
@@ -52,6 +53,174 @@
   }
  ],
  "haberler": [
+  {
+   "id": "f2a82614b2cb",
+   "tarih": "2026-11-30",
+   "kaynak": "Help Net Security",
+   "baslik": "Building a SOC team that stays means giving analysts a career path",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/",
+   "ozet": "In this Help Net Security video, Doron Davidson, General Manager of CyberProof, explains how to build a SOC team people stay on. He says retention is not mainly an HR problem. Analysts leave when they stop learning, stop growing, or lose trust in management. Davidson describes three stages. First, i",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Kalıcı bir SOC ekibi oluşturmak, analistlere bir kariyer yolu sunmak demektir",
+   "ozetTr": "Bu Help Net Security videosunda, CyberProof Genel Müdürü Doron Davidson, çalışanların ayrılmadığı bir SOC ekibinin nasıl kurulacağını açıklıyor. Ona göre, çalışanların işte kalması esas olarak bir İK sorunu değildir. Analistler, öğrenmeyi bıraktıklarında, gelişmeyi durdurduklarında ya da yönetime olan güvenlerini yitirdiklerinde işten ayrılırlar. Davidson üç aşamadan bahsediyor. İlk olarak, i"
+  },
+  {
+   "id": "dbcd5a8bfae5",
+   "tarih": "2026-11-30",
+   "kaynak": "Help Net Security",
+   "baslik": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
+   "ozet": "A previously undocumented phishing kit called MadApe is giving its operators access to Microsoft 365 accounts without collecting a password on any of its phishing pages, Group-IB&#8217;s threat intelligence team has revealed. The kit abuses Microsoft&#8217;s Device Code authentication. If the sign-i",
+   "grup": "Microsoft",
+   "kategori": "Kimlik Avı",
+   "baslikTr": "MadApe kimlik avı kiti, şifre sormadan Microsoft 365 erişim bilgilerini çalıyor",
+   "ozetTr": "Group-IB’nin tehdit istihbarat ekibi, MadApe adlı ve daha önce belgelenmemiş bir kimlik avı kitinin, operatörlerine herhangi bir kimlik avı sayfasında şifre toplamadan Microsoft 365 hesaplarına erişim imkânı sağladığını ortaya çıkardı. Bu kit, Microsoft’un Cihaz Kodu kimlik doğrulama sistemini kötüye kullanıyor. Oturum açma"
+  },
+  {
+   "id": "b6e39987b684",
+   "tarih": "2026-11-30",
+   "kaynak": "Help Net Security",
+   "baslik": "Hottest cybersecurity open-source tools of the month: November 2026",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/",
+   "ozet": "Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Fireperf: Open-source network testing tool for firewalls and routers The IPFire project has released fireperf, a",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Ayın en popüler siber güvenlik açık kaynak araçları: Kasım 2026",
+   "ozetTr": "Burada, çeşitli ortamlarda güvenlik düzeyini artırma yetenekleriyle dikkat çeken, özenle seçilmiş ve dikkate değer açık kaynaklı siber güvenlik çözümleri sunulmaktadır. Fireperf: Güvenlik duvarları ve yönlendiriciler için açık kaynaklı ağ test aracı IPFire projesi, fireperf adlı bir"
+  },
+  {
+   "id": "9df17c2283c6",
+   "tarih": "2026-11-30",
+   "kaynak": "GBHackers",
+   "baslik": "Azalea Agent Malware Targets Ukrainian Government Through Fake Military Funding Emails",
+   "url": "https://gbhackers.com/azalea-agent-malware/",
+   "ozet": "A spear-phishing campaign against Ukrainian government bodies. It uses a fake military funding letter to deliver Azalea Agent 1.21.3, a .NET remote access trojan sold as malware-as-a-service. The email was sent from an account on the government domain sm.gov.ua to recipients on dn.gov.ua, the Donets",
+   "grup": "Genel",
+   "kategori": "Zararlı Yazılım",
+   "baslikTr": "Azalea Agent kötü amaçlı yazılımı, sahte askeri fon e-postaları yoluyla Ukrayna hükümetini hedef alıyor",
+   "ozetTr": "Ukrayna devlet kurumlarına yönelik bir mızrak balıkçılığı kampanyası. Bu kampanya, “malware-as-a-service” (hizmet olarak sunulan kötü amaçlı yazılım) olarak satılan bir .NET uzaktan erişim truva atı olan Azalea Agent 1.21.3’ü yaymak için sahte bir askeri fon mektubu kullanıyor. E-posta, sm.gov.ua devlet etki alanındaki bir hesaptan, Donetsk'e ait dn.gov.ua etki alanındaki alıcılara gönderilmiştir."
+  },
+  {
+   "id": "99978832e2d6",
+   "tarih": "2026-11-30",
+   "kaynak": "GBHackers",
+   "baslik": "Rhysida Hackers Use AI Assistant in Cyberattacks, Target Backups and Encrypt Servers",
+   "url": "https://gbhackers.com/ai-assistant-cyberattacks/",
+   "ozet": "A Rhysida ransomware affiliate ran live intrusions with an open-source AI coding agent, then deleted victims&#8217; backups before encrypting their servers. CloudSEK researchers found the operator&#8217;s complete working environment on an exposed staging server. It held custom command-and-control t",
+   "grup": "Genel",
+   "kategori": "Fidye Yazılımı",
+   "baslikTr": "Rhysida Hackerları Siber Saldırılarda Yapay Zeka Asistanını Kullanıyor, Yedeklemeleri Hedef Alıyor ve Sunucuları Şifreliyor",
+   "ozetTr": "Bir Rhysida fidye yazılımı ortağı, açık kaynaklı bir yapay zeka kodlama aracını kullanarak canlı saldırılar gerçekleştirdi ve ardından kurbanların yedeklerini sildikten sonra sunucularını şifreledi. CloudSEK araştırmacıları, açıkta kalan bir hazırlık sunucusunda operatörün tüm çalışma ortamını tespit etti. Bu ortamda özelleştirilmiş komuta ve kontrol t"
+  },
+  {
+   "id": "9413ce11cce4",
+   "tarih": "2026-11-30",
+   "kaynak": "SecurityWeek",
+   "baslik": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+   "ozet": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK&#8217;s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "İngiltere’nin En Çok Harcama Yapan Devlet Kurumu, Bir Siber Saldırıya Uğradığını Doğruladı",
+   "ozetTr": "Birleşik Krallık Çalışma ve Emeklilik Bakanlığı, kasıtlı bir siber saldırı nedeniyle sistemlerini devre dışı bıraktı. “Birleşik Krallık’ın En Çok Harcama Yapan Devlet Kurumu, Bir Siber Saldırıya Uğradığını Doğruladı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
+   "id": "8a483a705939",
+   "tarih": "2026-11-30",
+   "kaynak": "GBHackers",
+   "baslik": "New Balance Japan Data Breach Exposes Up to 3.74 Million Customer Records",
+   "url": "https://gbhackers.com/new-balance-japan-data-breach/",
+   "ozet": "New Balance Japan disclosed on November 26, 2026, that up to 3.74 million customer records from its official online store may have been exposed after an unauthorized party accessed KARTE, a customer analytics and marketing platform operated by Plaid Inc. The company’s breach notice said Plaid report",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "New Balance Japonya’daki Veri İhlali, 3,74 Milyona Kadar Müşteri Kayıtını Açığa Çıkardı",
+   "ozetTr": "New Balance Japonya, 26 Kasım 2026 tarihinde, yetkisiz bir tarafın Plaid Inc. tarafından işletilen müşteri analizi ve pazarlama platformu KARTE’ye erişim sağlamasının ardından, resmi çevrimiçi mağazasından en fazla 3,74 milyon müşteri kaydının sızmış olabileceğini açıkladı. Şirketin veri ihlali bildiriminde, Plaid’in raporuna göre"
+  },
+  {
+   "id": "5d885b0f565e",
+   "tarih": "2026-11-30",
+   "kaynak": "BleepingComputer",
+   "baslik": "easyDNS data breach exposes customer personal info, AWS keys",
+   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "ozet": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "easyDNS veri sızıntısı, müşterilerin kişisel bilgilerini ve AWS anahtarlarını açığa çıkardı",
+   "ozetTr": "Kanadalı alan adı kayıt kuruluşu easyDNS, geçen hafta saldırganların AWS hesabına izinsiz erişim sağlayarak bazı müşterilerin kişisel bilgilerini ve AWS anahtarlarını çaldığını açıkladı. [...]"
+  },
+  {
+   "id": "53c93a9854fb",
+   "tarih": "2026-11-30",
+   "kaynak": "The Hacker News",
+   "baslik": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "ozet": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exp",
+   "grup": "Google",
+   "kategori": "Zararlı Yazılım",
+   "baslikTr": "Android Kötü Amaçlı Yazılımı 182 Bankayı Hedef Alıyor ve Yapay Zeka Kullanarak En Çok Paraya Sahip Kurbanları Buluyor",
+   "ozetTr": "Siber güvenlik araştırmacıları, 56 ülke ve bölgede bulunan 182 banka ile 38 kripto para ve ödeme platformunun kimliğine bürünmek üzere tasarlanmış, Godfather Tech (教父科技) adlı bir Android bankacılık ve kripto para kötü amaçlı yazılımının ayrıntılarını açıkladı. Bu bulgular, CloudSEK tarafından bir istisna keşfedildikten sonra ayrıntılı olarak açıklandı."
+  },
+  {
+   "id": "53118325eeeb",
+   "tarih": "2026-11-30",
+   "kaynak": "Help Net Security",
+   "baslik": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/",
+   "ozet": "In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team works with police, hospitals and public transport decides where security money goes. He talks about risk-based budgeting, plans to test an open-source alternative to Micro",
+   "grup": "Microsoft",
+   "kategori": "Genel",
+   "baslikTr": "Zürih’in CISO’su, Microsoft 365, izinsiz yapay zeka projeleri ve sabah saat 3’teki olaylar hakkında konuştu",
+   "ozetTr": "Help Net Security’ye verdiği bu röportajda, Zürih Belediyesi Bilgi Güvenliği Direktörü (CISO) René Christian Gehlen, güvenlik ekibinin polis, hastaneler ve toplu taşıma kurumlarıyla işbirliği içinde çalıştığı bir şehrin, güvenlik bütçesinin nasıl tahsis edildiğini açıklıyor. Risk temelli bütçeleme ve Micro’ya alternatif bir açık kaynaklı yazılımı test etme planları hakkında konuşuyor."
+  },
+  {
+   "id": "3d5f4963b823",
+   "tarih": "2026-11-30",
+   "kaynak": "GBHackers",
+   "baslik": "College Board Hit by AI-Powered Cyberattack Exposing Student Account Information",
+   "url": "https://gbhackers.com/college-board-hit-by-ai-powered-cyberattack/",
+   "ozet": "College Board disclosed unauthorized activity that exposed basic account information for some users and, in some cases, allowed attackers to reset passwords. The incident affected systems used to create College Board accounts and submit CSS Profile applications for financial aid. Existing users can ",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "College Board, Öğrenci Hesap Bilgilerini Açığa Çıkaran Yapay Zeka Destekli Bir Siber Saldırıya Uğradı",
+   "ozetTr": "College Board, bazı kullanıcıların temel hesap bilgilerini açığa çıkaran ve bazı durumlarda saldırganların şifreleri sıfırlamasına olanak tanıyan yetkisiz bir faaliyet olduğunu açıkladı. Bu olay, College Board hesaplarının oluşturulması ve mali yardım için CSS Profile başvurularının yapılması amacıyla kullanılan sistemleri etkiledi. Mevcut kullanıcılar "
+  },
+  {
+   "id": "3d5994da4325",
+   "tarih": "2026-11-30",
+   "kaynak": "The Hacker News",
+   "baslik": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "ozet": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Erlang/OTP’deki kritik TLS güvenlik açığı, saldırganların sunucuların kimliğine bürünmesine ve şifreli trafiği ele geçirmesine yol açabilir",
+   "ozetTr": "Erlang/Open Telecom Platform (OTP) TLS istemci uygulamasında, bir saldırganın meşru bir HTTPS/TLS sunucusu gibi davranarak şifreli iletişimi ele geçirmek için istismar edebileceği kritik bir güvenlik açığı ortaya çıkmıştır. CVE-2026-124286 numarasıyla takip edilen bu güvenlik açığı, 9 CVSS puanı taşımaktadır."
+  },
+  {
+   "id": "308363ee452f",
+   "tarih": "2026-11-30",
+   "kaynak": "Help Net Security",
+   "baslik": "Why the current security turmoil is CISOs’ best opportunity in years",
+   "url": "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/",
+   "ozet": "Looking at recent headlines and news coverage, it is no wonder that many CISOs are feeling under pressure. Faced with the current tsunami of security breaches, supply chain issues, AI hacking tools, and the seemingly endless critical vulnerabilities, those of us working in cybersecurity have the fol",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Neden mevcut güvenlik kargaşası, CISO’lar için son yılların en iyi fırsatıdır?",
+   "ozetTr": "Son zamanlardaki manşetlere ve haberlere bakıldığında, birçok CISO’nun baskı altında hissetmesi hiç de şaşırtıcı değil. Güvenlik ihlalleri, tedarik zinciri sorunları, yapay zeka tabanlı siber saldırı araçları ve bitmek bilmeyen kritik güvenlik açıklarından oluşan bu dev dalga karşısında, siber güvenlik alanında çalışan bizler…"
+  },
+  {
+   "id": "0f808e4b9c4b",
+   "tarih": "2026-11-30",
+   "kaynak": "GBHackers",
+   "baslik": "818 Fake Banking Websites Target Customers of Over 170 U.S. Banks in Phishing Campaign",
+   "url": "https://gbhackers.com/818-fake-banking-websites/",
+   "ozet": "A phishing operation is targeting American bank customers as holiday spending begins. 818 fake banking sites designed to steal customer logins at more than 170 U.S. banks and credit unions. The campaign is still growing, and new domains were registered as recently as mid-November. KELA calls the ope",
+   "grup": "Genel",
+   "kategori": "Kimlik Avı",
+   "baslikTr": "818 sahte banka web sitesi, bir kimlik hırsızlığı kampanyası kapsamında 170'den fazla ABD bankasının müşterilerini hedef alıyor",
+   "ozetTr": "Tatil sezonundaki harcamalar başlarken, bir kimlik avı operasyonu Amerikalı banka müşterilerini hedef alıyor. 170’den fazla ABD bankası ve kredi birliğinde müşterilerin giriş bilgilerini çalmak üzere tasarlanmış 818 sahte bankacılık sitesi tespit edildi. Kampanya hâlâ büyümeye devam ediyor ve en son Kasım ortasında yeni alan adları kaydedildi. KELA bu operasyonu"
+  },
   {
    "id": "efd756497fad",
    "tarih": "2026-11-29",
@@ -63,18 +232,6 @@
    "kategori": "Genel",
    "baslikTr": "Webz.io, aylık ücretsiz krediler sunan self-servis dark web API’lerini piyasaya sürdü",
    "ozetTr": "Webz.io, güvenlik ekiplerinin ele geçirilmiş hesapları, çalınan oturum çerezlerini, açığa çıkan API anahtarlarını ve kuruluşlarıyla ilgili yeraltı tartışmalarını ortaya çıkarmalarına yardımcı olmak amacıyla beş adet self-servis dark web API’si piyasaya sürdü. Bu API’ler, aylık 5 dolarlık ücretsiz kredi ve kullandıkça öde fiyatlandırma modelini içeriyor. [...]"
-  },
-  {
-   "id": "b67267124866",
-   "tarih": "2026-11-29",
-   "kaynak": "Help Net Security",
-   "baslik": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
-   "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
-   "ozet": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to",
-   "grup": "Microsoft",
-   "kategori": "Zafiyet",
-   "baslikTr": "Haftanın özeti: Microsoft Entra Connect Health’teki güvenlik açığı istismar edildi, GL.iNet bulut sistemi ele geçirildi",
-   "ozetTr": "İşte geçen haftanın en ilginç haberlerinden, makalelerinden, röportajlarından ve videolarından bir özet: Xalgorix: Açık kaynaklı yapay zeka sızma testi aracı Xalgorix, herhangi bir raporlama yapmadan önce kendi çalışmalarını kontrol eder. Ana ajanı bir hata bulduğunda, ikinci bir ajanın"
   },
   {
    "id": "8ca8ad8d1113",
@@ -101,18 +258,6 @@
    "ozetTr": "New Balance Japonya, çevrimiçi mağazasından 3,74 milyon müşteri kaydının sızmasına yol açan, üçüncü taraf kaynaklı bir veri ihlali yaşadığını duyurdu. [...]"
   },
   {
-   "id": "f9e1d6fceb90",
-   "tarih": "2026-11-28",
-   "kaynak": "GBHackers",
-   "baslik": "Hackers Set Freezer Controls to 100°C, Then Lock Technicians Out of the System",
-   "url": "https://gbhackers.com/hackers-set-freezer-controls-to-100c/",
-   "ozet": "Attackers compromised the remote cold-chain management platform of Salamerija Alpija, a meat-processing plant run by the Tolmin Agricultural Cooperative in Slovenia. They pushed freezer chamber setpoints to 100°C. The intrusion was disclosed on November 26, 2026, and is the latest in a run of attack",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Bilgisayar korsanları dondurucu ayarlarını 100 °C’ye ayarladı, ardından teknisyenlerin sisteme erişimini engelledi",
-   "ozetTr": "Saldırganlar, Slovenya’daki Tolmin Tarım Kooperatifi tarafından işletilen et işleme tesisi Salamerija Alpija’nın uzaktan soğuk zincir yönetim platformunu ele geçirdi. Dondurucu odalarının ayar değerlerini 100 °C’ye yükselttiler. Saldırı, 26 Kasım 2026 tarihinde kamuoyuna duyuruldu ve bir dizi saldırının en sonuncusu oldu."
-  },
-  {
    "id": "ed56aac972a3",
    "tarih": "2026-11-28",
    "kaynak": "The Hacker News",
@@ -123,54 +268,6 @@
    "kategori": "Genel",
    "baslikTr": "pCloud Şifre Yöneticisi, E-posta Adreslerinin Açığa Çıkması ve Giriş Denemelerini İçeren Bir Siber Saldırıya Uğradı",
    "ozetTr": "Kullanıcıların hesaplarına bilinmeyen cihazların bağlandığını bildirmelerinin ardından, platformlar arası şifre yöneticisi pCloud Pass, bir siber saldırının hedefi olduğunu doğruladı. İsviçreli şirket, yaptığı açıklamada, “pCloud Pass’ı hedef alan bir siber saldırı meydana geldi; ancak bu saldırı, pCloud ekibi tarafından derhal kontrol altına alındı” dedi."
-  },
-  {
-   "id": "ce3b56fdd428",
-   "tarih": "2026-11-28",
-   "kaynak": "GBHackers",
-   "baslik": "Boston Scientific Data Breach – Hackers Steal Personal Information via Voice Phishing Attack",
-   "url": "https://gbhackers.com/boston-scientific-data-breach/",
-   "ozet": "Boston Scientific has confirmed that a voice phishing (vishing) intrusion exposed personal and medical-related data from its cloud-based IT business applications. The medical technology company began sending breach notices to individuals across multiple U.S. states after it filed a sample notificati",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Boston Scientific Veri İhlali – Bilgisayar korsanları, sesli oltalama saldırısı yoluyla kişisel bilgileri çaldı",
-   "ozetTr": "Boston Scientific, bir sesli dolandırıcılık (vishing) saldırısı sonucu bulut tabanlı BT iş uygulamalarından kişisel ve tıbbi verilerin sızdığını doğruladı. Tıbbi teknoloji şirketi, örnek bir bildirim sunmasının ardından ABD’nin çeşitli eyaletlerinde yaşayan kişilere veri ihlali bildirimleri göndermeye başladı."
-  },
-  {
-   "id": "ac07f1de7a56",
-   "tarih": "2026-11-28",
-   "kaynak": "GBHackers",
-   "baslik": "pCloud Pass Hit by Cyberattack, Exposing User Emails and Triggering Suspicious Login Alerts",
-   "url": "https://gbhackers.com/pcloud-pass-hit-by-cyberattack/",
-   "ozet": "pCloud has confirmed a cyberattack on its pCloud Pass password manager service. The attack exposed a small number of user email addresses and produced automated &#8220;You connected a new device&#8221; alerts. The company says it contained the incident quickly. It says the attack was limited to pClo",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "pCloud Pass siber saldırıya uğradı; bu saldırı sonucunda kullanıcıların e-postaları açığa çıktı ve şüpheli oturum açma uyarıları tetiklendi",
-   "ozetTr": "pCloud, pCloud Pass şifre yöneticisi hizmetine yönelik bir siber saldırı yaşandığını doğruladı. Saldırı sonucunda az sayıda kullanıcının e-posta adresi ifşa oldu ve otomatik olarak “Yeni bir cihaz bağladınız” uyarıları gönderildi. Şirket, olayı hızla kontrol altına aldığını belirtti. Saldırının pCloud ile sınırlı kaldığını ifade etti."
-  },
-  {
-   "id": "4fef04fc5252",
-   "tarih": "2026-11-28",
-   "kaynak": "GBHackers",
-   "baslik": "Telegram Warns iPhone Users of Widespread Cyberattacks Exploiting Outdated iOS Versions",
-   "url": "https://gbhackers.com/telegram-warns-iphone-users-cyberattacks/",
-   "ozet": "Telegram pushed an in-app notice on November 27 telling iPhone users on outdated iOS builds. The message warns that obsolete releases carry unpatched memory-corruption defects that expose accounts and data. It directs users to Settings, General, Software Update to install the latest release. The wor",
-   "grup": "Apple",
-   "kategori": "Zafiyet",
-   "baslikTr": "Telegram, iPhone kullanıcılarını, güncel olmayan iOS sürümlerini istismar eden yaygın siber saldırılar konusunda uyarıyor",
-   "ozetTr": "Telegram, 27 Kasım’da eski iOS sürümlerini kullanan iPhone kullanıcılarına yönelik bir uygulama içi bildirim yayınladı. Mesajda, eski sürümlerin, hesapları ve verileri tehlikeye atan ve henüz yamalanmamış bellek bozulması kusurları içerdiği konusunda uyarıda bulunuluyor. Kullanıcılar, en son sürümü yüklemek için Ayarlar > Genel > Yazılım Güncelleme bölümüne yönlendiriliyor. Sorun"
-  },
-  {
-   "id": "47bf7b206252",
-   "tarih": "2026-11-28",
-   "kaynak": "GBHackers",
-   "baslik": "12-Year-Old Linux Kernel Flaw Allows Hackers to Take Over Servers Without Passwords",
-   "url": "https://gbhackers.com/12-year-old-linux-kernel-flaw/",
-   "ozet": "A pre-authentication heap overflow in the Linux kernel&#8217;s in-kernel NFS server, nfsd, went undetected for 12 years. Tracked as CVE-2026-99362 and dubbed NFS2ROOT, it carries a CVSS 3.1 score of 9.8. A single unauthenticated TCP connection to port 2049 corrupts kernel memory and ends in a root s",
-   "grup": "Linux Kernel",
-   "kategori": "Genel",
-   "baslikTr": "12 Yıllık Linux Çekirdek Açığı, Bilgisayar Korsanlarının Şifre Kullanmadan Sunucuları Ele Geçirmesine Olanak Sağlıyor",
-   "ozetTr": "Linux çekirdeğinin çekirdek içi NFS sunucusu olan nfsd’de bulunan, kimlik doğrulama öncesi bir yığın taşması (heap overflow) 12 yıl boyunca fark edilmeden kaldı. CVE-2026-99362 olarak takip edilen ve NFS2ROOT olarak adlandırılan bu güvenlik açığı, CVSS 3.1 puanlamasına göre 9,8 puan almıştır. 2049 numaralı bağlantı noktasına yapılan tek bir kimlik doğrulaması yapılmamış TCP bağlantısı, çekirdek belleğini bozar ve root ayrıcalıklarına yol açar."
   },
   {
    "id": "2607e0272e79",
@@ -204,21 +301,7 @@
    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
    "ozet": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has b",
    "grup": "Genel",
-   "kategori": "APT / Tehdit Aktörü",
-   "baslikTr": "Vietnam ile bağlantılı olduğu sanılan hackerlar, Güney Çin Denizi’ndeki casusluk kampanyasında Güneydoğu Asya’yı hedef alıyor",
-   "ozetTr": "Vietnam tarafından desteklenen bir siber saldırı grubunun, Güney Çin Denizi’ndeki savunma ve askeri anlaşmalar hakkında istihbarat toplamak amacıyla Güneydoğu Asya’daki askeri, hükümet ve yasama kurumlarını hedef alan saldırılar gerçekleştirdiği öne sürülüyor. SOCRadar tarafından ayrıntılı olarak açıklanan ve daha önce kayıtlara geçmemiş bu saldırı dizisi, b"
-  },
-  {
-   "id": "e1ccd20a1f2e",
-   "tarih": "2026-11-27",
-   "kaynak": "Help Net Security",
-   "baslik": "Product showcase: Norton helps Claude users uncover the telltale signs of fraud",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/product-showcase-norton-claude-scam-detection/",
-   "ozet": "The Norton connector for Claude brings the company&#8217;s Genie AI-powered scam detection capabilities into the chatbot. Users can submit suspicious emails, text messages, screenshots, and links for analysis, as well as ask questions about cybersecurity, privacy, and identity protection. The integr",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Ürün tanıtımı: Norton, Claude kullanıcılarının dolandırıcılığın belirgin işaretlerini ortaya çıkarmalarına yardımcı oluyor",
-   "ozetTr": "Claude için geliştirilen Norton eklentisi, şirketin Genie yapay zeka destekli dolandırıcılık tespit özelliklerini sohbet robotuna entegre ediyor. Kullanıcılar, şüpheli e-postaları, kısa mesajları, ekran görüntülerini ve bağlantıları analiz için gönderebilir; ayrıca siber güvenlik, gizlilik ve kimlik koruması konularında sorular sorabilirler. Entegrasyon"
+   "kategori": "APT / Tehdit Aktörü"
   },
   {
    "id": "db4a5f90bd41",
@@ -228,9 +311,7 @@
    "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
    "ozet": "Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWee",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Diğer Haberler: Tankerlere Yönelik Siber Saldırılar, AB Kuantum Yasası, VirusTotal’ın Yeni Özellikleri",
-   "ozetTr": "Gözden kaçmış olabilecek dikkat çekici haberler: RansomwareHelp’in fidye ödemelerinden kazanç elde etmekle suçlanması, ABD Tarım Bakanlığı’nın (USDA) ödeme sistemlerinde yaşanan güvenlik ihlali, siber güvenlik şirketi Radware’in hacklenmesi. “Diğer Haberler: Tankerlere Yönelik Siber Saldırılar, AB Kuantum Yasası, VirusTotal’ın Yeni Özellikleri” başlıklı yazı ilk olarak SecurityWee’de yayınlandı."
+   "kategori": "Genel"
   },
   {
    "id": "cd9144b6b215",
@@ -240,21 +321,7 @@
    "url": "https://hackread.com/fake-car-diagnostic-tools-github-repair-shops-malware/",
    "ozet": "16 fake GitHub repositories were found using real automotive code and AI-written READMEs to lure technicians into installing malware that could steal automaker logins.",
    "grup": "Genel",
-   "kategori": "Zararlı Yazılım",
-   "baslikTr": "GitHub’da Bulunan Sahte Araç Teşhis Araçları, Kötü Amaçlı Yazılımlarla Tamirhaneleri Hedef Alıyor",
-   "ozetTr": "Teknisyenleri, otomobil üreticilerinin giriş bilgilerini çalabilecek kötü amaçlı yazılımları yüklemeye ikna etmek amacıyla gerçek otomotiv kodları ve yapay zeka tarafından yazılmış README dosyaları kullanılan 16 sahte GitHub deposu tespit edildi."
-  },
-  {
-   "id": "ca0dc6333c11",
-   "tarih": "2026-11-27",
-   "kaynak": "Help Net Security",
-   "baslik": "AI raises new questions about what penetration testing proves",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/crest-ai-threat-led-penetration-testing/",
-   "ozet": "AI is becoming an established part of threat-led penetration testing (TLPT), with 81% of surveyed providers using the technology beyond experimentation, according to research from CREST. The study, AI and the Future of Threat-Led Penetration Testing: Capability, Control and Credible Assurance, draws",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Yapay zeka, sızma testlerinin neyi kanıtladığına dair yeni sorular ortaya atıyor",
-   "ozetTr": "CREST’in araştırmasına göre, yapay zeka (AI), tehdit odaklı sızma testlerinin (TLPT) ayrılmaz bir parçası haline geliyor; ankete katılan hizmet sağlayıcıların %81’i bu teknolojiyi deneme aşamasının ötesinde kullanıyor. “Yapay Zeka ve Tehdit Odaklı Sızma Testlerinin Geleceği: Yetenek, Kontrol ve Güvenilir Güvence” başlıklı çalışma, şu sonuçlara varıyor:"
+   "kategori": "Zararlı Yazılım"
   },
   {
    "id": "c51ad7ce4d32",
@@ -264,9 +331,7 @@
    "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
    "ozet": "A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek.",
    "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Hex Paket Yöneticisi, Olası Bir Veri İhlali Konusunda Uyardı",
-   "ozetTr": "hex.pm’deki bir güvenlik açığı, bilgisayar korsanlarının web sunucularında komutlar çalıştırmasına olanak tanıdı. Verilerde herhangi bir değişiklik olduğuna dair kanıt bulunamadı, ancak veritabanından yapılan okuma işlemleri günlüğe kaydedilmiyor. “Hex Paket Yöneticisi Olası Veri İhlali Konusunda Uyardı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+   "kategori": "Veri İhlali"
   },
   {
    "id": "c50ded1a2a68",
@@ -276,21 +341,7 @@
    "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
    "ozet": "This essay originally appeared in The Guardian. It&#8217;s an expanded version of the one I posted as &#8220;We Get the Infrastructure We Pay For.&#8221; It&#8217;s been a bad week for our computerized infrastructure. We&#8217;ve seen outages at Microsoft, the FAA, a handful of banks, United Airline",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Son Dönemdeki Kesintilerin Ekonomik Nedenleri Var",
-   "ozetTr": "Bu makale ilk olarak The Guardian’da yayımlandı. Bu, daha önce “Ödediğimiz Kadar Altyapı Alırız” başlığıyla yayınladığım makalenin genişletilmiş bir versiyonudur. Bilgisayarlı altyapımız açısından kötü bir hafta oldu. Microsoft, FAA, birkaç banka ve United Airlines’ta kesintiler yaşandı."
-  },
-  {
-   "id": "c33ac200edb1",
-   "tarih": "2026-11-27",
-   "kaynak": "BleepingComputer",
-   "baslik": "pCloud confirms password manager hack after suspicious login alerts",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "ozet": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "pCloud, şüpheli oturum açma uyarılarının ardından şifre yöneticisinin ele geçirildiğini doğruladı",
-   "ozetTr": "pCloud Pass şifre yöneticisi bir siber saldırıya uğradı; kullanıcılar, iki faktörlü kimlik doğrulama (2FA) etkin olmasına rağmen bilinmeyen cihazların hesaplarına bağlandığını bildirdi. [...]"
+   "kategori": "Genel"
   },
   {
    "id": "bdba96d745bb",
@@ -300,9 +351,7 @@
    "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
    "ozet": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, w",
    "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "İsviçre, Yapay Zeka Destekli Siber Saldırıların Kritik Altyapı İşletmecilerinin Sistemlerine Sızdığını Doğruladı",
-   "ozetTr": "Ülkenin siber güvenlik kurumu dün yaptığı açıklamada, yapay zeka ajanları kullanan saldırganların, teyit edilen beş saldırının dördünde İsviçreli kuruluşların bilgisayar sistemlerine sızdığını ve bunların ülkedeki bu tür ilk vakalar olduğunu belirtti. Saldırıların üçü kritik altyapı işletmecilerini hedef aldı ve bunlardan ikisi başarılı oldu, w"
+   "kategori": "Veri İhlali"
   },
   {
    "id": "b51246981f58",
@@ -312,9 +361,7 @@
    "url": "https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/",
    "ozet": "The software giant is responding to a breach that allowed unknown attackers to gain access to its GitHub environment.",
    "grup": "SAP",
-   "kategori": "Zafiyet",
-   "baslikTr": "SAP, kaynak kodunu etkileyen şüpheli bir saldırıyı araştırıyor",
-   "ozetTr": "Yazılım devi, kimliği bilinmeyen saldırganların GitHub ortamına erişim sağlamasına yol açan bir güvenlik ihlaline müdahale ediyor."
+   "kategori": "Zafiyet"
   },
   {
    "id": "9a5641a98b22",
@@ -324,33 +371,7 @@
    "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
    "ozet": "The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Cuma Günleri Kalamar Blogu: Newfoundland’daki Dev Kalamar",
-   "ozetTr": "Bu ikisinin ilginç bir geçmişi var. Her zamanki gibi, bu “squid” başlıklı yazıyı, benim ele almadığım haberlerdeki güvenlik konularını tartışmak için de kullanabilirsiniz. Blog denetim politikası."
-  },
-  {
-   "id": "99bc87f8212c",
-   "tarih": "2026-11-27",
-   "kaynak": "The Hacker News",
-   "baslik": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-   "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-   "ozet": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs direct",
-   "grup": "Genel",
-   "kategori": "Zararlı Yazılım",
-   "baslikTr": "Bilgisayar korsanları, uzaktan erişim amaçlı kötü amaçlı yazılım yaymak için resmi Q-Dir ve DesktopOK indirme dosyalarını Truva atı haline getiriyor",
-   "ozetTr": "Siber güvenlik araştırmacıları, SoftwareOK’un resmi web sitesi üzerinden dağıtılan Q-Dir ve DesktopOK kurulum dosyalarına müdahale edilen bir yazılım tedarik zinciri saldırısının ayrıntılarını açıkladı. “Kanıtlar, kötü amaçlı dosyaların yalnızca kullanıcıların programları doğrudan indirdiklerinde değil, aynı zamanda…”"
-  },
-  {
-   "id": "975d13cf6e53",
-   "tarih": "2026-11-27",
-   "kaynak": "Help Net Security",
-   "baslik": "FIFA hacked, cybercriminals claim access to sensitive internal records",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/",
-   "ozet": "Cybercriminals broke into FIFA’s systems and gained access to “a limited set of personal and business information,” world football’s governing body confirmed on Thursday. &#8220;FIFA is working closely with the relevant authorities, including law enforcement,&#8221; the Zurich-based football governi",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "FIFA'ya siber saldırı düzenlendi; siber suçlular, hassas iç kayıtlara erişim sağladıklarını iddia ediyor",
-   "ozetTr": "Dünya futbolunun yönetim organı Perşembe günü, siber suçluların FIFA’nın sistemlerine sızdığını ve “sınırlı miktarda kişisel ve ticari bilgiye” erişim sağladığını doğruladı. “FIFA, kolluk kuvvetleri de dahil olmak üzere ilgili makamlarla yakın işbirliği içinde çalışıyor,” dedi Zürih merkezli futbol yönetim kurulu"
+   "kategori": "Genel"
   },
   {
    "id": "92e8db8bf23b",
@@ -360,33 +381,7 @@
    "url": "https://socprime.com/blog/cve-2026-132165-drupal-fail2install-rce-exploited-in-the-wild/",
    "ozet": "Drupal administrators are facing an actively exploited vulnerability tracked as CVE-2026-132165, also known as Fail2Install, that can allow an unauthenticated attacker to force a live Drupal website back into its installation workflow. Under specific conditions, this can lead to complete site takeov",
    "grup": "Drupal",
-   "kategori": "Zafiyet",
-   "baslikTr": "CVE-2026-132165: Drupal’daki Fail2Install RCE güvenlik açığı gerçek ortamda istismar edildi",
-   "ozetTr": "Drupal yöneticileri, CVE-2026-132165 numarasıyla takip edilen ve Fail2Install olarak da bilinen, aktif olarak istismar edilen bir güvenlik açığıyla karşı karşıyadır. Bu güvenlik açığı, kimlik doğrulaması yapılmamış bir saldırganın, yayında olan bir Drupal web sitesini yeniden kurulum sürecine zorlamasına olanak tanıyabilir. Belirli koşullar altında bu durum, sitenin tamamen ele geçirilmesine yol açabilir."
-  },
-  {
-   "id": "7398662a36a5",
-   "tarih": "2026-11-27",
-   "kaynak": "Help Net Security",
-   "baslik": "In 2027, “the agent did it” stops being an excuse",
-   "url": "https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/",
-   "ozet": "Enterprises will come under growing pressure to establish accountability for autonomous AI agents in 2027, with regulators, corporate boards and insurers demanding evidence of how organizations govern automated decisions, manage access privileges and prevent operational disruption, according to Sail",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "2027 yılında, “bunu ajan yaptı” artık bir mazeret olmaktan çıkacak",
-   "ozetTr": "Sail’e göre, 2027 yılında işletmeler, otonom yapay zeka ajanlarının hesap verebilirliğini sağlamak konusunda giderek artan bir baskı altında kalacak; düzenleyici kurumlar, şirket yönetim kurulları ve sigorta şirketleri, kuruluşların otomatik kararları nasıl yönettiklerine, erişim ayrıcalıklarını nasıl idare ettiklerine ve operasyonel aksaklıkları nasıl önlediklerine dair kanıt talep edecek."
-  },
-  {
-   "id": "706168821faa",
-   "tarih": "2026-11-27",
-   "kaynak": "The Hacker News",
-   "baslik": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-   "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-   "ozet": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I fo",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "Yama uygulanmamış Cacti sıfır gün güvenlik açığı, misafir erişimi yoluyla sadece dört HTTP isteğiyle uzaktan kod yürütme (RCE) imkânı sağlıyor",
-   "ozetTr": "Açık kaynaklı bir ağ izleme aracı olan Cacti’de, uzaktan kod yürütme amacıyla istismar edilebilecek yeni bir sıfır gün güvenlik açığına ilişkin ayrıntılar ortaya çıktı. Henüz bir CVE tanımlayıcısı atanmamış olan kavram kanıtı (PoC) istismarı, 4HTTP2SHELL ve 4HTTP2ROOT olarak izlenmektedir. \"Ben fo"
+   "kategori": "Zafiyet"
   },
   {
    "id": "62ce00fb3a46",
@@ -396,21 +391,7 @@
    "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
    "ozet": "SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek.",
    "grup": "SAP",
-   "kategori": "Zafiyet",
-   "baslikTr": "SAP, siber saldırıyı doğruladı; kaynak kodunun ele geçirildiği bildiriliyor",
-   "ozetTr": "SAP, GitHub’da şüpheli bir faaliyet tespit etti; haberlere göre bilgisayar korsanları, çalınan çalışan jetonlarını kullanarak kaynak kodunu kopyalayıp değiştirmişler. “SAP Siber Saldırıyı Doğruladı, Kaynak Kodunun Ele Geçirildiği Bildirildi” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "564b5565654a",
-   "tarih": "2026-11-27",
-   "kaynak": "SecurityWeek",
-   "baslik": "100,000 Potentially Impacted by Colorado Data Breach",
-   "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
-   "ozet": "Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek.",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Colorado’daki Veri İhlalinden 100.000 Kişi Etkilenmiş Olabilir",
-   "ozetTr": "Bilgisayar korsanları, dijital kimlik ve belge depolama uygulaması myColorado’ya sızarak kullanıcıların yüklediği verilere erişti. “Colorado’daki Veri İhlalinden 100.000 Kişi Etkilenmiş Olabilir” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
+   "kategori": "Zafiyet"
   },
   {
    "id": "47ba8e3fb16d",
@@ -420,9 +401,7 @@
    "url": "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
    "ozet": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and automatically remediate threats across enterprise environments.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Matters.AI, Yapay Zeka Verilerinden Kaynaklanan Risklerle Mücadele Etmek Üzere Hindistan’ın En Büyük Siber Güvenlik Pre-Series A Yatırım Turunu Gerçekleştirdi",
-   "ozetTr": "Bu güvenlik girişimi, dört adet geleneksel güvenlik aracını, bağlam farkındalıklı yapay zeka kullanarak hassas verilerin izini süren, kullanıcı niyetini analiz eden ve kurumsal ortamlar genelinde tehditleri otomatik olarak gideren otonom bir platformda bir araya getiriyor."
+   "kategori": "Genel"
   },
   {
    "id": "3e8f6ed4cfed",
@@ -432,9 +411,7 @@
    "url": "https://hackread.com/what-happens-when-you-mine-crypto-in-game/",
    "ozet": "Learn how crypto mining games work, how they differ from real cryptocurrency mining, and what to know about rewards, withdrawals, costs and risks.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Gerçek Hayat Yerine Bir Oyunda Kripto Madenciliği Yaptığınızda Ne Olur?",
-   "ozetTr": "Kripto madenciliği oyunlarının nasıl işlediğini, gerçek kripto para madenciliğinden ne şekilde farklı olduklarını ve ödüller, para çekme işlemleri, maliyetler ve riskler hakkında neleri bilmeniz gerektiğini öğrenin."
+   "kategori": "Genel"
   },
   {
    "id": "3b8d0a7e0d03",
@@ -444,9 +421,7 @@
    "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
    "ozet": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "'Tanrı Modu'ndaki Kusurlar Sınır Kontrolünde Büyük Karışıklığa Neden Olabilir",
-   "ozetTr": "Saldırganlar, bu ülkelerin çevrimiçi vize ve göçmenlik sistemlerindeki çeşitli güvenlik açıklarını kullanarak yolcuların Nijerya, Etiyopya, Zambiya, Sri Lanka, Fiji ve Gana’ya girişlerini engelleyebilirdi."
+   "kategori": "Genel"
   },
   {
    "id": "f15e463bcbac",
