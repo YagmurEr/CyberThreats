@@ -1,1 +1,1452 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>SiberGündem Veri</title></head><body><p>Veri API: <a href="data/sibergundem-data.json">sibergundem-data.json</a></p></body></html>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SiberGündem — Aktif İstismar Edilen Zafiyetler ve KVKK İhlal Takibi</title>
+<meta name="description" content="CISA KEV kataloğundaki aktif istismar edilen zafiyetler, FIRST EPSS istismar olasılıkları, KEV dışı doğrulanmış istismarlar ve KVKK veri ihlali bildirimleri. Günlük güncellenen açık tehdit istihbaratı portalı.">
+<link rel="canonical" href="https://sibergundem.eclipta.tr/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="author" content="Eclipta Siber Güvenlik">
+<meta name="theme-color" content="#FBFAF8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1117" media="(prefers-color-scheme: dark)">
+<link rel="alternate" type="application/rss+xml" title="SiberGündem" href="https://yagmurer.github.io/CyberThreats/rss.xml">
+
+<!-- Açık Grafik (Facebook, LinkedIn, WhatsApp) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SiberGündem">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://sibergundem.eclipta.tr/">
+<meta property="og:title" content="SiberGündem — Aktif İstismar Edilen Zafiyetler ve KVKK İhlal Takibi">
+<meta property="og:description" content="CISA KEV, FIRST EPSS ve KVKK verilerini tek sayfada birleştiren günlük tehdit istihbaratı portalı. Risk skoruna göre önceliklendirilmiş zafiyet listesi.">
+<meta property="og:image" content="https://sibergundem.eclipta.tr/og-gorsel.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SiberGündem risk brifingi ekran görüntüsü">
+
+<!-- X / Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SiberGündem — Aktif İstismar Edilen Zafiyetler">
+<meta name="twitter:description" content="CISA KEV, FIRST EPSS ve KVKK verilerini tek sayfada birleştiren günlük tehdit istihbaratı portalı.">
+<meta name="twitter:image" content="https://sibergundem.eclipta.tr/og-gorsel.png">
+
+<!-- Yapılandırılmış veri -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sibergundem.eclipta.tr/#website",
+      "url": "https://sibergundem.eclipta.tr/",
+      "name": "SiberGündem",
+      "inLanguage": "tr-TR",
+      "description": "Açık tehdit istihbaratı portalı — CISA KEV, FIRST EPSS ve KVKK verileri",
+      "publisher": { "@id": "https://eclipta.tr/#organization" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://eclipta.tr/#organization",
+      "name": "Eclipta Siber Güvenlik",
+      "url": "https://eclipta.tr/",
+      "areaServed": "TR",
+      "knowsAbout": [
+        "Siber güvenlik",
+        "Zafiyet yönetimi",
+        "KVKK uyum danışmanlığı",
+        "Bilgi güvenliği yönetim sistemi",
+        "Tehdit istihbaratı"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://sibergundem.eclipta.tr/#dataset",
+      "name": "SiberGündem Tehdit İstihbaratı Veri Seti",
+      "description": "CISA KEV kataloğundaki aktif istismar edilen zafiyetler, FIRST EPSS istismar olasılıkları, KEV kataloğunda yer almayan doğrulanmış istismarlar, ürün sürüm ve destek sonu bilgisi ile KVKK veri ihlali bildirimleri. Günlük güncellenir.",
+      "url": "https://sibergundem.eclipta.tr/",
+      "inLanguage": "tr-TR",
+      "keywords": ["CVE", "CISA KEV", "EPSS", "zafiyet", "KVKK", "veri ihlali", "tehdit istihbaratı"],
+      "license": "https://opensource.org/licenses/MIT",
+      "creator": { "@id": "https://eclipta.tr/#organization" },
+      "isAccessibleForFree": true,
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://yagmurer.github.io/CyberThreats/data/kev.json",
+          "name": "KEV kayıtları (JSON)"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://yagmurer.github.io/CyberThreats/data/aktif_istismar.json",
+          "name": "KEV dışı aktif istismar kayıtları (JSON)"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://yagmurer.github.io/CyberThreats/data/kvkk_bildirim.json",
+          "name": "KVKK veri ihlali bildirimleri (JSON)"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/rss+xml",
+          "contentUrl": "https://yagmurer.github.io/CyberThreats/rss.xml",
+          "name": "RSS beslemesi"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* ══════════════════════════════════════════════════════════════
+   Konsept 4 — "Günlük Risk Brifingi"
+   Veri: CyberThreats deposu · gerçek veri
+   Renkler: config/izleme.json Eclipta paleti (marka renkleri değil)
+   İlke: kırmızı/amber/yeşil yalnızca risk durumu taşır
+   ══════════════════════════════════════════════════════════════ */
+:root {
+  --paper:#FBFAF8; --ink:#15181F; --ink-2:#4A5160; --ink-3:#8A92A3;
+  --rule:#E3E1DC; --rule-2:#CFCCC5; --card:#FFFFFF;
+  --sig-acil:#C0362C; --sig-acil-bg:#FBEDEB;
+  --sig-izle:#B07410; --sig-izle-bg:#FCF4E6;
+  --sig-temiz:#2F7A4F; --sig-temiz-bg:#EDF6F0;
+  --sig-notr:#5A6578; --sig-notr-bg:#F1F2F5;
+  --r:4px; color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0E1117; --ink:#E9EBEF; --ink-2:#A3ABBA; --ink-3:#6B7384;
+  --rule:#242A35; --rule-2:#333B49; --card:#141922;
+  --sig-acil:#E8705F; --sig-acil-bg:rgba(232,112,95,.1);
+  --sig-izle:#DDA03A; --sig-izle-bg:rgba(221,160,58,.1);
+  --sig-temiz:#5CB383; --sig-temiz-bg:rgba(92,179,131,.1);
+  --sig-notr:#7F889A; --sig-notr-bg:rgba(127,136,154,.1);
+  color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#0E1117; --ink:#E9EBEF; --ink-2:#A3ABBA; --ink-3:#6B7384;
+  --rule:#242A35; --rule-2:#333B49; --card:#141922;
+  --sig-acil:#E8705F; --sig-acil-bg:rgba(232,112,95,.1);
+  --sig-izle:#DDA03A; --sig-izle-bg:rgba(221,160,58,.1);
+  --sig-temiz:#5CB383; --sig-temiz-bg:rgba(92,179,131,.1);
+  --sig-notr:#7F889A; --sig-notr-bg:rgba(127,136,154,.1);
+  color-scheme:dark;}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);
+  font-family:'IBM Plex Sans',-apple-system,system-ui,sans-serif;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1100px;margin:0 auto}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
+
+.masthead{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
+  flex-wrap:wrap;padding:1rem 0 .75rem;border-bottom:2px solid var(--ink)}
+.mh-left{display:flex;align-items:baseline;gap:.625rem}
+.mh-mark{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:.75rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);
+  border:1px solid var(--rule-2);padding:.125rem .4375rem;border-radius:var(--r)}
+.mh-name{font-size:1.0625rem;font-weight:700;letter-spacing:-.015em}
+.mh-right{display:flex;align-items:center;gap:.875rem;font-size:.75rem;color:var(--ink-3)}
+.gh-link{color:var(--ink-3);transition:color .2s}.gh-link:hover{color:var(--accent)}
+.live{display:inline-flex;align-items:center;gap:.4375rem}
+.live i{width:7px;height:7px;border-radius:50%;background:var(--sig-temiz);
+  display:inline-block;animation:nabiz 2.2s ease-in-out infinite;
+  box-shadow:0 0 0 0 var(--sig-temiz)}
+@keyframes nabiz{
+  0%{opacity:1;box-shadow:0 0 0 0 rgba(47,122,79,.45)}
+  70%{opacity:.55;box-shadow:0 0 0 5px rgba(47,122,79,0)}
+  100%{opacity:1;box-shadow:0 0 0 0 rgba(47,122,79,0)}}
+@media (prefers-reduced-motion:reduce){.live i{animation:none}}
+.tbtn{font:inherit;font-size:.75rem;background:none;border:1px solid var(--rule-2);
+  color:var(--ink-2);padding:.1875rem .5rem;border-radius:var(--r);cursor:pointer}
+.tbtn:hover{border-color:var(--ink-2);color:var(--ink)}
+
+.lede{padding:1.5rem 0 1.25rem;border-bottom:1px solid var(--rule)}
+.lede-kicker{font-family:'IBM Plex Mono',monospace;font-size:.6875rem;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.5rem}
+.lede-h{font-size:clamp(1.5rem,4.2vw,2.125rem);font-weight:700;line-height:1.2;
+  letter-spacing:-.025em;text-wrap:balance;margin:0 0 .625rem;max-width:27ch}
+.lede-h b{color:var(--sig-acil);font-weight:700}
+.lede-p{font-size:.9375rem;color:var(--ink-2);max-width:66ch;margin:0}
+.lede-p+.lede-p{margin-top:.5rem}
+
+/* radar */
+.lede-grid{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:2.5rem;align-items:start}
+@media (max-width:920px){.lede-grid{grid-template-columns:1fr;gap:1.5rem}
+  .rdr-box{max-width:320px;margin:0 auto}}
+.rdr-box{min-width:0}
+.rdr{display:block;width:100%;height:auto;overflow:visible}
+.rdr-ring{fill:none;stroke:var(--rule-2);stroke-width:.6}
+.rdr-spoke{stroke:var(--rule-2);stroke-width:.4}
+.rdr-sweep{transform-origin:150px 150px;animation:rdrDon 6s linear infinite}
+@keyframes rdrDon{to{transform:rotate(360deg)}}
+.rdr-blip{animation:rdrParla 6s linear infinite;cursor:pointer}
+@keyframes rdrParla{0%{opacity:1}10%{opacity:.8}55%,100%{opacity:.26}}
+.rdr-blip:hover{opacity:1!important;stroke:var(--ink);stroke-width:1}
+@media (prefers-reduced-motion:reduce){
+  .rdr-sweep{display:none}.rdr-blip{animation:none;opacity:.8}}
+.rdr-mrk{font-family:'IBM Plex Mono',monospace;font-size:7px;fill:var(--ink-3)}
+.rdr-ctr{font-family:'IBM Plex Mono',monospace;font-weight:600;text-anchor:middle}
+.rdr-ctr-n{font-size:20px;fill:var(--ink)}
+.rdr-ctr-l{font-size:6.5px;fill:var(--ink-3);letter-spacing:.08em}
+.rdr-lgnd{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:.375rem;font-size:.625rem;color:var(--ink-3)}
+.rdr-lgnd span{display:inline-flex;align-items:center;gap:.3125rem}
+.rdr-lgnd i{width:7px;height:7px;border-radius:50%;display:inline-block}
+
+/* zaman penceresi */
+.win{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;
+  padding:.75rem 0;border-bottom:1px solid var(--rule)}
+.win-l{font-size:.75rem;color:var(--ink-3);font-weight:500;
+  letter-spacing:.06em;text-transform:uppercase}
+.seg{display:flex;border:1px solid var(--rule-2);border-radius:var(--r);overflow:hidden}
+.seg button{font:inherit;font-size:.75rem;font-weight:500;padding:.3125rem .6875rem;
+  background:var(--card);color:var(--ink-2);border:none;cursor:pointer;
+  border-right:1px solid var(--rule-2);white-space:nowrap}
+.seg button:last-child{border-right:none}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper);font-weight:600}
+.win-n{font-size:.75rem;color:var(--ink-3);margin-left:auto}
+.win-n b{color:var(--ink);font-family:'IBM Plex Mono',monospace}
+
+.triad{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--rule)}
+.tri{padding:1rem 1rem 1rem 0;border-right:1px solid var(--rule);cursor:pointer;transition:background .12s}
+.tri:last-child{border-right:none}
+.tri:not(:first-child){padding-left:1rem}
+.tri:hover{background:var(--card)}
+.tri.on{background:var(--card);box-shadow:inset 0 -3px 0 currentColor}
+.tri-n{font-family:'IBM Plex Mono',monospace;font-size:2rem;font-weight:600;
+  line-height:1;font-variant-numeric:tabular-nums}
+.tri-l{font-size:.75rem;color:var(--ink-2);margin-top:.25rem;display:flex;align-items:center;gap:.375rem}
+.tri-l::before{content:'';width:7px;height:7px;border-radius:2px;background:currentColor;display:inline-block}
+.tri-s{font-size:.6875rem;color:var(--ink-3);margin-top:.1875rem}
+.tri.acil{color:var(--sig-acil)} .tri.izle{color:var(--sig-izle)} .tri.temiz{color:var(--sig-notr)}
+
+.sec{padding-top:1.75rem}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
+  flex-wrap:wrap;padding-bottom:.625rem;margin-bottom:.875rem;border-bottom:1px solid var(--rule-2)}
+.sec-t{font-size:.9375rem;font-weight:700;letter-spacing:-.01em;display:flex;align-items:baseline;gap:.5rem}
+.sec-t em{font-family:'IBM Plex Mono',monospace;font-style:normal;font-size:.6875rem;color:var(--ink-3);font-weight:500}
+.sec-note{font-size:.75rem;color:var(--ink-3)}
+.sub-h{font-size:.75rem;font-weight:600;color:var(--ink-2);letter-spacing:.04em;
+  text-transform:uppercase;margin:1.125rem 0 .5rem}
+.sub-h span{font-weight:400;text-transform:none;letter-spacing:0;color:var(--ink-3)}
+
+/* akordiyon */
+.acc{border-bottom:1px solid var(--rule)}
+.acc:last-of-type{border-bottom:none}
+.acc>summary{display:flex;align-items:baseline;gap:.625rem;flex-wrap:wrap;
+  padding:.75rem 0;cursor:pointer;list-style:none;user-select:none}
+.acc>summary::-webkit-details-marker{display:none}
+.acc>summary::before{content:'▸';color:var(--ink-3);font-size:.75rem;
+  transition:transform .15s;display:inline-block;width:.75rem}
+.acc[open]>summary::before{transform:rotate(90deg)}
+.acc>summary:hover .acc-t{color:var(--accent-ink,var(--ink))}
+.acc-t{font-size:.8125rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase}
+.acc-s{font-size:.75rem;color:var(--ink-3)}
+.acc-n{margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:.6875rem;color:var(--ink-3)}
+.acc>.board,.acc>.daha{margin-bottom:.875rem}
+
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:.5rem}
+.prod{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--sig-notr);
+  border-radius:var(--r);padding:.625rem .75rem;min-width:0}
+.prod.acil{border-left-color:var(--sig-acil)}
+.prod.izle{border-left-color:var(--sig-izle)}
+.prod.temiz{border-left-color:var(--sig-temiz)}
+.prod-top{display:flex;align-items:center;justify-content:space-between;gap:.375rem;margin-bottom:.25rem}
+.prod-n{font-size:.8125rem;font-weight:600;letter-spacing:-.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prod-c{width:8px;height:8px;border-radius:2px;flex-shrink:0}
+.prod-k{font-family:'IBM Plex Mono',monospace;font-size:1.125rem;font-weight:600;line-height:1.1}
+.prod.acil .prod-k{color:var(--sig-acil)}
+.prod.izle .prod-k{color:var(--sig-izle)}
+.prod.temiz .prod-k{color:var(--sig-temiz)}
+.prod.notr .prod-k{color:var(--ink-2)}
+.prod-k small{font-size:.625rem;font-weight:500;color:var(--ink-3);margin-left:.1875rem}
+.prod-w{font-family:'IBM Plex Mono',monospace;font-size:.625rem;color:var(--ink-3);
+  margin-top:.1875rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.prod.dis{border-left-style:dotted;background:transparent}
+
+.q-tools{display:flex;gap:.5rem;margin-bottom:.75rem;align-items:center;flex-wrap:wrap}
+.q-search{flex:1;min-width:180px;font:inherit;font-size:.8125rem;padding:.4375rem .6875rem;
+  background:var(--card);color:var(--ink);border:1px solid var(--rule-2);border-radius:var(--r);outline:none}
+.q-search:focus{border-color:var(--ink-2)}
+.q-search::placeholder{color:var(--ink-3)}
+.q-sel{font:inherit;font-size:.8125rem;padding:.4375rem .5rem;background:var(--card);
+  color:var(--ink);border:1px solid var(--rule-2);border-radius:var(--r)}
+
+.q-item{display:grid;grid-template-columns:2.5rem 1fr auto;gap:0 .875rem;align-items:start;
+  padding:.8125rem 0;border-bottom:1px solid var(--rule)}
+.q-item:last-child{border-bottom:none}
+.q-rank{font-family:'IBM Plex Mono',monospace;font-size:1.375rem;font-weight:600;line-height:1.1;
+  color:var(--ink-3);text-align:right;font-variant-numeric:tabular-nums}
+.q-main{min-width:0}
+.q-line1{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:.1875rem}
+.q-cve{font-family:'IBM Plex Mono',monospace;font-size:.8125rem;font-weight:600}
+.q-vend{font-size:.6875rem;font-weight:600;padding:.0625rem .375rem;border-radius:3px}
+.q-title{font-size:.875rem;color:var(--ink);line-height:1.4;margin-bottom:.3125rem}
+.q-why{font-size:.75rem;color:var(--ink-2);display:flex;gap:.75rem;flex-wrap:wrap}
+.q-why span{display:inline-flex;align-items:center;gap:.3125rem}
+.q-why b{font-family:'IBM Plex Mono',monospace;font-weight:600;color:var(--ink)}
+.q-flag{font-family:'IBM Plex Mono',monospace;font-size:.625rem;font-weight:600;
+  letter-spacing:.05em;text-transform:uppercase;padding:.0625rem .3125rem;border-radius:3px}
+.q-act{text-align:right;flex-shrink:0}
+.q-score{font-family:'IBM Plex Mono',monospace;font-size:1.25rem;font-weight:600;
+  line-height:1;font-variant-numeric:tabular-nums}
+.q-score-l{font-size:.5625rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-top:.125rem}
+.q-age{font-size:.75rem;font-weight:600;margin-top:.4375rem;padding:.25rem .5rem;
+  border-radius:var(--r);display:inline-block;white-space:nowrap}
+.lv-acil{background:var(--sig-acil-bg);color:var(--sig-acil)}
+.lv-izle{background:var(--sig-izle-bg);color:var(--sig-izle)}
+.lv-temiz{background:var(--sig-temiz-bg);color:var(--sig-temiz)}
+.lv-notr{background:var(--sig-notr-bg);color:var(--sig-notr)}
+
+.gap-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;align-items:start}
+.gap-hero{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--sig-acil);
+  border-radius:var(--r);padding:1rem 1.125rem}
+.gap-n{font-family:'IBM Plex Mono',monospace;font-size:2.75rem;font-weight:600;line-height:1;
+  color:var(--sig-acil);font-variant-numeric:tabular-nums}
+.gap-n small{font-size:1rem;font-weight:500;color:var(--ink-2);margin-left:.25rem}
+.gap-l{font-size:.8125rem;font-weight:600;margin-top:.4375rem}
+.gap-p{font-size:.8125rem;color:var(--ink-2);margin:.375rem 0 0}
+.gi{padding:.625rem 0;border-bottom:1px solid var(--rule)}
+.gi:last-child{border-bottom:none}
+.gi-top{display:flex;align-items:center;justify-content:space-between;gap:.625rem}
+.gi-cve{font-family:'IBM Plex Mono',monospace;font-size:.8125rem;font-weight:600}
+.gi-days{font-family:'IBM Plex Mono',monospace;font-size:.875rem;font-weight:600}
+.gi-m{font-size:.75rem;color:var(--ink-2);margin-top:.125rem}
+.gi-o{font-size:.75rem;color:var(--ink-3);margin-top:.25rem;line-height:1.45}
+.gi-bar{height:4px;background:var(--rule);border-radius:2px;overflow:hidden;margin-top:.4375rem}
+.gi-fill{height:100%;border-radius:2px;background:var(--sig-acil)}
+.gi-st{font-family:'IBM Plex Mono',monospace;font-size:.625rem;font-weight:600;
+  letter-spacing:.05em;text-transform:uppercase;padding:.0625rem .3125rem;border-radius:3px}
+
+.trend-card{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:.875rem 1rem}
+.trend-top{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
+  margin-bottom:.75rem;flex-wrap:wrap}
+.trend-n{font-family:'IBM Plex Mono',monospace;font-size:1.5rem;font-weight:600;line-height:1}
+.trend-d{font-size:.75rem;color:var(--ink-2)}
+.spark{display:block;width:100%;height:76px}
+.axis{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;
+  font-size:.625rem;color:var(--ink-3);margin-top:.3125rem}
+.lgnd{display:flex;gap:1rem;font-size:.6875rem;color:var(--ink-2);margin-top:.5rem;flex-wrap:wrap}
+.lgnd span{display:inline-flex;align-items:center;gap:.375rem}
+.lgnd i{width:9px;height:9px;border-radius:2px;display:inline-block}
+
+.duo{display:grid;grid-template-columns:1.1fr 1fr;gap:1.75rem;padding-top:1.75rem}
+.kv-ay{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.625rem;margin-bottom:1rem}
+.kv-ay-c{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:.75rem .875rem}
+.kv-ay-m{font-family:'IBM Plex Mono',monospace;font-size:.6875rem;color:var(--ink-3);
+  letter-spacing:.06em;text-transform:uppercase}
+.kv-ay-n{font-family:'IBM Plex Mono',monospace;font-size:1.75rem;font-weight:600;line-height:1.1;margin-top:.1875rem}
+.kv-ay-s{font-size:.6875rem;color:var(--ink-2);margin-top:.1875rem}
+.kv-row{display:grid;grid-template-columns:1fr auto;gap:.5rem .875rem;padding:.5625rem 0;
+  border-bottom:1px solid var(--rule);align-items:baseline}
+.kv-row:last-child{border-bottom:none}
+.kv-sec{font-size:.8125rem;font-weight:600}
+.kv-meta{font-size:.6875rem;color:var(--ink-3);margin-top:.0625rem}
+.kv-bar-wrap{grid-column:1/-1}
+.kv-bar{height:5px;background:var(--rule);border-radius:3px;overflow:hidden}
+.kv-fill{height:100%;border-radius:3px}
+.kv-n{font-family:'IBM Plex Mono',monospace;font-size:.8125rem;font-weight:600;text-align:right}
+
+.sg-tbl{width:100%;border-collapse:collapse;font-size:.8125rem}
+.sg-tbl th{text-align:left;font-weight:600;padding:.5rem .625rem;border-bottom:2px solid var(--rule);white-space:nowrap;font-size:.75rem;color:var(--ink-2)}
+.sg-tbl td{padding:.4375rem .625rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.sg-tbl tr:last-child td{border-bottom:none}
+.sg-tbl a{color:var(--link);text-decoration:none}
+.sg-tbl a:hover{text-decoration:underline}
+
+.chips{display:flex;gap:.3125rem;flex-wrap:wrap;margin-bottom:.75rem}
+.chip{font:inherit;font-size:.6875rem;font-weight:500;padding:.25rem .5625rem;
+  background:var(--card);color:var(--ink-2);border:1px solid var(--rule-2);
+  border-radius:999px;cursor:pointer;white-space:nowrap}
+.chip:hover{color:var(--ink);border-color:var(--ink-3)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink);font-weight:600}
+.chip b{font-family:'IBM Plex Mono',monospace;font-weight:600;margin-left:.25rem;opacity:.75}
+
+.nw{padding:.625rem 0;border-bottom:1px solid var(--rule);display:flex;gap:.625rem}
+.nw:last-child{border-bottom:none}
+.nw-d{font-family:'IBM Plex Mono',monospace;font-size:.6875rem;color:var(--ink-3);
+  flex-shrink:0;width:3.25rem;padding-top:.125rem}
+.nw-b{min-width:0}
+.nw-t{font-size:.8125rem;line-height:1.45}
+.nw-s{font-size:.6875rem;color:var(--ink-3);margin-top:.1875rem;display:flex;
+  gap:.5rem;flex-wrap:wrap;align-items:center}
+.nw-kat{font-weight:600;padding:.0625rem .3125rem;border-radius:3px;
+  background:var(--sig-notr-bg);color:var(--sig-notr);font-size:.625rem}
+.nw-lv{font-weight:600}
+
+/* çerçeveli bloklar */
+.kv-duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
+.frame{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:.5rem 1rem 1rem}
+.frame .sub-h{margin-top:.625rem}
+
+/* haber kartları */
+.ncards{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:.625rem}
+.ncard{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);
+  padding:.8125rem .875rem;min-width:0;display:flex;flex-direction:column}
+.ncard-t{font-size:.875rem;font-weight:600;line-height:1.35;letter-spacing:-.01em;margin-bottom:.375rem;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ncard-o{font-size:.75rem;color:var(--ink-2);line-height:1.5;margin-bottom:.5rem;flex:1;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ncard-f{display:flex;gap:.4375rem;align-items:center;flex-wrap:wrap;
+  font-size:.6875rem;color:var(--ink-3);padding-top:.4375rem;border-top:1px solid var(--rule)}
+.ncard-k{font-weight:600;padding:.0625rem .3125rem;border-radius:3px;
+  background:var(--sig-notr-bg);color:var(--sig-notr);font-size:.625rem}
+.ncard-src{font-weight:600;color:var(--ink-2)}
+.daha{margin-top:.75rem}
+.daha button{font:inherit;font-size:.8125rem;font-weight:500;padding:.5rem 1rem;background:var(--card);
+  color:var(--ink-2);border:1px solid var(--rule-2);border-radius:var(--r);cursor:pointer;width:100%}
+.daha button:hover{border-color:var(--ink-2);color:var(--ink)}
+.yeni-rozet{font-family:'IBM Plex Mono',monospace;font-size:.5625rem;font-weight:600;
+  letter-spacing:.06em;text-transform:uppercase;padding:0 .25rem;border-radius:2px;
+  background:var(--sig-temiz-bg);color:var(--sig-temiz)}
+.ncard[href]{text-decoration:none;color:inherit;transition:border-color .12s}
+.ncard[href]:hover{border-color:var(--ink-3)}
+.ncard[href]:hover .ncard-t{text-decoration:underline;text-underline-offset:2px}
+.ncard-dis{margin-left:auto;font-size:.75rem;color:var(--ink-3)}
+
+/* güncel sürüm satırı */
+.prod-v.yok{color:var(--ink-3);font-weight:400}
+.prod-v{font-family:'IBM Plex Mono',monospace;font-size:.625rem;font-weight:600;
+  color:var(--sig-temiz);margin-top:.1875rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* tıklanabilir pano kartı */
+button.prod{font:inherit;text-align:left;width:100%;cursor:pointer;
+  transition:border-color .12s,box-shadow .12s}
+button.prod:hover{border-color:var(--ink-3);box-shadow:0 1px 4px rgba(0,0,0,.06)}
+button.prod:focus-visible{outline:2px solid var(--ink-2);outline-offset:1px}
+button.prod::after{content:'›';float:right;color:var(--ink-3);font-size:.875rem;line-height:1}
+
+/* detay penceresi */
+.ovl{position:fixed;inset:0;background:rgba(10,13,19,.55);z-index:50;
+  display:flex;align-items:flex-end;justify-content:center;
+  padding-left:max(12px,env(safe-area-inset-left,0px));
+  padding-right:max(12px,env(safe-area-inset-right,0px));
+  padding-top:calc(24px + env(safe-area-inset-top,0px));
+  padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+.ovl[hidden]{display:none!important}
+@media (min-width:640px){.ovl{align-items:center}}
+.dlg{background:var(--paper);border:1px solid var(--rule-2);border-radius:8px;width:100%;
+  max-width:780px;max-height:100%;display:flex;flex-direction:column;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.dlg-h{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;
+  padding:1rem 1.125rem .75rem;border-bottom:1px solid var(--rule)}
+.dlg-t{font-size:1.0625rem;font-weight:700;letter-spacing:-.015em;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.dlg-s{font-size:.75rem;color:var(--ink-3);margin-top:.25rem}
+.dlg-tip{font-family:'IBM Plex Mono',monospace;font-size:.5625rem;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;padding:.0625rem .3125rem;border-radius:2px;
+  background:var(--sig-notr-bg);color:var(--sig-notr)}
+.dlg-x{font:inherit;font-size:1.25rem;line-height:1;background:none;border:1px solid var(--rule-2);
+  color:var(--ink-2);width:30px;height:30px;border-radius:var(--r);cursor:pointer;flex-shrink:0}
+.dlg-x:hover{border-color:var(--ink-2);color:var(--ink)}
+.dlg-stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:.625rem;
+  padding:.75rem 1.125rem;border-bottom:1px solid var(--rule)}
+.ds-n{font-family:'IBM Plex Mono',monospace;font-size:1.125rem;font-weight:600;line-height:1}
+.ds-l{font-size:.625rem;color:var(--ink-3);margin-top:.1875rem;line-height:1.3}
+.dlg-sur{padding:.625rem 1.125rem;border-bottom:1px solid var(--rule);
+  font-size:.75rem;color:var(--ink-2);display:flex;gap:.75rem;flex-wrap:wrap;align-items:baseline}
+.dlg-sur b{font-family:'IBM Plex Mono',monospace;font-size:.9375rem;color:var(--sig-temiz)}
+.dlg-b{overflow-y:auto;padding:.25rem 1.125rem 1rem}
+.dv{padding:.625rem 0;border-bottom:1px solid var(--rule)}
+.dv:last-child{border-bottom:none}
+.dv-1{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:.1875rem}
+.dv-c{font-family:'IBM Plex Mono',monospace;font-size:.8125rem;font-weight:600}
+.dv-t{font-size:.8125rem;line-height:1.4;margin-bottom:.25rem}
+.dv-m{font-size:.75rem;color:var(--ink-2);display:flex;gap:.75rem;flex-wrap:wrap}
+.dv-m b{font-family:'IBM Plex Mono',monospace;color:var(--ink)}
+
+/* sürüm & EOL araması */
+.sv-list{border-top:1px solid var(--rule-2)}
+.sv-row{display:grid;grid-template-columns:1fr auto auto;gap:.5rem 1rem;align-items:center;
+  padding:.5625rem 0;border-bottom:1px solid var(--rule)}
+.sv-ad{font-size:.8125rem;font-weight:600;display:flex;align-items:center;gap:.4375rem;flex-wrap:wrap}
+.sv-g{font-family:'IBM Plex Mono',monospace;font-size:.5625rem;font-weight:600;letter-spacing:.06em;
+  text-transform:uppercase;padding:0 .25rem;border-radius:2px;background:var(--sig-notr-bg);color:var(--sig-notr)}
+.sv-m{font-size:.6875rem;color:var(--ink-3);margin-top:.0625rem}
+.sv-v{font-family:'IBM Plex Mono',monospace;font-size:.875rem;font-weight:600;text-align:right;white-space:nowrap}
+.sv-d{font-size:.6875rem;font-weight:600;padding:.1875rem .4375rem;border-radius:var(--r);
+  white-space:nowrap;text-align:center;min-width:112px}
+@media (max-width:560px){.sv-row{grid-template-columns:1fr auto}
+  .sv-d{grid-column:1/-1;text-align:left;min-width:0}}
+.ver-rozet{font-family:'IBM Plex Mono',monospace;font-size:.625rem;font-weight:600;
+  padding:.0625rem .3125rem;border-radius:2px;background:var(--sig-notr-bg);color:var(--sig-notr)}
+
+/* KEV katalog tablosu */
+.kt-wrap{border:1px solid var(--rule);border-radius:var(--r);background:var(--card);
+  max-height:620px;overflow:auto;position:relative}
+.kt{width:100%;border-collapse:collapse;font-size:.75rem;table-layout:fixed}
+.kt col.c-cve{width:8.5rem} .kt col.c-ure{width:8rem} .kt col.c-uru{width:9rem}
+.kt col.c-ekl,.kt col.c-son{width:5.5rem} .kt col.c-cvss{width:3.5rem}
+.kt col.c-epss{width:4.25rem} .kt col.c-fid{width:6.5rem}
+.kt thead th{position:sticky;top:0;z-index:1;background:var(--card);
+  text-align:left;font-weight:600;font-size:.6875rem;color:var(--ink-2);
+  padding:.5rem .625rem;border-bottom:1px solid var(--rule-2);white-space:nowrap;
+  cursor:pointer;user-select:none}
+.kt thead th:hover{color:var(--ink)}
+.kt thead th .ok{color:var(--sig-acil);margin-left:.1875rem}
+.kt tbody td{padding:.4375rem .625rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.kt tbody tr:last-child td{border-bottom:none}
+.kt tbody tr:hover{background:var(--sig-notr-bg)}
+.kt tbody tr.izl td:first-child{box-shadow:inset 3px 0 0 var(--sig-acil)}
+.kt td,.kt th{overflow-wrap:anywhere}
+.kt-cve{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:.6875rem}
+.kt-z{color:var(--ink-2);line-height:1.4}
+.kt-n{font-family:'IBM Plex Mono',monospace;text-align:right;font-variant-numeric:tabular-nums}
+.kt-d{font-family:'IBM Plex Mono',monospace;color:var(--ink-2);font-size:.6875rem}
+.kt thead th:nth-child(7),.kt thead th:nth-child(8){text-align:right}
+.kt-yuksek{color:var(--sig-acil);font-weight:600}
+.kt-fidye{color:var(--sig-acil);font-weight:600}
+.kt-bos{padding:2rem;text-align:center;color:var(--ink-3);font-size:.8125rem}
+@media (max-width:760px){
+  .kt-z,.kt thead th:nth-child(4),.kt tbody td:nth-child(4){display:none}
+  .kt-wrap{max-height:480px}
+}
+
+.colophon{margin-top:2rem;padding:1rem 0 1.5rem;border-top:2px solid var(--ink);
+  font-size:.6875rem;color:var(--ink-3);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.loading{padding:3rem 0;text-align:center;color:var(--ink-3);font-size:.875rem}
+.bos{padding:1.25rem 0;color:var(--ink-3);font-size:.8125rem}
+
+@media (max-width:860px){.duo,.gap-grid,.bul{grid-template-columns:1fr;gap:1.25rem}}
+@media (max-width:560px){
+  .triad{grid-template-columns:1fr}
+  .tri{border-right:none;border-bottom:1px solid var(--rule);padding-left:0!important}
+  .tri:last-child{border-bottom:none}
+  .q-item{grid-template-columns:1.75rem 1fr}
+  .q-rank{font-size:1.125rem}
+  .q-act{grid-column:2;text-align:left;margin-top:.375rem;display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+  .q-score-l{display:inline;margin:0}
+  .q-age{margin-top:0}
+  .board{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+  .win-n{margin-left:0;width:100%}
+  .seg{width:100%}
+  .seg button{flex:1;padding:.3125rem .25rem}
+}
+</style>
+
+<div class="wrap">
+  <div class="masthead">
+    <div class="mh-left"><span class="mh-name">SiberGündem</span></div>
+    <div class="mh-right">
+      <span class="live"><i></i><span id="upd">yükleniyor</span></span>
+      <a href="https://github.com/YagmurEr/CyberThreats" target="_blank" rel="noopener" class="gh-link" title="GitHub"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <button class="tbtn" onclick="tt()">Tema</button>
+    </div>
+  </div>
+  <div id="app"><div class="loading">Veri paketi yükleniyor…</div></div>
+</div>
+
+<script>
+function tt(){const r=document.documentElement;
+  r.setAttribute('data-theme',r.getAttribute('data-theme')==='dark'?'light':'dark')}
+
+const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+const AYK=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hexOk=c=>/^(#[0-9a-fA-F]{3,8}|var\(--[\w-]+\))$/.test(c)?c:'var(--sig-notr)';
+const num=n=>Number(n||0).toLocaleString('tr-TR');
+
+/* Canlı: sibergundem.eclipta.tr — veri GitHub Pages'ten çekilir,
+   GitHub Actions ile günde 4 kez güncellenir. */
+fetch('https://yagmurer.github.io/CyberThreats/data/sibergundem-data.json?v='+Date.now())
+  .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+  .then(build)
+  .catch(e=>{document.getElementById('app').innerHTML=
+    '<div class="loading">Veri paketi okunamadı: '+esc(e.message)+'</div>'});
+
+function build(D){
+  const TODAY=new Date(D.uretim+'T00:00:00Z');
+  const gun=s=>Math.round((TODAY-new Date(s+'T00:00:00Z'))/864e5);
+  const RENK={}; D.gruplar.forEach(g=>RENK[g.ad]=g.renk);
+  const KATALOG=D.kayitlar;              // tüm CISA KEV kataloğu
+  const K=KATALOG;                       // kapsam %100 — her kaydın bir grubu var
+  const KURATOR=new Set(D.gruplar.map(g=>g.ad));   // renk ve alt başlık verilen gruplar
+
+  /* Eclipta Risk Skoru — gerçek veride her kaydın CISA son tarihi geçmiş
+     olduğundan gecikme ayırt edici değil; şiddet, gerçek istismar
+     olasılığı, fidye kullanımı ve kataloğa giriş tazeliği kullanılır. */
+  K.forEach(r=>{
+    r.yas=gun(r.eklenme);
+    const tz=r.yas<=30?20:r.yas<=90?14:r.yas<=365?7:0;
+    r.score=Math.round((r.cvss||0)/10*35+(r.epssYuzde||0)/100*30+(r.fidye==='Biliniyor'?15:0)+tz);
+  });
+
+  const kevDisi=D.aktif.filter(r=>r.kevDurumu==='yok');
+  const gaps=D.aktif.filter(r=>r.kevBosluk!==null).sort((a,b)=>b.kevBosluk-a.kevBosluk);
+  const gapAvg=gaps.length?gaps.reduce((s,r)=>s+r.kevBosluk,0)/gaps.length:0;
+
+  const gd=new Date(D.meta.guncelleme);
+  document.getElementById('upd').textContent=
+    String(gd.getUTCDate()).padStart(2,'0')+'.'+String(gd.getUTCMonth()+1).padStart(2,'0')+
+    ' '+String(gd.getUTCHours()).padStart(2,'0')+':'+String(gd.getUTCMinutes()).padStart(2,'0');
+
+  const PENCERE=[[30,'30 gün'],[60,'60 gün'],[90,'90 gün'],[180,'180 gün'],[365,'1 yıl'],[0,'Tümü']];
+  const SIRA=[['epss','EPSS olasılığı'],['skor','Risk skoru'],['cvss','CVSS şiddeti'],['tarih','Eklenme tarihi']];
+  const ADET=[10,25,50,100];
+
+  document.getElementById('app').innerHTML=`
+  <div class="lede">
+   <div class="lede-grid">
+    <div>
+      <div class="lede-kicker">${TODAY.getUTCDate()} ${AY[TODAY.getUTCMonth()]} ${TODAY.getUTCFullYear()} · Günlük Risk Brifingi</div>
+      <h1 class="lede-h" id="ledeH"></h1>
+      <p class="lede-p" id="ledeP1"></p>
+      <p class="lede-p" id="ledeP2"></p>
+    </div>
+    <div class="rdr-box">
+      <svg class="rdr" viewBox="0 0 300 300" role="img"
+           aria-label="Seçili penceredeki kayıtların risk radarı">
+        <defs>
+          <linearGradient id="rdrG" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="var(--sig-acil)" stop-opacity="0"/>
+            <stop offset="1" stop-color="var(--sig-acil)" stop-opacity=".16"/>
+          </linearGradient>
+        </defs>
+        <g id="rdrStatik"></g>
+        <g class="rdr-sweep">
+          <path d="M150,150 L${(150+130*Math.cos(-50*Math.PI/180)).toFixed(1)},${(150+130*Math.sin(-50*Math.PI/180)).toFixed(1)} A130,130 0 0 1 280,150 Z" fill="url(#rdrG)"/>
+          <line x1="150" y1="150" x2="280" y2="150" stroke="var(--sig-acil)" stroke-width=".8" opacity=".5"/>
+        </g>
+        <g id="rdrBlips"></g>
+        <text class="rdr-ctr rdr-ctr-n" x="150" y="149" id="rdrN">—</text>
+        <text class="rdr-ctr rdr-ctr-l" x="150" y="161">KAYIT</text>
+      </svg>
+      <div class="rdr-lgnd"></div>
+    </div>
+   </div>
+  </div>
+
+  <div class="win">
+    <span class="win-l">Zaman penceresi</span>
+    <div class="seg" id="segWin">${PENCERE.map(([v,l])=>
+      `<button data-w="${v}" aria-pressed="${v===90}">${l}</button>`).join('')}</div>
+    <span class="win-n" id="winN"></span>
+  </div>
+
+  <div class="triad">
+    <div class="tri acil" data-f="yeni" role="button" tabindex="0">
+      <div class="tri-n" id="n1">—</div>
+      <div class="tri-l">Pencere içinde eklenen</div>
+      <div class="tri-s">Kataloğa yeni giren kayıtlar</div>
+    </div>
+    <div class="tri izle" data-f="fidye" role="button" tabindex="0">
+      <div class="tri-n" id="n2">—</div>
+      <div class="tri-l">Fidye yazılımında kullanılan</div>
+      <div class="tri-s">CISA fidye kullanımını doğruladı</div>
+    </div>
+    <div class="tri temiz" data-f="epss" role="button" tabindex="0">
+      <div class="tri-n" id="n3">—</div>
+      <div class="tri-l">İstismar olasılığı ≥ %50</div>
+      <div class="tri-s">FIRST EPSS · ${D.meta.epssTarih}</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">
+      <div class="sec-t">KEV Kayıtları <em id="ktN"></em></div>
+      <div class="sec-note">Başlığa tıklayarak sıralayın · kırmızı kenarlı satırlar küratörlü gruplara ait</div>
+    </div>
+    <div class="q-tools">
+      <input class="q-search" id="ktQ" type="text"
+        placeholder="CVE, üretici, ürün veya zafiyet adı ile tüm katalogda ara">
+      <select class="q-sel" id="ktF" aria-label="Kapsam">
+        <option value="">Tüm katalog</option>
+        <option value="izl">Yalnızca küratörlü gruplar</option>
+        <option value="dis">Yalnızca diğer üreticiler</option>
+        <option value="fid">Fidye yazılımında kullanılan</option>
+      </select>
+      <select class="q-sel" id="ktN2" aria-label="Satır sayısı">
+        <option value="250">250 satır</option>
+        <option value="500">500 satır</option>
+        <option value="1000">1000 satır</option>
+        <option value="99999">Tümü</option>
+      </select>
+    </div>
+    <div class="kt-wrap">
+      <table class="kt">
+        <colgroup><col class="c-cve"><col class="c-ure"><col class="c-uru"><col>
+          <col class="c-ekl"><col class="c-son"><col class="c-cvss"><col class="c-epss"><col class="c-fid"></colgroup>
+        <thead><tr>
+          <th data-s="cveID">CVE</th>
+          <th data-s="uretici">Üretici</th>
+          <th data-s="urun">Ürün</th>
+          <th data-s="zafiyet">Zafiyet</th>
+          <th data-s="eklenme">Eklenme</th>
+          <th data-s="sonTarih">Son tarih</th>
+          <th data-s="cvss">CVSS</th>
+          <th data-s="epssYuzde">EPSS %</th>
+          <th data-s="fidye">Fidye yazılımı</th>
+        </tr></thead>
+        <tbody id="ktBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">
+      <div class="sec-t">Ürün Durum Panosu</div>
+      <div class="sec-note">Karta tıklayın — o grubun zafiyet listesi açılır</div>
+    </div>
+    <details class="acc" open>
+      <summary><span class="acc-t">Donanım</span>
+        <span class="acc-s">ağ, güvenlik ve saha cihazları</span>
+        <span class="acc-n" id="accHw"></span></summary>
+      <div class="board" id="boardHw"></div>
+    </details>
+    <details class="acc" open>
+      <summary><span class="acc-t">Yazılım</span>
+        <span class="acc-s">güncel sürümler ${esc(D.surumKaynak.ad)} verisinden</span>
+        <span class="acc-n" id="accSw"></span></summary>
+      <div class="board" id="boardSw"></div>
+    </details>
+    <details class="acc">
+      <summary><span class="acc-t">Diğer Üreticiler</span>
+        <span class="acc-s">küratörlü gruba girmeyen üreticiler, hareketliden sakine sıralı</span>
+        <span class="acc-n">${num(D.diger.length)} üretici · ${num(KATALOG.length-D.meta.izlenenToplam)} kayıt</span></summary>
+      <div class="board" id="boardDis"></div>
+      <div class="daha" id="digerDaha"></div>
+    </details>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">
+      <div class="sec-t">Güncel Sürüm ve Destek Durumu <em id="surumN"></em></div>
+      <div class="sec-note">Kaynak: ${esc(D.surumKaynak.ad)} · ${esc(D.surumKaynak.tarih)}</div>
+    </div>
+    <div class="q-tools">
+      <input class="q-search" id="surumQ" type="text"
+        placeholder="Ürün veya kategori ile ara — örn. nginx, veritabanı, ubuntu">
+    </div>
+    <div class="sv-list" id="surumSonuc"></div>
+    <div class="daha" id="surumDaha"></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">
+      <div class="sec-t">Öncelik Sırası <em id="qcount"></em></div>
+      <div class="sec-note">Varsayılan sıralama FIRST EPSS istismar olasılığına göre</div>
+    </div>
+    <div class="q-tools">
+      <input class="q-search" id="qs" type="text" placeholder="CVE numarası, üretici, ürün veya zafiyet adı ile ara">
+      <select class="q-sel" id="qg" aria-label="Grup"><option value="">Tüm gruplar</option>${
+        D.gruplar.map(g=>`<option>${esc(g.ad)}</option>`).join('')}</select>
+      <select class="q-sel" id="qsort" aria-label="Sıralama">${
+        SIRA.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</select>
+      <select class="q-sel" id="qn" aria-label="Kayıt sayısı">${
+        ADET.map(n=>`<option value="${n}">İlk ${n}</option>`).join('')}</select>
+    </div>
+    <div id="queue"></div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">
+      <div class="sec-t">KEV Gecikme Analizi <em>${D.aktif.length} kayıt</em></div>
+      <div class="sec-note">İlk istismar ile CISA kaydı arasındaki açık pencere</div>
+    </div>
+    <div class="gap-grid">
+      <div>
+        <div class="gap-hero">
+          <div class="gap-n">${gapAvg.toFixed(0)}<small>gün ortalama</small></div>
+          <div class="gap-l">KEV gecikmesi · ${gaps.length} ölçülmüş vaka</div>
+          <p class="gap-p">Bir zafiyetin sahada istismar edilmeye başlamasıyla CISA KEV kataloğuna girmesi arasında geçen süre.${gaps.length?` Ölçülen aralık ${Math.min(...gaps.map(g=>g.kevBosluk))}–${Math.max(...gaps.map(g=>g.kevBosluk))} gün.`:''} Bu pencerede yalnızca KEV takip eden kurumlar uyarı almaz.</p>
+        </div>
+        <div style="margin-top:.875rem">
+          <div class="sec-note" style="margin-bottom:.5rem">Katalog dışı aktif izleme · <b>${kevDisi.length}</b> kayıt</div>
+          <div id="kevYok"></div>
+        </div>
+      </div>
+      <div id="gapList"></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">
+      <div class="sec-t">24 Aylık Seyir <em>${D.aylik[0].ay} → ${D.aylik[D.aylik.length-1].ay}</em></div>
+      <div class="sec-note">Kataloğa aylık eklenen kayıt</div>
+    </div>
+    <div class="trend-card">
+      <div class="trend-top">
+        <div><div class="trend-n">${D.aylik.slice(-12).reduce((s,m)=>s+m.eklenen,0)}</div>
+          <div class="trend-d">son 12 ayda katalog geneli</div></div>
+        <div style="text-align:right"><div class="trend-n" style="color:var(--sig-acil)">${
+          D.aylik.slice(-12).reduce((s,m)=>s+m.izlenen,0)}</div>
+          <div class="trend-d">bunlardan izlenen gruplarda</div></div>
+      </div>
+      <svg class="spark" id="spark" viewBox="0 0 600 76" preserveAspectRatio="none" aria-label="24 aylık KEV kayıt grafiği"></svg>
+      <div class="axis"><span>${D.aylik[0].ay}</span><span>${D.aylik[D.aylik.length-1].ay}</span></div>
+      <div class="lgnd">
+        <span><i style="background:var(--sig-notr);opacity:.3"></i>Katalog geneli</span>
+        <span><i style="background:var(--sig-acil)"></i>İzlenen gruplar</span>
+      </div>
+    </div>
+    <div class="kv-duo" style="margin-top:1rem">
+      <div class="frame">
+        <div class="sub-h">Yıllara göre yeni istismar kayıtları</div>
+        <div class="sec-note" style="margin-bottom:.25rem">İzlenen markalar için KEV'e eklenen kayıt sayısı (yığılmış)</div>
+        <svg id="kevYil" viewBox="0 0 500 220" style="width:100%;height:auto;max-height:260px" aria-label="Yıllara göre KEV kayıtları"></svg>
+        <div id="kevYilLgnd" class="lgnd" style="flex-wrap:wrap;gap:.25rem .625rem;margin-top:.25rem"></div>
+      </div>
+      <div class="frame">
+        <div class="sub-h">Küresel bağlam: aylık KEV eklemeleri</div>
+        <div class="sec-note" style="margin-bottom:.25rem">Son 24 ay · tüm katalog ve izlenen ürünlerin payı</div>
+        <svg id="kevAyDetay" viewBox="0 0 500 220" style="width:100%;height:auto;max-height:260px" aria-label="Aylık KEV eklemeleri"></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">
+      <div class="sec-t">KVKK İhlal Bildirimleri <em>${D.kvkk.length} bildirim · son 2 ay</em></div>
+      <div class="sec-note">Aylık bildirim sayısı, ihlale uğrayan firma tipleri ve saldırı tipleri</div>
+    </div>
+    <div class="kv-ay" id="kvAy"></div>
+    <div class="kv-duo">
+      <div class="frame">
+        <div class="sub-h">İhlale uğrayan firma tipleri</div>
+        <div id="kvkk"></div>
+      </div>
+      <div class="frame">
+        <div class="sub-h">Saldırı tipleri</div>
+        <div id="kvkkTur"></div>
+      </div>
+    </div>
+    <div class="frame" style="margin-top:1rem">
+      <div class="sub-h">İlan günlerine göre saldırı ve veri tipleri</div>
+      <div class="sec-note" style="margin-bottom:.5rem">Her ilan gününde yayımlanan bildirimlerin öne çıkan saldırı yöntemleri ve sızan veri tipleri</div>
+      <div id="kvkkIlan" style="overflow-x:auto"></div>
+    </div>
+    <div class="frame" style="margin-top:1rem">
+      <div class="sub-h">Öne çıkan bildirimler <span>— son 2 ay</span></div>
+      <div id="kvkkOne" style="overflow-x:auto"></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-h">
+      <div class="sec-t">Gelişmeler <em id="habN"></em></div>
+      <div class="sec-note">Son 2 gün · ${D.haberKaynakSayi} kaynak · kaynak başına en fazla ${D.haberKota} haber</div>
+    </div>
+    <div class="chips" id="katChips"></div>
+    <div class="ncards" id="news"></div>
+    <div class="daha" id="daha"></div>
+    <div class="ncards" id="newsManuel" hidden></div>
+  </div>
+
+  <div class="colophon">
+    <span>Gölgede kalan riskleri birlikte aydınlatalım</span>
+    <span></span>
+  </div>
+
+  <div class="ovl" id="ovl" hidden>
+    <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgT">
+      <div class="dlg-h">
+        <div><div class="dlg-t" id="dlgT"></div><div class="dlg-s" id="dlgS"></div></div>
+        <button class="dlg-x" id="dlgX" type="button" aria-label="Kapat">&times;</button>
+      </div>
+      <div class="dlg-stat" id="dlgStat"></div>
+      <div class="dlg-sur" id="dlgSur" hidden></div>
+      <div class="dlg-b" id="dlgB"></div>
+    </div>
+  </div>`;
+
+  /* ═══ Zaman penceresi ═══ */
+  let win=90, aktifF=null;
+  const inWin=r=>!win||r.yas<=win;
+  const FN={yeni:r=>inWin(r), fidye:r=>r.fidye==='Biliniyor', epss:r=>(r.epssYuzde||0)>=50};
+
+  /* Grup indeksi — O(1) erişim */
+  const GRUP_IDX=new Map();
+  K.forEach(r=>{if(!GRUP_IDX.has(r.grup))GRUP_IDX.set(r.grup,[]);GRUP_IDX.get(r.grup).push(r)});
+
+  let _pencereCache=null, _pencereWin=null;
+  function pencereKayit(){if(_pencereWin===win&&_pencereCache)return _pencereCache;
+    _pencereCache=K.filter(inWin);_pencereWin=win;return _pencereCache}
+  function pencereInvalidate(){_pencereCache=null;_pencereWin=null}
+
+  function ustGuncelle(){
+    const P=pencereKayit();
+    const etiket=win?PENCERE.find(p=>p[0]===win)[1]:'tüm katalog';
+    document.getElementById('n1').textContent=P.length;
+    document.getElementById('n2').textContent=P.filter(FN.fidye).length;
+    document.getElementById('n3').textContent=P.filter(FN.epss).length;
+    document.getElementById('winN').innerHTML=
+      `Pencere: <b>${num(P.length)}</b> / ${num(KATALOG.length)} kayıt · kapsam %100`;
+    const bas=win?`Son ${esc(etiket)} içinde kataloğa`:'CISA KEV kataloğunda';
+    document.getElementById('ledeH').innerHTML=
+      `${bas} <b>${num(P.length)} kayıt</b> girdi; <b>${kevDisi.length} zafiyet</b> hâlâ katalog dışında.`;
+    document.getElementById('ledeP1').textContent=
+      `Katalogdaki ${num(D.meta.toplam)} kaydın tamamı izleniyor. Bunların ${num(D.meta.izlenenToplam)} tanesi renk ve Türkçe alt başlık verilmiş ${D.gruplar.length} küratörlü ürün grubuna, kalan ${num(KATALOG.length-D.meta.izlenenToplam)} tanesi ${num(D.diger.length)} ayrı üreticiye ait. Kayıtların tamamında CISA müdahale son tarihi geçmiş durumda, dolayısıyla ayırt edici ölçüt gecikme değil; istismar olasılığı, şiddet, fidye yazılımında kullanım ve kataloğa giriş tazeliğidir.`;
+    document.getElementById('ledeP2').textContent=
+      `KEV kataloğunda henüz yer almayan ancak aktif istismarı veya yayımlanmış istismar kodu doğrulanmış ${kevDisi.length} zafiyet ayrıca izleniyor.`;
+  }
+
+  /* ═══ Ürün panosu ═══ */
+  const LBL={acil:p=>p.y30+' tanesi son 30 günde', izle:p=>p.y90+' tanesi son 90 günde',
+             notr:()=>'90+ gündür hareket yok', temiz:()=>'pencerede kayıt yok'};
+  function kartHtml(p){
+    return `<button type="button" class="prod ${p.st}" data-g="${esc(p.ad)}" title="${esc(p.alt)}">
+      <div class="prod-top"><span class="prod-n">${esc(p.ad)}</span><span class="prod-c" style="background:${hexOk(p.renk)}"></span></div>
+      <div class="prod-k">${p.n}<small>/ ${p.tum} kayıt</small></div>
+      <div class="prod-w">${p.tum?LBL[p.st](p):'katalogda kayıt yok'}</div>
+      ${p.surum?`<div class="prod-v">güncel v${esc(p.surum.surum)}</div>`
+        :(p.tip==='yazilim'?'<div class="prod-v yok">sürüm verisi yok</div>':'')}
+    </button>`;
+  }
+  function panoCiz(){
+    const P=pencereKayit();
+    const PR=D.gruplar.map(g=>{
+      const tum=GRUP_IDX.get(g.ad)||[];
+      const own=win?tum.filter(r=>r.yas<=win):tum;
+      const y30=tum.filter(r=>r.yas<=30).length, y90=tum.filter(r=>r.yas<=90).length;
+      return {ad:g.ad,renk:g.renk,alt:g.altBaslik,yeni:g.yeni,tip:g.tip,surum:g.surum,
+              n:own.length,tum:tum.length,y30,y90,
+              st:!tum.length?'temiz':y30?'acil':y90?'izle':'notr'};
+    }).sort((a,b)=>b.n-a.n||b.y30-a.y30||b.tum-a.tum);
+    const hw=PR.filter(p=>p.tip==='donanim'), sw=PR.filter(p=>p.tip==='yazilim');
+    document.getElementById('boardHw').innerHTML=hw.map(kartHtml).join('');
+    document.getElementById('boardSw').innerHTML=sw.map(kartHtml).join('');
+    document.getElementById('accHw').textContent=hw.length+' grup · '+num(hw.reduce((a,x)=>a+x.tum,0))+' kayıt';
+    document.getElementById('accSw').textContent=sw.length+' grup · '+num(sw.reduce((a,x)=>a+x.tum,0))+' kayıt'
+      +' · '+sw.filter(x=>x.surum).length+' tanesinde güncel sürüm';
+
+    digerCiz();
+  }
+
+  /* Diğer üreticiler — otomatik gruplanan kuyruk */
+  let digerN=24;
+  function digerCiz(){
+    const kesit=D.diger.slice(0,digerN), kalan=D.diger.length-kesit.length;
+    document.getElementById('boardDis').innerHTML=kesit.map(a=>{
+      const st=a.y90?'izle':a.fidye?'notr':'notr';
+      return `<button type="button" class="prod dis ${st}" data-d="${esc(a.ad)}" title="Son kayıt ${a.son}">
+        <div class="prod-top"><span class="prod-n">${esc(a.ad)}</span><span class="prod-c" style="background:var(--ink-3);opacity:.35"></span></div>
+        <div class="prod-k">${a.n}<small>kayıt</small></div>
+        <div class="prod-w">${a.y90?a.y90+' tanesi son 90 günde':(a.fidye?a.fidye+' fidye kaydı':'son '+a.son)}</div>
+      </button>`}).join('');
+    document.getElementById('digerDaha').innerHTML=kalan>0
+      ?`<button type="button">Diğerlerini yükle — ${num(kalan)} üretici daha</button>`:'';
+  }
+  document.getElementById('digerDaha').addEventListener('click',e=>{
+    if(!e.target.closest('button'))return;
+    digerN+=48; digerCiz();
+  });
+  document.getElementById('boardDis').addEventListener('click',e=>{
+    const b=e.target.closest('button.prod'); if(b)detayAc(b.dataset.d);
+  });
+
+  /* ═══ Grup detay penceresi ═══ */
+  let _dlgTrigger=null;
+  function detayAc(ad){
+    _dlgTrigger=document.activeElement;
+    const g=D.gruplar.find(x=>x.ad===ad)
+      ||{ad,renk:'var(--ink-3)',altBaslik:'Küratörlü gruba girmeyen üretici — kayıtları üretici adıyla gruplandı',tip:null};
+    const tum=K.filter(r=>r.grup===ad).slice().sort((a,b)=>(b.epssYuzde||0)-(a.epssYuzde||0));
+    document.getElementById('dlgT').innerHTML=
+      `<span class="prod-c" style="width:10px;height:10px;background:${hexOk(g.renk)}"></span>${esc(ad)}`+
+      (g.tip?`<span class="dlg-tip">${g.tip==='donanim'?'Donanım':'Yazılım'}</span>`
+            :'<span class="dlg-tip">Diğer</span>')+
+      (g.yeni?'<span class="yeni-rozet">yeni küratörlü</span>':'');
+    document.getElementById('dlgS').textContent=g.altBaslik;
+    document.getElementById('dlgStat').innerHTML=[
+      [tum.length,'KEV kaydı','notr'],[tum.filter(inWin).length,'seçili pencerede','acil'],
+      [tum.filter(r=>r.yas<=30).length,'son 30 günde','izle'],
+      [tum.filter(r=>r.fidye==='Biliniyor').length,'fidye kullanımı','acil'],
+      [tum.filter(r=>(r.epssYuzde||0)>=50).length,'EPSS ≥ %50','izle']
+    ].map(([n,l,c])=>`<div><div class="ds-n" style="color:var(--sig-${c})">${n}</div><div class="ds-l">${l}</div></div>`).join('');
+    const sv=document.getElementById('dlgSur');
+    if(g.surum){
+      sv.hidden=false;
+      sv.innerHTML=`<span>Güncel sürüm</span><b>${esc(g.surum.surum)}</b><span>dal ${esc(g.surum.dal)}</span>`+
+        (g.surum.tarih?`<span>yayın ${esc(g.surum.tarih)}</span>`:'')+
+        (g.surum.eol?`<span>destek sonu ${esc(g.surum.eol)}</span>`:'')+
+        `<span style="margin-left:auto;color:var(--ink-3)">${esc(D.surumKaynak.ad)}</span>`;
+    } else { sv.hidden=true }
+    document.getElementById('dlgB').innerHTML=tum.length
+      ? tum.slice(0,60).map(r=>`<div class="dv">
+          <div class="dv-1"><span class="dv-c">${esc(r.cveID)}</span>
+            ${r.fidye==='Biliniyor'?'<span class="q-flag lv-acil">Fidye</span>':''}
+            ${(r.epssYuzde||0)>=90?'<span class="q-flag lv-izle">EPSS kritik</span>':''}
+            <span class="mono" style="margin-left:auto;font-size:.6875rem;color:var(--ink-3)">${esc(r.eklenme)}</span></div>
+          <div class="dv-t">${esc(r.zafiyet)}</div>
+          <div class="dv-m"><span>EPSS <b>%${r.epssYuzde}</b></span><span>CVSS <b>${(r.cvss||0).toFixed(1)}</b></span>
+            <span>Risk <b>${r.score}</b></span><span>${esc(r.urun)}</span></div>
+        </div>`).join('')+(tum.length>60?`<div class="bos">EPSS'e göre ilk 60 kayıt gösteriliyor; toplam ${tum.length}.</div>`:'')
+      : '<div class="bos">Bu grup için katalogda kayıt bulunmuyor.</div>';
+    document.getElementById('ovl').hidden=false;
+    document.body.style.overflow='hidden';
+    document.getElementById('dlgX').focus();
+  }
+  function detayKapat(){document.getElementById('ovl').hidden=true;document.body.style.overflow='';
+    if(_dlgTrigger&&_dlgTrigger.focus)_dlgTrigger.focus();_dlgTrigger=null}
+  ['boardHw','boardSw'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{
+    const b=e.target.closest('button.prod'); if(b)detayAc(b.dataset.g);
+  }));
+  document.getElementById('dlgX').addEventListener('click',detayKapat);
+  document.getElementById('ovl').addEventListener('click',e=>{if(e.target.id==='ovl')detayKapat()});
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&!document.getElementById('ovl').hidden)detayKapat();
+    /* focus trap */
+    if(e.key==='Tab'&&!document.getElementById('ovl').hidden){
+      const dlg=document.querySelector('.dlg');
+      const f=dlg.querySelectorAll('button,[href],[tabindex]:not([tabindex="-1"])');
+      if(f.length){const fi=f[0],la=f[f.length-1];
+        if(e.shiftKey&&document.activeElement===fi){e.preventDefault();la.focus()}
+        else if(!e.shiftKey&&document.activeElement===la){e.preventDefault();fi.focus()}}}});
+
+  /* ═══ Sürüm & EOL araması ═══ */
+  (function(){
+    function durum(s){
+      if(!s.destek)return['Destek bitti','acil'];
+      if(!s.eol)return['Destekleniyor','temiz'];
+      const kalan=Math.round((new Date(s.eol+'T00:00:00Z')-TODAY)/864e5);
+      if(kalan<0)return['Destek bitti','acil'];
+      if(kalan<=180)return[kalan+' gün sonra EOL','izle'];
+      return['Destekleniyor','temiz'];
+    }
+    /* "En çok sorun yaşayan" = desteği bitmiş önce, sonra EOL'e en az gün kalan;
+       eşitlikte izlenen gruplar önce. Destek sonu duyurulmamış ürünler en sonda. */
+    function sorun(s){
+      if(!s.destek)return -1e9;
+      if(!s.eol)return 1e9;
+      return Math.round((new Date(s.eol+'T00:00:00Z')-TODAY)/864e5);
+    }
+    const ONCELIK=['PHP','nginx','Linux Kernel','WordPress','Drupal'];
+    const SIRALI=D.surumKatalog.slice().sort((a,b)=>{
+      const pa=ONCELIK.indexOf(a.etiket),pb=ONCELIK.indexOf(b.etiket);
+      const ia=pa>=0?pa:999,ib=pb>=0?pb:999;
+      if(ia!==ib)return ia-ib;
+      return sorun(a)-sorun(b) || (a.grup?0:1)-(b.grup?0:1) || a.etiket.localeCompare(b.etiket,'tr');
+    });
+    const ILK=5;
+    let goster=ILK, arama='';
+
+    function satir(s){
+      const [t,c]=durum(s);
+      return `<div class="sv-row">
+        <div><div class="sv-ad">${esc(s.etiket)}${s.grup?'<span class="sv-g">izleniyor</span>':''}</div>
+          <div class="sv-m">${esc(s.kategori)} · dal ${esc(s.dal)}${s.tarih?' · yayın '+esc(s.tarih):''}${s.eol?' · destek sonu '+esc(s.eol):' · destek sonu duyurulmadı'}</div></div>
+        <div class="sv-v">${s.surum?esc(s.surum):'—'}</div>
+        <div class="sv-d lv-${c}">${t}</div>
+      </div>`;
+    }
+    function ciz(){
+      const list=arama
+        ? SIRALI.filter(s=>(s.etiket+' '+s.ad+' '+s.kategori+' '+(s.grup||'')).toLowerCase().includes(arama))
+        : SIRALI;
+      const kesit=arama?list:list.slice(0,goster);
+      const kalan=list.length-kesit.length;
+      document.getElementById('surumN').textContent=arama
+        ? kesit.length+' / '+SIRALI.length+' ürün'
+        : kesit.length+' / '+SIRALI.length+' ürün — en çok sorun yaşayanlar';
+      document.getElementById('surumSonuc').innerHTML=
+        kesit.map(satir).join('')||'<div class="bos">Eşleşen ürün bulunamadı.</div>';
+      document.getElementById('surumDaha').innerHTML=kalan>0
+        ?`<button type="button">Diğerlerini yükle — ${kalan} ürün daha</button>`:'';
+    }
+    document.getElementById('surumQ').addEventListener('input',e=>{
+      arama=e.target.value.trim().toLowerCase(); goster=ILK; ciz();
+    });
+    document.getElementById('surumDaha').addEventListener('click',e=>{
+      if(!e.target.closest('button'))return;
+      goster+=ILK; ciz();
+    });
+    ciz();
+  })();
+
+  /* ═══ Öncelik sırası ═══ */
+  const SORT={epss:(a,b)=>(b.epssYuzde||0)-(a.epssYuzde||0)||b.score-a.score,
+              skor:(a,b)=>b.score-a.score||(b.epssYuzde||0)-(a.epssYuzde||0),
+              cvss:(a,b)=>(b.cvss||0)-(a.cvss||0)||(b.epssYuzde||0)-(a.epssYuzde||0),
+              tarih:(a,b)=>a.yas-b.yas||(b.epssYuzde||0)-(a.epssYuzde||0)};
+  function lvl(r){return r.yas<=90?'acil':(r.fidye==='Biliniyor'||(r.epssYuzde||0)>=50)?'izle':'notr'}
+
+  function kuyruk(){
+    const q=document.getElementById('qs').value.trim().toLowerCase();
+    const g=document.getElementById('qg').value;
+    const s=document.getElementById('qsort').value;
+    const n=+document.getElementById('qn').value;
+    let rows=K.filter(r=>inWin(r)&&(!aktifF||FN[aktifF](r))&&(!g||r.grup===g)&&
+      (!q||(r.cveID+' '+r.zafiyet+' '+r.grup+' '+r.uretici+' '+r.urun).toLowerCase().includes(q)));
+    rows.sort(SORT[s]);
+    const kesit=rows.slice(0,n);
+    document.getElementById('qcount').textContent=
+      kesit.length+' / '+rows.length+' kayıt gösteriliyor';
+    document.getElementById('queue').innerHTML=kesit.map((r,i)=>{
+      const l=lvl(r), c=hexOk(RENK[r.grup]||'var(--sig-notr)');
+      const ay=Math.floor(r.yas/30), yil=Math.floor(r.yas/365);
+      const yasT=r.yas<=30?r.yas+' gün önce eklendi':r.yas<=365?ay+' ay önce eklendi':yil+' yıldır katalogda';
+      const yasC=r.yas<=90?'acil':r.yas<=365?'izle':'notr';
+      return `<div class="q-item">
+        <div class="q-rank">${String(i+1).padStart(2,'0')}</div>
+        <div class="q-main">
+          <div class="q-line1">
+            <span class="q-cve">${esc(r.cveID)}</span>
+            <span class="q-vend" style="background:${c}1A;color:${c}">${esc(r.grup)}</span>
+            ${r.uretici!==r.grup?`<span class="q-vend" style="background:var(--sig-notr-bg);color:var(--sig-notr)">üretici: ${esc(r.uretici)}</span>`:''}
+            ${r.fidye==='Biliniyor'?'<span class="q-flag lv-acil">Fidye kullanımı</span>':''}
+            ${(r.epssYuzde||0)>=90?'<span class="q-flag lv-izle">EPSS kritik</span>':''}
+          </div>
+          <div class="q-title">${esc(r.zafiyet)}</div>
+          <div class="q-why">
+            <span>EPSS <b>%${r.epssYuzde}</b> · dilim <b>${r.epssYuzdelik}</b></span>
+            <span>CVSS <b>${(r.cvss||0).toFixed(1)}</b></span>
+            <span>${esc(r.urun)}</span>
+          </div>
+        </div>
+        <div class="q-act">
+          <div class="q-score" style="color:var(--sig-${l})">${r.score}</div>
+          <div class="q-score-l">Risk skoru</div>
+          <div class="q-age lv-${yasC}">${yasT}</div>
+        </div>
+      </div>`}).join('')||'<div class="bos">Seçili pencere ve ölçütlere uyan kayıt bulunamadı. Zaman penceresini genişletmeyi deneyin.</div>';
+  }
+
+  /* ═══ Radar ═══
+     Yarıçap = Eclipta Risk Skoru (merkez = en riskli), açı = ürün grubu.
+     Açı grup adından türetilir; bilgi taşımaz, yalnızca aynı grubun
+     kayıtlarını bir arada tutar. Tarama çizgisi 6 saniyede bir tur atar;
+     her blip kendi açısına denk gelen anda parlar (saf CSS, gecikme ile). */
+  const RMAX=130, RMIN=16, TUR=6;
+  function aci(ad){let h=0; for(let i=0;i<ad.length;i++)h=(h*31+ad.charCodeAt(i))>>>0; return h%360}
+  function radarCiz(){
+    const P=pencereKayit().filter(r=>(r.epssYuzde||0)>=80);
+    const st=document.getElementById('rdrStatik');
+    if(!st.childElementCount){
+      let h='';
+      [1,.75,.5,.25].forEach(f=>h+=`<circle class="rdr-ring" cx="150" cy="150" r="${(RMAX*f).toFixed(1)}"/>`);
+      for(let a=0;a<360;a+=30){const t=a*Math.PI/180;
+        h+=`<line class="rdr-spoke" x1="150" y1="150" x2="${(150+RMAX*Math.cos(t)).toFixed(1)}" y2="${(150+RMAX*Math.sin(t)).toFixed(1)}"/>`}
+      [[RMAX,'risk 0'],[RMAX*.5,'50']].forEach(([r,l])=>
+        h+=`<text class="rdr-mrk" x="${(150+r).toFixed(0)}" y="163" text-anchor="middle">${l}</text>`);
+      st.innerHTML=h;
+    }
+    document.getElementById('rdrBlips').innerHTML=P.map((r,i)=>{
+      const a=(aci(r.grup)+((i*37)%17)-8+360)%360, t=a*Math.PI/180;
+      const rad=RMIN+(1-Math.min(r.score,100)/100)*(RMAX-RMIN);
+      const c=(r.cvss||0)>=9?'var(--sig-acil)':(r.cvss||0)>=7?'var(--sig-izle)':'var(--sig-notr)';
+      const boy=(r.cvss||0)>=9?3:(r.cvss||0)>=7?2.3:1.7;
+      return `<circle class="rdr-blip" cx="${(150+rad*Math.cos(t)).toFixed(1)}" cy="${(150+rad*Math.sin(t)).toFixed(1)}"
+        r="${boy}" fill="${c}" data-g="${esc(r.grup)}"
+        style="animation-delay:${(a/360*TUR-TUR).toFixed(2)}s"><title>${esc(r.cveID)} · ${esc(r.grup)} · CVSS ${(r.cvss||0).toFixed(1)} · risk ${r.score}</title></circle>`;
+    }).join('');
+    document.getElementById('rdrN').textContent=num(P.length);
+  }
+  document.getElementById('rdrBlips').addEventListener('click',e=>{
+    const c=e.target.closest('circle'); if(c)detayAc(c.dataset.g);
+  });
+
+  function hepsi(){ustGuncelle();panoCiz();kuyruk();radarCiz()}
+
+  document.getElementById('segWin').addEventListener('click',e=>{
+    const b=e.target.closest('button'); if(!b)return;
+    win=+b.dataset.w; pencereInvalidate();
+    document.querySelectorAll('#segWin button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    hepsi();
+  });
+  function triTikla(t){
+    const f=t.dataset.f;
+    document.querySelectorAll('.tri').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-pressed','false')});
+    if(aktifF===f){aktifF=null}else{aktifF=f;t.classList.add('on');t.setAttribute('aria-pressed','true')}
+    kuyruk();
+  }
+  document.querySelectorAll('.tri').forEach(t=>{
+    t.addEventListener('click',()=>triTikla(t));
+    t.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();triTikla(t)}});
+  });
+  ['qs','qg','qsort','qn'].forEach(id=>
+    document.getElementById(id).addEventListener(id==='qs'?'input':'change',kuyruk));
+
+  /* ═══ KEV gecikmesi ═══ */
+  const maxGap=Math.max(...gaps.map(r=>r.kevBosluk),1);
+  document.getElementById('gapList').innerHTML=gaps.map(r=>`<div class="gi">
+    <div class="gi-top"><span class="gi-cve">${esc(r.cveID)}</span>
+      <span class="gi-days" style="color:${r.kevBosluk>30?'var(--sig-acil)':r.kevBosluk>0?'var(--sig-izle)':'var(--sig-temiz)'}">${r.kevBosluk} gün</span></div>
+    <div class="gi-m">${esc(r.marka)} · ${esc(r.urun)} · CVSS ${(r.cvss||0).toFixed(1)}</div>
+    <div class="gi-m" style="color:var(--ink-3)">İlk istismar ${r.ilkIstismar} → KEV ${r.kevTarih}</div>
+    <div class="gi-bar"><div class="gi-fill" style="width:${Math.max(2,r.kevBosluk/maxGap*100)}%"></div></div>
+  </div>`).join('');
+  const DRM={aktif_istismar:['Aktif istismar','acil'],poc_mevcut:['İstismar kodu yayımlandı','izle'],
+             kritik_yama:['Kritik yama','izle'],kev_bosluk:['KEV gecikmesi','notr']};
+  document.getElementById('kevYok').innerHTML=kevDisi.sort((a,b)=>b.cvss-a.cvss).map(r=>{
+    const s=DRM[r.durum]||[r.durum,'notr'];
+    return `<div class="gi">
+      <div class="gi-top"><span class="gi-cve">${esc(r.cveID)}</span><span class="gi-st lv-${s[1]}">${s[0]}</span></div>
+      <div class="gi-m">${esc(r.marka)} · ${esc(r.urun)} · CVSS ${(r.cvss||0).toFixed(1)}</div>
+      <div class="gi-o">${esc(r.ozet)}</div>
+    </div>`}).join('');
+
+  /* ═══ Seyir ═══ */
+  (function(){const A=D.aylik,w=600,h=76,bw=w/A.length,max=Math.max(...A.map(m=>m.eklenen),1);
+    document.getElementById('spark').innerHTML=A.map((m,i)=>{
+      const x=i*bw,he=m.eklenen/max*(h-4),hi=m.izlenen/max*(h-4);
+      return `<rect x="${(x+1.5).toFixed(1)}" y="${(h-he).toFixed(1)}" width="${(bw-3).toFixed(1)}" height="${he.toFixed(1)}" rx="1.5" fill="var(--sig-notr)" opacity="0.3"></rect>`+
+             `<rect x="${(x+1.5).toFixed(1)}" y="${(h-hi).toFixed(1)}" width="${(bw-3).toFixed(1)}" height="${Math.max(hi,1).toFixed(1)}" rx="1.5" fill="var(--sig-acil)"></rect>`}).join('')})();
+
+  /* ═══ Yıllara göre KEV (yığılmış) ═══ */
+  (function(){
+    const MARKALAR=['Microsoft','Cisco','Fortinet','SonicWall','Linux Kernel','PHP','WordPress','F5','Juniper','Check Point'];
+    const RENKLER=['#5470c6','#91cc75','#fac858','#ee6666','#73c0de','#3ba272','#fc8452','#9a60b4','#ea7ccc','#5b8ff9'];
+    const yilGrup={};
+    D.kayitlar.forEach(r=>{
+      const ek=r.eklenme||'';if(ek.length<4)return;
+      const yil=ek.slice(0,4), g=r.grup||'';
+      const idx=MARKALAR.indexOf(g);
+      const mk=idx>=0?g:'Diğer';
+      if(!yilGrup[yil])yilGrup[yil]={};
+      yilGrup[yil][mk]=(yilGrup[yil][mk]||0)+1;
+    });
+    const yillar=Object.keys(yilGrup).sort();
+    const tum=[...MARKALAR,'Diğer'];
+    const tumRenk=[...RENKLER,'var(--ink-3)'];
+    const w=500,h=220,padL=36,padB=24,padT=8,padR=8;
+    const cw=w-padL-padR,ch=h-padB-padT;
+    const maxY=Math.max(...yillar.map(y=>tum.reduce((s,m)=>s+(yilGrup[y][m]||0),0)));
+    const bw=cw/yillar.length;
+    let svg='';
+    // Y ekseni çizgileri
+    for(let i=0;i<=4;i++){
+      const v=Math.round(maxY/4*i);
+      const yy=padT+ch-ch*(v/maxY);
+      svg+=`<line x1="${padL}" y1="${yy}" x2="${w-padR}" y2="${yy}" stroke="var(--rule)" stroke-dasharray="2,3"/>`;
+      svg+=`<text x="${padL-4}" y="${yy+3}" text-anchor="end" fill="var(--ink-3)" font-size="9">${v}</text>`;
+    }
+    yillar.forEach((yil,yi)=>{
+      const x=padL+yi*bw;
+      let cumY=0;
+      tum.forEach((mk,mi)=>{
+        const n=yilGrup[yil][mk]||0;if(!n)return;
+        const barH=n/maxY*ch;
+        const barY=padT+ch-cumY-barH;
+        svg+=`<rect x="${(x+2).toFixed(1)}" y="${barY.toFixed(1)}" width="${(bw-4).toFixed(1)}" height="${barH.toFixed(1)}" rx="1.5" fill="${tumRenk[mi]}" opacity="0.85"><title>${mk}: ${n} (${yil})</title></rect>`;
+        cumY+=barH;
+      });
+      svg+=`<text x="${(x+bw/2).toFixed(1)}" y="${h-6}" text-anchor="middle" fill="var(--ink-2)" font-size="10">${yil}</text>`;
+    });
+    document.getElementById('kevYil').innerHTML=svg;
+    document.getElementById('kevYilLgnd').innerHTML=tum.map((m,i)=>
+      `<span><i style="background:${tumRenk[i]}${i===tum.length-1?';opacity:.6':''}"></i>${m}</span>`).join('');
+  })();
+
+  /* ═══ Aylık KEV detay ═══ */
+  (function(){
+    const A=D.aylik,w=500,h=220,padL=36,padB=28,padT=8,padR=8;
+    const cw=w-padL-padR,ch=h-padB-padT;
+    const max=Math.max(...A.map(m=>m.eklenen),1);
+    const bw=cw/A.length;
+    let svg='';
+    for(let i=0;i<=4;i++){
+      const v=Math.round(max/4*i);
+      const yy=padT+ch-ch*(v/max);
+      svg+=`<line x1="${padL}" y1="${yy}" x2="${w-padR}" y2="${yy}" stroke="var(--rule)" stroke-dasharray="2,3"/>`;
+      svg+=`<text x="${padL-4}" y="${yy+3}" text-anchor="end" fill="var(--ink-3)" font-size="9">${v}</text>`;
+    }
+    A.forEach((m,i)=>{
+      const x=padL+i*bw;
+      const he=m.eklenen/max*ch, hi=m.izlenen/max*ch;
+      svg+=`<rect x="${(x+1).toFixed(1)}" y="${(padT+ch-he).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${he.toFixed(1)}" rx="1.5" fill="var(--sig-notr)" opacity="0.3"><title>${m.ay}: ${m.eklenen} toplam</title></rect>`;
+      svg+=`<rect x="${(x+1).toFixed(1)}" y="${(padT+ch-hi).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${Math.max(hi,1).toFixed(1)}" rx="1.5" fill="var(--sig-acil)"><title>${m.ay}: ${m.izlenen} izlenen</title></rect>`;
+      if(i%3===0){
+        const [,mo]=m.ay.split('-');
+        svg+=`<text x="${(x+bw/2).toFixed(1)}" y="${h-6}" text-anchor="middle" fill="var(--ink-3)" font-size="8">${AYK[+mo-1]?.slice(0,3)||mo}</text>`;
+      }
+    });
+    svg+=`<text x="${padL}" y="${h-6}" fill="var(--ink-3)" font-size="8">${A[0].ay}</text>`;
+    svg+=`<text x="${w-padR}" y="${h-6}" text-anchor="end" fill="var(--ink-3)" font-size="8">${A[A.length-1].ay}</text>`;
+    document.getElementById('kevAyDetay').innerHTML=svg;
+  })();
+
+  /* ═══ KVKK ═══ */
+  (function(){
+    document.getElementById('kvAy').innerHTML=D.kvkkAylik.map(a=>{
+      const [y,m]=a.ay.split('-');
+      return `<div class="kv-ay-c">
+        <div class="kv-ay-m">${AYK[+m-1]} ${y}</div>
+        <div class="kv-ay-n">${a.bildirim}</div>
+        <div class="kv-ay-s">bildirim · ${num(a.kisi)} kişi</div>
+      </div>`}).join('');
+
+    const m={};
+    D.kvkk.forEach(b=>{const k=m[b.sektor]||(m[b.sektor]={n:0,kisi:0,bos:0,tur:{}});
+      k.n++; if(b.etkilenen)k.kisi+=b.etkilenen; else k.bos++;
+      k.tur[b.tur]=(k.tur[b.tur]||0)+1});
+    const rows=Object.entries(m).sort((a,b)=>b[1].n-a[1].n||b[1].kisi-a[1].kisi).slice(0,8);
+    const maxN=rows[0][1].n;
+    document.getElementById('kvkk').innerHTML=rows.map(([s,k])=>{
+      const p=k.n/maxN*100, t=Object.entries(k.tur).sort((a,b)=>b[1]-a[1])[0][0];
+      return `<div class="kv-row">
+        <div><div class="kv-sec">${esc(s)}</div>
+          <div class="kv-meta">${esc(t)}${k.kisi?' · '+num(k.kisi)+' kişi':''}${k.bos?' · '+k.bos+' kayıtta sayı yok':''}</div></div>
+        <div class="kv-n">${k.n}</div>
+        <div class="kv-bar-wrap"><div class="kv-bar"><div class="kv-fill" style="width:${p}%;background:var(--sig-${p>65?'acil':p>30?'izle':'notr'})"></div></div></div>
+      </div>`}).join('');
+
+    const tm={}; D.kvkk.forEach(b=>tm[b.tur]=(tm[b.tur]||0)+1);
+    let tr=Object.entries(tm).sort((a,b)=>b[1]-a[1]);
+    const digerN=tr.filter(([,n])=>n===1).reduce((s,[,n])=>s+n,0);
+    if(digerN>0){tr=tr.filter(([,n])=>n>1);tr.push(['Diğer',digerN])}
+    const maxT=tr[0][1];
+    document.getElementById('kvkkTur').innerHTML=tr.map(([t,n])=>`<div class="kv-row">
+      <div><div class="kv-sec">${esc(t)}</div></div>
+      <div class="kv-n">${n}</div>
+      <div class="kv-bar-wrap"><div class="kv-bar"><div class="kv-fill" style="width:${n/maxT*100}%;background:var(--sig-notr)"></div></div></div>
+    </div>`).join('');
+
+    /* İlan günlerine göre tablo */
+    const ilanGun={};
+    D.kvkk.forEach(b=>{
+      const t=b.tarih;
+      if(!ilanGun[t])ilanGun[t]={n:0,tur:{},veri:{}};
+      const g=ilanGun[t]; g.n++;
+      g.tur[b.tur]=(g.tur[b.tur]||0)+1;
+      (b.veriKategorileri||'').split(';').map(s=>s.trim()).filter(Boolean).forEach(v=>{
+        if(v!=='Henüz belirlenemedi'&&v!=='Belirtilmedi'&&v!=='İnceleme sürüyor')
+          g.veri[v]=(g.veri[v]||0)+1;
+      });
+    });
+    const ilanRows=Object.entries(ilanGun).sort((a,b)=>a[0].localeCompare(b[0]));
+    const ilanTbl=`<table class="sg-tbl"><thead><tr><th>İlan tarihi</th><th>Bildirim</th><th>Saldırı tipleri</th><th>Sızan veri tipleri</th></tr></thead><tbody>`+
+      ilanRows.map(([t,g])=>{
+        const [y,mo,dd]=t.split('-');
+        const turS=Object.entries(g.tur).sort((a,b)=>b[1]-a[1]).map(([k,n])=>n>1?`${esc(k)} (${n})`:esc(k)).join(', ');
+        const veriS=Object.entries(g.veri).sort((a,b)=>b[1]-a[1]).map(([k,n])=>n>1?`${esc(k)} (${n})`:esc(k)).join(', ');
+        return `<tr><td class="mono">${dd}.${mo}.${y}</td><td style="text-align:center">${g.n}</td><td>${turS}</td><td>${veriS||'—'}</td></tr>`
+      }).join('')+`</tbody></table>`;
+    document.getElementById('kvkkIlan').innerHTML=ilanTbl;
+
+    /* Öne çıkan bildirimler */
+    const oneCikan=D.kvkk.filter(b=>b.etkilenen&&b.etkilenen>=1000).sort((a,b)=>b.etkilenen-a.etkilenen).slice(0,10);
+    if(oneCikan.length){
+      const oneTbl=`<table class="sg-tbl"><thead><tr><th>Veri sorumlusu</th><th>İlan</th><th>Sektör</th><th>Saldırı tipi</th><th>Sızan veri</th><th>Etkilenen</th><th>Karar</th></tr></thead><tbody>`+
+        oneCikan.map(b=>{
+          const [y,mo,dd]=b.tarih.split('-');
+          const link=b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.karar||'—')}</a>`:esc(b.karar||'—');
+          return `<tr><td>${esc(b.veriSorumlusu)}</td><td class="mono">${dd}.${mo}</td><td>${esc(b.sektor)}</td><td>${esc(b.tur)}</td><td style="font-size:.8em">${esc(b.veriKategorileri||'—')}</td><td style="text-align:right">${num(b.etkilenen)}</td><td>${link}</td></tr>`
+        }).join('')+`</tbody></table>`;
+      document.getElementById('kvkkOne').innerHTML=oneTbl;
+    } else {
+      document.getElementById('kvkkOne').innerHTML='<div class="sec-note">Bu dönemde yüksek etkili bildirim yok.</div>';
+    }
+  })();
+
+  /* ═══ Haberler — kart görünümü ═══ */
+  (function(){
+    const SV={'Kritik':'acil','Yüksek':'izle'};
+    const ADIM=14;
+    let aktifKat=null, goster=ADIM;
+
+    function kart(h){
+      const [,mo,dd]=h.tarih.split('-'), c=RENK[h.grup];
+      const bag=h.url&&h.url.indexOf('https://')===0;
+      /* ceviri.py varsa baslikTr/ozetTr alanlarını yazar; yoksa özgün metin. */
+      const tr=!!h.baslikTr, bas=h.baslikTr||h.baslik, oz=h.ozetTr||h.ozet||'';
+      const hc=c?hexOk(c):null;
+      return `<${bag?'a':'article'} class="ncard"${bag?` href="${esc(h.url)}" target="_blank" rel="noopener noreferrer"`:''}>
+        <div class="ncard-t">${esc(bas)}</div>
+        <div class="ncard-o">${esc(oz)}</div>
+        <div class="ncard-f">
+          <span class="ncard-k">${esc(h.kategori)}</span>
+          <span class="ncard-src">${esc(h.kaynak)}</span>
+          <span class="mono">${dd}.${mo}</span>
+          ${h.grup&&h.grup!=='Genel'?(hc?`<span style="color:${hc};font-weight:600">${esc(h.grup)}</span>`:`<span>${esc(h.grup)}</span>`):''}
+          ${h.seviye?`<span style="color:var(--sig-${SV[h.seviye]||'notr'});font-weight:600">${esc(h.seviye)}</span>`:''}
+          ${h.cve&&h.cve!=='—'?`<span class="mono">${esc(h.cve)}</span>`:''}
+          ${tr?'<span class="ncard-k" title="ceviri.py ile çevrildi">TR</span>':''}
+          ${bag?'<span class="ncard-dis">↗</span>':''}
+        </div>
+      </${bag?'a':'article'}>`;
+    }
+
+    const kSay={}; D.haberler.forEach(h=>kSay[h.kategori]=(kSay[h.kategori]||0)+1);
+    document.getElementById('katChips').innerHTML=
+      `<button class="chip" data-k="" aria-pressed="true">Tümü<b>${D.haberler.length}</b></button>`+
+      Object.entries(kSay).sort((a,b)=>b[1]-a[1])
+        .map(([k,n])=>`<button class="chip" data-k="${esc(k)}" aria-pressed="false">${esc(k)}<b>${n}</b></button>`).join('');
+
+    function haberCiz(){
+      const list=aktifKat?D.haberler.filter(h=>h.kategori===aktifKat):D.haberler;
+      const kesit=list.slice(0,goster), kalan=list.length-kesit.length;
+      document.getElementById('habN').textContent=kesit.length+' / '+list.length+' haber';
+      document.getElementById('news').innerHTML=kesit.map(kart).join('')
+        ||'<div class="bos">Bu kategoride son iki günde haber yok.</div>';
+      document.getElementById('daha').innerHTML=kalan>0
+        ?`<button type="button">Devamı için tıklayın — ${kalan} haber daha</button>`:'';
+    }
+    document.getElementById('katChips').addEventListener('click',e=>{
+      const b=e.target.closest('.chip'); if(!b)return;
+      aktifKat=b.dataset.k||null; goster=ADIM;
+      document.querySelectorAll('#katChips .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));
+      haberCiz();
+    });
+    document.getElementById('daha').addEventListener('click',e=>{
+      if(!e.target.closest('button'))return;
+      goster+=ADIM; haberCiz();
+    });
+    haberCiz();
+
+    document.getElementById('newsManuel').innerHTML=D.haberlerManuel.map(kart).join('')})();
+
+  /* ═══ KEV katalog tablosu ═══ */
+  (function(){
+    const sayi=(n,b)=>n==null?'—':Number(n).toLocaleString('tr-TR',{minimumFractionDigits:b,maximumFractionDigits:b});
+    let alan='eklenme', yon=-1;          // varsayılan: en yeni eklenen üstte
+
+    function satirlar(){
+      const q=document.getElementById('ktQ').value.trim().toLowerCase();
+      const f=document.getElementById('ktF').value;
+      let r=KATALOG;
+      if(f==="izl")r=r.filter(x=>KURATOR.has(x.grup));
+      else if(f==="dis")r=r.filter(x=>!KURATOR.has(x.grup));
+      else if(f==='fid')r=r.filter(x=>x.fidye==='Biliniyor');
+      if(q)r=r.filter(x=>(x.cveID+' '+(x.uretici||'')+' '+(x.urun||'')+' '+(x.zafiyet||'')).toLowerCase().includes(q));
+      return r.slice().sort((a,b)=>{
+        const u=a[alan], v=b[alan];
+        if(u==null)return 1; if(v==null)return -1;
+        if(typeof u==='number')return (u-v)*yon;
+        return String(u).localeCompare(String(v),'tr')*yon;
+      });
+    }
+    function ciz(){
+      const r=satirlar(), n=+document.getElementById('ktN2').value, kesit=r.slice(0,n);
+      document.getElementById('ktN').textContent=
+        r.length===KATALOG.length
+          ? num(KATALOG.length)+' kaydın '+num(kesit.length)+' tanesi gösteriliyor'
+          : num(r.length)+' eşleşmenin '+num(kesit.length)+' tanesi gösteriliyor · toplam '+num(KATALOG.length);
+      document.querySelectorAll('.kt thead th').forEach(th=>{
+        const aktif=th.dataset.s===alan;
+        th.setAttribute('aria-sort',aktif?(yon<0?'descending':'ascending'):'none');
+        if(!th._label)th._label=th.textContent;
+        th.innerHTML=th._label+(aktif?`<span class="ok">${yon<0?'▼':'▲'}</span>`:'');
+      });
+      document.getElementById('ktBody').innerHTML=kesit.map(x=>`<tr class="${KURATOR.has(x.grup)?'izl':''}">
+        <td class="kt-cve">${esc(x.cveID)}</td>
+        <td class="kt-u">${esc(x.uretici||'—')}</td>
+        <td class="kt-p">${esc(x.urun||'—')}</td>
+        <td class="kt-z">${esc(x.zafiyet||'—')}</td>
+        <td class="kt-d">${esc(x.eklenme||'—')}</td>
+        <td class="kt-d">${esc(x.sonTarih||'—')}</td>
+        <td class="kt-n${(x.cvss||0)>=9?' kt-yuksek':''}">${sayi(x.cvss,1)}</td>
+        <td class="kt-n${(x.epssYuzde||0)>=10?' kt-yuksek':''}">${sayi(x.epssYuzde,1)}</td>
+        <td class="${x.fidye==='Biliniyor'?'kt-fidye':''}">${esc(x.fidye||'—')}</td>
+        <!-- kırmızı kenar: küratörlü grup -->
+      </tr>`).join('')||'<tr><td colspan="9" class="kt-bos">Eşleşen kayıt bulunamadı.</td></tr>';
+    }
+    document.querySelector('.kt thead').addEventListener('click',e=>{
+      const th=e.target.closest('th'); if(!th)return;
+      if(alan===th.dataset.s)yon=-yon; else {alan=th.dataset.s; yon=(alan==='cvss'||alan==='epssYuzde'||alan==='eklenme'||alan==='sonTarih')?-1:1}
+      ciz();
+    });
+    ['ktQ','ktF','ktN2'].forEach(id=>document.getElementById(id)
+      .addEventListener(id==='ktQ'?'input':'change',ciz));
+    ciz();
+  })();
+
+  hepsi();
+}
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "555a8133b09e48c2b6445d40183d3898"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
