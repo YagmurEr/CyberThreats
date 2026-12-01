@@ -1413,7 +1413,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "26.04",
   "surum": "26.04.1",
-  "tarih": "2026-08-31",
+  "tarih": "2026-08-27",
   "destek": true,
   "eol": "2031-05-29",
   "grup": "Linux Kernel"
@@ -1457,7 +1457,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "24.04",
   "surum": "24.04.5",
-  "tarih": "2026-09-30",
+  "tarih": "2026-09-10",
   "destek": true,
   "eol": "2029-05-31",
   "grup": "Linux Kernel"
@@ -2204,8 +2204,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "7.3",
-  "surum": "7.3.6",
-  "tarih": "2026-11-23",
+  "surum": "7.3.7",
+  "tarih": "2026-11-30",
   "destek": true,
   "eol": null,
   "grup": "Linux Kernel"
@@ -2259,8 +2259,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.18",
-  "surum": "6.18.65",
-  "tarih": "2026-11-23",
+  "surum": "6.18.66",
+  "tarih": "2026-11-30",
   "destek": true,
   "eol": "2028-12-31",
   "grup": "Linux Kernel"
@@ -2325,8 +2325,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.12",
-  "surum": "6.12.119",
-  "tarih": "2026-11-23",
+  "surum": "6.12.120",
+  "tarih": "2026-11-30",
   "destek": true,
   "eol": "2028-12-31",
   "grup": "Linux Kernel"
@@ -2512,10 +2512,10 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "5.15",
-  "surum": "5.15.226",
-  "tarih": "2026-11-23",
+  "surum": "5.15.227",
+  "tarih": "2026-12-01",
   "destek": true,
-  "eol": "2026-12-31",
+  "eol": "2026-12-01",
   "grup": "Linux Kernel"
  },
  {
@@ -2567,10 +2567,10 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "5.10",
-  "surum": "5.10.275",
-  "tarih": "2026-11-23",
+  "surum": "5.10.276",
+  "tarih": "2026-12-01",
   "destek": true,
-  "eol": "2026-12-31",
+  "eol": "2026-12-01",
   "grup": "Linux Kernel"
  },
  {
@@ -3392,8 +3392,8 @@
   "ad": "nodejs",
   "kategori": "Calisma Zamani",
   "dal": "26",
-  "surum": "26.13.1",
-  "tarih": "2026-11-11",
+  "surum": "26.14.0",
+  "tarih": "2026-11-30",
   "destek": true,
   "eol": "2029-04-30",
   "grup": null
@@ -3414,8 +3414,8 @@
   "ad": "nodejs",
   "kategori": "Calisma Zamani",
   "dal": "24",
-  "surum": "24.22.3",
-  "tarih": "2026-11-11",
+  "surum": "24.23.0",
+  "tarih": "2026-11-30",
   "destek": true,
   "eol": "2028-04-30",
   "grup": null
