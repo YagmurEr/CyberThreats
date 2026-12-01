@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-01T18:26:33+00:00",
+ "guncelleme": "2026-12-01T20:57:02+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -110,13 +110,13 @@
    "id": "f8e3897f0313",
    "tarih": "2026-12-01",
    "kaynak": "Cybersecurity Dive",
-   "baslik": "CISA shares advice for repelling agentic AI–fueled cyberattacks",
+   "baslik": "CISA shares advice for repelling agentic AI-fueled cyberattacks",
    "url": "https://www.cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989/",
-   "ozet": "The cyber agency said many of its longstanding best practices remained critical to fighting hackers who are adopting powerful new tools.",
+   "ozet": "The cyber agency confirmed that hackers had used powerful new tools to target federal networks.",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "CISA, otonom yapay zeka destekli siber saldırıları önlemeye yönelik tavsiyelerde bulunuyor",
-   "ozetTr": "Siber güvenlik kurumu, uzun süredir uygulanan en iyi uygulamaların çoğunun, güçlü yeni araçlar kullanan bilgisayar korsanlarıyla mücadelede hâlâ hayati önem taşıdığını belirtti."
+   "baslikTr": "CISA, yapay zeka destekli siber saldırıları önlemeye yönelik tavsiyelerde bulunuyor",
+   "ozetTr": "Siber güvenlik kurumu, bilgisayar korsanlarının federal ağları hedef almak için güçlü yeni araçlar kullandığını doğruladı."
   },
   {
    "id": "f39a9aa894ea",

@@ -262,5 +262,7 @@
   "b:Proofpoint's Varonis Bet Hinges on Taming AI Agents": "Proofpoint’in Varonis’e yaptığı yatırım, yapay zeka ajanlarını kontrol altına almaya bağlı",
   "o:The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the &quot;intent-based&quot; approach faces a tough test.": "Proofpoint ile Varonis’in birleşimi, e-posta ve veri güvenliğini bir araya getirerek yapay zeka ajanlarının erişebileceği alanları kontrol ediyor. Analistler, “niyet temelli” yaklaşımın zorlu bir sınamayla karşı karşıya olduğunu belirtiyor.",
   "b:Cybersecurity incidents expose College Board, Turnitin user data": "Siber güvenlik olayları, College Board ve Turnitin kullanıcı verilerini açığa çıkardı",
-  "o:In separate incidents, unauthorized actors accessed College Board&rsquo;s financial aid applications system and&nbsp;Turnitin&rsquo;s&nbsp;plagiarism detectors.": "Ayrı olaylarda, yetkisiz kişiler College Board’un mali yardım başvuru sistemine ve Turnitin’in intihal tespit sistemlerine erişim sağladı."
+  "o:In separate incidents, unauthorized actors accessed College Board&rsquo;s financial aid applications system and&nbsp;Turnitin&rsquo;s&nbsp;plagiarism detectors.": "Ayrı olaylarda, yetkisiz kişiler College Board’un mali yardım başvuru sistemine ve Turnitin’in intihal tespit sistemlerine erişim sağladı.",
+  "b:CISA shares advice for repelling agentic AI-fueled cyberattacks": "CISA, yapay zeka destekli siber saldırıları önlemeye yönelik tavsiyelerde bulunuyor",
+  "o:The cyber agency confirmed that hackers had used powerful new tools to target federal networks.": "Siber güvenlik kurumu, bilgisayar korsanlarının federal ağları hedef almak için güçlü yeni araçlar kullandığını doğruladı."
 }
