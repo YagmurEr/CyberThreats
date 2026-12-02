@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-01T20:57:02+00:00",
+ "guncelleme": "2026-12-02T06:58:52+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -59,6 +59,90 @@
  ],
  "haberler": [
   {
+   "id": "ff772b3acf84",
+   "tarih": "2026-12-02",
+   "kaynak": "Wccftech",
+   "baslik": "Sony’s Flagship WH-1000XM6 Noise-Cancelling Wireless Headphones Remain Discounted At $111.99 Off; Grab A Pair For $348 On Amazon Across All Six Colors",
+   "url": "https://wccftech.com/save-111-sony-wh-1000xm6-noise-cancelling-headphones/",
+   "ozet": "The ultra-premium WH-1000XM6 wireless headphones are currently cheaper than Apple’s AirPods Max 2, which are retailing for $419.99 a pair, making Sony’s flagship offering an instant purchase for frequent travelers and daily commuters looking to block out cabin roar or office chatter without paying t",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Sony’nin amiral gemisi WH-1000XM6 gürültü önleyici kablosuz kulaklıklar, 111,99 dolarlık indirimle satışta; Amazon’da altı rengin tamamında 348 dolara bir çift edinebilirsiniz",
+   "ozetTr": "Ultra premium WH-1000XM6 kablosuz kulaklıklar, şu anda bir çift 419,99 dolar fiyatla satılan Apple’ın AirPods Max 2 modelinden daha ucuzdur; bu da Sony’nin amiral gemisi ürününü, kabin gürültüsünü veya ofis sohbetlerini engellemek isteyen, ancak bunun için ekstra ücret ödemek istemeyen sık seyahat edenler ve günlük işe gidip gelenler için cazip bir satın alma seçeneği haline getiriyor."
+  },
+  {
+   "id": "fc3abd9552ec",
+   "tarih": "2026-12-02",
+   "kaynak": "GBHackers",
+   "baslik": "WhatsApp Makes iOS Updates Mandatory to Protect Users From Account Takeover Attacks",
+   "url": "https://gbhackers.com/whatsapp-makes-ios-updates-mandatory/",
+   "ozet": "WhatsApp is making iOS updates mandatory for users with vulnerable iPhone software after its security teams discovered malware that can compromise devices and take over accounts. In a November 2026 advisory, the company announced that it will log users out if it detects signs of account compromise. ",
+   "grup": "Apple",
+   "kategori": "Genel",
+   "baslikTr": "WhatsApp, Kullanıcıları Hesap Ele Geçirme Saldırılarına Karşı Korumak İçin iOS Güncellemelerini Zorunlu Kılıyor",
+   "ozetTr": "WhatsApp, güvenlik ekipleri cihazları tehlikeye atabilecek ve hesapları ele geçirebilecek bir kötü amaçlı yazılım tespit ettikten sonra, güvenlik açığı bulunan iPhone yazılımına sahip kullanıcılar için iOS güncellemelerini zorunlu hale getiriyor. Şirket, Kasım 2026 tarihli bir duyuruda, hesapların ele geçirildiğine dair belirtiler tespit etmesi halinde kullanıcıları oturumdan çıkaracağını açıkladı. "
+  },
+  {
+   "id": "ee805b390192",
+   "tarih": "2026-12-02",
+   "kaynak": "Help Net Security",
+   "baslik": "If you can’t patch a medical device, change everything around it",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/davy-preuveneers-ku-leuven-hospital-cybersecurity/",
+   "ozet": "In this Help Net Security interview, Davy Preuveneers, Innovation Manager at KU Leuven, compares how banks and hospitals handle security. Banks add friction to protect customers from AI-written phishing, while hospitals relax controls so clinicians are never locked out of patient records. He looks b",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Bir tıbbi cihaza yama uygulayamıyorsanız, etrafındaki her şeyi değiştirin",
+   "ozetTr": "Help Net Security’nin bu röportajında, KU Leuven’de İnovasyon Müdürü olarak görev yapan Davy Preuveneers, bankalar ile hastanelerin güvenlik konusunu nasıl ele aldıklarını karşılaştırıyor. Bankalar, müşterileri yapay zeka tarafından oluşturulan oltalama saldırılarından korumak için ek engeller getirirken, hastaneler ise klinisyenlerin hasta kayıtlarına erişimlerinin hiçbir zaman engellenmemesi için kontrolleri gevşetiyor. Preuveneers, b"
+  },
+  {
+   "id": "98f3d2e47d53",
+   "tarih": "2026-12-02",
+   "kaynak": "GBHackers",
+   "baslik": "Australia’s Central Bank Warns of AI-Powered Cyberattacks Threatening Banking and Payment Systems",
+   "url": "https://gbhackers.com/australias-central-bank-warns-of-ai-powered-cyberattacks/",
+   "ozet": "The Reserve Bank of Australia (RBA) has warned that AI-powered cyberattacks could threaten financial stability if they disrupt the systems banks use to send payments, settle transactions or access cash. The Sydney Banking and Financial Stability Conference, Deputy Head of Financial Stability Clare N",
+   "grup": "Microsoft",
+   "kategori": "Genel",
+   "baslikTr": "Avustralya Merkez Bankası, Bankacılık ve Ödeme Sistemlerini Tehdit Eden Yapay Zeka Destekli Siber Saldırılara Karşı Uyardı",
+   "ozetTr": "Avustralya Merkez Bankası (RBA), yapay zeka destekli siber saldırıların, bankaların ödeme göndermek, işlemleri gerçekleştirmek veya nakit paraya erişmek için kullandıkları sistemleri aksatması durumunda finansal istikrarı tehdit edebileceği konusunda uyarıda bulundu. Sidney Bankacılık ve Finansal İstikrar Konferansı’nda, Finansal İstikrar Birimi Başkan Yardımcısı Clare N"
+  },
+  {
+   "id": "95563ffd336e",
+   "tarih": "2026-12-02",
+   "kaynak": "Help Net Security",
+   "baslik": "Two device types account for more than 93% of targeted IoT attacks",
+   "url": "https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/",
+   "ozet": "Zscaler blocked more than 7.4 million malware transactions involving Internet of Things (IoT) devices from September 2025 through August 2026, according to its 2026 ThreatLabz report. Routers and cameras accounted for more than 93% of attacks aimed at specific devices in the analyzed customer data. ",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Hedefli IoT saldırılarının %93’ünden fazlasını iki cihaz türü oluşturmaktadır",
+   "ozetTr": "Zscaler’ın 2026 tarihli ThreatLabz raporuna göre, şirket Eylül 2025’ten Ağustos 2026’ya kadar Nesnelerin İnterneti (IoT) cihazlarını hedef alan 7,4 milyondan fazla kötü amaçlı yazılım işlemini engelledi. Analiz edilen müşteri verilerinde, belirli cihazlara yönelik saldırıların %93'ünden fazlasını yönlendiriciler ve kameralar oluşturdu. "
+  },
+  {
+   "id": "4091c0ed7e92",
+   "tarih": "2026-12-02",
+   "kaynak": "GBHackers",
+   "baslik": "GreedyRat Malware Hijacks 450,000 Android TV Boxes to Sell Internet Access",
+   "url": "https://gbhackers.com/greedyrat-malware-campaign/",
+   "ozet": "A newly documented botnet called GreedyRat has compromised hundreds of thousands of Android TV boxes. It sells the victims&#8217; bandwidth through commercial proxy platforms and rents out cloud phones built on the hijacked hardware. XLab&#8217;s threat system captured an ELF sample named &#8220;dae",
+   "grup": "Google",
+   "kategori": "Zararlı Yazılım",
+   "baslikTr": "GreedyRat Kötü Amaçlı Yazılımı, İnternet Erişimi Satmak İçin 450.000 Android TV Kutusu'nu Ele Geçirdi",
+   "ozetTr": "GreedyRat adlı, yakın zamanda ortaya çıkarılan bir botnet, yüz binlerce Android TV kutusunu ele geçirdi. Bu botnet, kurbanların bant genişliğini ticari proxy platformları aracılığıyla satıyor ve ele geçirilen donanımlar üzerinde kurulan bulut telefonlarını kiralıyor. XLab’ın tehdit izleme sistemi, “dae” adlı bir ELF örneğini tespit etti."
+  },
+  {
+   "id": "3a51881186ac",
+   "tarih": "2026-12-02",
+   "kaynak": "The Hacker News",
+   "baslik": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+   "ozet": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shell",
+   "grup": "Microsoft",
+   "kategori": "Genel",
+   "baslikTr": "Microsoft, 13 Dakikada Üç Eş Sunucuyu Ele Geçiren Yapay Zeka Destekli ISP Saldırısının Ayrıntılarını Açıkladı",
+   "ozetTr": "Microsoft, adı açıklanmayan bir internet servis sağlayıcısında (ISP) meydana gelen ve CyberStrikeAI adlı yapay zeka (AI) tabanlı bir güvenlik test platformunun kullanıldığı “hızlı, uyarlanabilir bir saldırı”nın ayrıntılarını açıkladı. “Kullanılan teknikler büyük ölçüde bilinen tekniklerdi, ancak bu saldırı sonucunda PHP shell"
+  },
+  {
    "id": "ffb1310ae17e",
    "tarih": "2026-12-01",
    "kaynak": "BleepingComputer",
@@ -110,13 +194,13 @@
    "id": "f8e3897f0313",
    "tarih": "2026-12-01",
    "kaynak": "Cybersecurity Dive",
-   "baslik": "CISA shares advice for repelling agentic AI-fueled cyberattacks",
+   "baslik": "CISA shares advice for repelling agentic AI–fueled cyberattacks",
    "url": "https://www.cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989/",
-   "ozet": "The cyber agency confirmed that hackers had used powerful new tools to target federal networks.",
+   "ozet": "The cyber agency said many of its longstanding best practices remained critical to fighting hackers who are adopting powerful new tools.",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "CISA, yapay zeka destekli siber saldırıları önlemeye yönelik tavsiyelerde bulunuyor",
-   "ozetTr": "Siber güvenlik kurumu, bilgisayar korsanlarının federal ağları hedef almak için güçlü yeni araçlar kullandığını doğruladı."
+   "baslikTr": "CISA, otonom yapay zeka destekli siber saldırıları önlemeye yönelik tavsiyelerde bulunuyor",
+   "ozetTr": "Siber güvenlik kurumu, uzun süredir uygulanan en iyi uygulamaların çoğunun, güçlü yeni araçlar kullanan bilgisayar korsanlarıyla mücadelede hâlâ hayati önem taşıdığını belirtti."
   },
   {
    "id": "f39a9aa894ea",
@@ -129,6 +213,18 @@
    "kategori": "Genel",
    "baslikTr": "Eski alan adında porno içeriği yayınlanmasının ardından Xerox, Birleşik Krallık’taki yazıcıların QR etiketlerini değiştiriyor",
    "ozetTr": "Xerox, süresi dolmuş eski bir alan adına bağlı QR kodlarının artık yetişkinlere yönelik içerik göstermesi nedeniyle Birleşik Krallık’ta yazıcı servis etiketlerini değiştiriyor. Şirket, belirli cihazların bu durumdan etkilendiğini belirtiyor ve yedek etiketler dağıtılana kadar müşterilere QR kodlarını kullanmamalarını tavsiye ediyor. [...]"
+  },
+  {
+   "id": "ef90db223412",
+   "tarih": "2026-12-01",
+   "kaynak": "Dark Reading",
+   "baslik": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+   "ozet": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "ArtexPot, yapay zeka tabanlı sızma testi aracında durumu tersine çevirmeyi hedefliyor",
+   "ozetTr": "Araştırmacılar, kötü amaçlı Artex ajanlarını kendi kapsayıcılarının içinden ele geçirmek üzere tasarlanmış yeni bir honeypot sistemi geliştirdiler."
   },
   {
    "id": "ed5681c5ccc0",
@@ -189,18 +285,6 @@
    "kategori": "Genel",
    "baslikTr": "Sahte Claude Code Eklentileri, Windows Bilgisayarlardan Şifreleri Çalıyor; Yaklaşık 500 GitHub Deposu Etkilendi ve Hatta Güvenlik Tarayıcıları Bile Kandırıldı",
    "ozetTr": "Yapay zeka destekli kodlama araçlarının popülaritesi hızla artarken, siber suçlular da bu araçların hızla genişleyen yazılım ekosistemlerinden yararlanmaya giderek daha fazla yöneliyor. Siber güvenlik araştırmacıları, sahte Claude Code yetenekleri ve aşağıdakileri yükleyen eklentileri içeren yaygın bir kötü amaçlı yazılım kampanyasını ortaya çıkardı: "
-  },
-  {
-   "id": "dee454c3189c",
-   "tarih": "2026-12-01",
-   "kaynak": "Wccftech",
-   "baslik": "Nintendo Switch 2 Doesn’t Support DLSS Frame Generation, Yet New NVIDIA Patent For Motion-Gap Fix Could Change That for Future Hardware",
-   "url": "https://wccftech.com/nintendo-switch-2-dlss-frame-generation-nvidia-patent-motion-gap-fix/",
-   "ozet": "While the Nintendo Switch 2 supports NVIDIA DLSS Super Resolution, including a lightweight preset that works best with the system's specifications, the new-generation Nintendo system doesn't support Frame Generation in any capacity, forcing developers such as Shift Up to use AMD FSR Frame Generation",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Nintendo Switch 2, DLSS Kare Oluşturma Özelliğini Desteklemiyor; Ancak Hareket Boşluğunu Düzeltmeye Yönelik Yeni NVIDIA Patenti, Gelecekteki Donanımlarda Bu Durumu Değiştirebilir",
-   "ozetTr": "Nintendo Switch 2, sistemin donanım özellikleriyle en iyi uyumu sağlayan hafif bir ön ayar da dahil olmak üzere NVIDIA DLSS Süper Çözünürlük özelliğini desteklese de, yeni nesil Nintendo sistemi Frame Generation özelliğini hiçbir şekilde desteklemiyor; bu da Shift Up gibi geliştiricileri AMD FSR Frame Generation özelliğini kullanmaya zorluyor"
   },
   {
    "id": "d5115f6a9ce0",
@@ -299,6 +383,18 @@
    "ozetTr": "Microsoft, telefon tabanlı çok faktörlü kimlik doğrulama (MFA) kullanan hesapları hedef alan otomatik dolandırıcılık girişimlerini engellemek için yeni Entra ID güvenlik önlemlerini devreye sokuyor. [...]"
   },
   {
+   "id": "b685aab28bc3",
+   "tarih": "2026-12-01",
+   "kaynak": "BleepingComputer",
+   "baslik": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "ozet": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "Docker Sandboxes'taki bir hata, kötü niyetli güncellemeler yoluyla AI API anahtarlarının sızmasına neden olabilir",
+   "ozetTr": "Yalıtılmış ortamlarda yapay zeka kodlama ajanlarını çalıştırmaya yarayan bir araç olan Docker Sandboxes’taki bir güvenlik açığı, geliştiricilerin API anahtarlarının, üçüncü taraf ajan kitlerine kötü amaçlı güncellemeler dağıtan bir saldırgana sızmasına yol açabilir. [...]"
+  },
+  {
    "id": "b05bf7cff1fd",
    "tarih": "2026-12-01",
    "kaynak": "Dark Reading",
@@ -321,30 +417,6 @@
    "kategori": "Genel",
    "baslikTr": "USB2Shell Linux Çekirdek Açığı, Kötü Niyetli USB Aygıtlarının Oturum Açmadan Kök Erişimi Elde Etmesine Olanak Sağlıyor",
    "ozetTr": "Drivesec’teki araştırmacılar dün, özel olarak hazırlanmış bir USB aygıtının, yamalanmamış bir Linux makinesinde, kimsenin oturum açmasına, bir sürücüyü bağlamasına veya herhangi bir şeye tıklamasına gerek kalmadan saldırganın komutunu root olarak çalıştırmasına neden olabileceğini gösterdi. “USB2Shell” olarak adlandırılan bu güvenlik açığı, bir USB depolama aygıtını takıldığı anda tarayan Linux çekirdeğinde bulunuyor."
-  },
-  {
-   "id": "a8b43473e1f2",
-   "tarih": "2026-12-01",
-   "kaynak": "Help Net Security",
-   "baslik": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/the-com-sextortion-recruiter-jailed-uk/",
-   "ozet": "A 20-year-old from Sunderland who recruited leaders for a group within The Com so they could be taught to extort young girls has been sentenced to 14 years and six months in custody. Beau-Jack Mensforth was prosecuted by the UK&#8217;s Crown Prosecution Service (CPS) after an investigation by Northu",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Genç kızları sindirmek üzere başkalarını eğitmeye yardım eden Com mensubu işe alım görevlisi, 14 buçuk yıl hapis cezasına çarptırıldı",
-   "ozetTr": "Sunderland’lı 20 yaşındaki bir genç, “The Com” adlı örgüt bünyesindeki bir gruba liderler toplayarak genç kızlardan haraç almayı öğretmek amacıyla faaliyetlerde bulunduğu gerekçesiyle 14 yıl 6 ay hapis cezasına çarptırıldı. Beau-Jack Mensforth, Northu tarafından yürütülen bir soruşturmanın ardından Birleşik Krallık Kraliyet Savcılık Servisi (CPS) tarafından yargılandı."
-  },
-  {
-   "id": "a514f13b09a4",
-   "tarih": "2026-12-01",
-   "kaynak": "The Hacker News",
-   "baslik": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (",
-   "grup": "Check Point",
-   "kategori": "Zafiyet",
-   "baslikTr": "CISA’nın iki güvenlik açığını bildirmesinin ardından, bilgisayar korsanları Rejetto HFS’yi istismar ederek Check Point sunucularını hedef alıyor",
-   "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Pazartesi günü, aktif olarak istismar edildiğine dair kanıtlara dayanarak, Rejetto HTTP Dosya Sunucusu (HFS) ve TYPO3’ü etkileyen iki güvenlik açığını “Bilinen İstismar Edilen Güvenlik Açıkları” (KEV) kataloğuna ekledi. Bu güvenlik açıkları aşağıda listelenmiştir: CVE-2026-61500 ("
   },
   {
    "id": "a05f08ea5091",
@@ -371,30 +443,6 @@
    "ozetTr": "Yapay zeka alanındaki öncü modellerden birinin kriptanalitik alanda bir atılım gerçekleştirdiğine dair söylentiler dolaşıyor. Bu arada, yeni kurulan Kriptografi Olayları İnceleme Grubu (CIRG), yapay zeka sistemleri tarafından ortaya çıkarılan tüm kriptanalitik sonuçları inceleyecek. İsim listesi, bu grubun ne tür sonuçlar beklediğini ima ediyor:"
   },
   {
-   "id": "8ef29128801a",
-   "tarih": "2026-12-01",
-   "kaynak": "GBHackers",
-   "baslik": "Docker Sandboxes Vulnerability Lets Malicious AI Agents Steal OpenAI, Anthropic and GitHub API Keys",
-   "url": "https://gbhackers.com/docker-sandboxes-vulnerability/",
-   "ozet": "A vulnerability in Docker Sandboxes could let a malicious third-party AI agent kit steal developer credentials for OpenAI, Anthropic, and GitHub after a developer approved the kit once. Tracked as CVE-2026-136998, the flaw allowed a later kit update to redirect a real credential without prompting th",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "Docker Sandbox’larındaki Güvenlik Açığı, Kötü Niyetli Yapay Zeka Ajanlarının OpenAI, Anthropic ve GitHub API Anahtarlarını Çalmasına Olanak Sağlıyor",
-   "ozetTr": "Docker Sandboxes’taki bir güvenlik açığı, bir geliştiricinin kiti bir kez onaylamasının ardından, kötü niyetli bir üçüncü taraf yapay zeka ajanı kitinin OpenAI, Anthropic ve GitHub için geliştirici kimlik bilgilerini çalmasına yol açabilir. CVE-2026-136998 olarak kaydedilen bu güvenlik açığı, daha sonraki bir kit güncellemesinin, herhangi bir uyarı göstermeden gerçek kimlik bilgilerini başka bir yere yönlendirmesine olanak tanıyordu."
-  },
-  {
-   "id": "8a66a3ebfdaa",
-   "tarih": "2026-12-01",
-   "kaynak": "GBHackers",
-   "baslik": "USB2Shell Linux Kernel Vulnerability Allows Root Access Through Malicious USB Devices Without Login",
-   "url": "https://gbhackers.com/usb2shell-linux-kernel-vulnerability/",
-   "ozet": "A Linux kernel vulnerability, tracked as CVE-2026-98232. It lets a crafted USB device run commands as root on a vulnerable machine. The vulnerability is a stack out-of-bounds bug in the Linux SCSI core, in the function scsi_cdl_enable(). The kernel reaches it automatically while scanning a newly con",
-   "grup": "Linux Kernel",
-   "kategori": "Zafiyet",
-   "baslikTr": "USB2Shell Linux Çekirdek Güvenlik Açığı, Kötü Niyetli USB Aygıtları Aracılığıyla Oturum Açmaya Gerek Olmadan Kök Erişimi Sağlıyor",
-   "ozetTr": "CVE-2026-98232 olarak takip edilen bir Linux çekirdek güvenlik açığı. Bu güvenlik açığı, özel olarak hazırlanmış bir USB aygıtının, güvenlik açığına sahip bir makinede root olarak komutlar çalıştırmasına olanak tanır. Bu güvenlik açığı, Linux SCSI çekirdeğindeki scsi_cdl_enable() işlevinde bulunan bir yığın sınır dışı hatasıdır. Çekirdek, yeni bağlanan bir aygıtı tararken bu hataya otomatik olarak ulaşır."
-  },
-  {
    "id": "8704d1021947",
    "tarih": "2026-12-01",
    "kaynak": "SecurityWeek",
@@ -405,18 +453,6 @@
    "kategori": "Zafiyet",
    "baslikTr": "WordPress’teki WP Rocket’ta Bulunan Kritik Güvenlik Açığı, Yama Uygulandıktan Birkaç Gün Sonra İstismar Edildi",
    "ozetTr": "Yetersiz doğrulama, saldırganların bir web sitesini kötü amaçlı bir yükü indirmeye zorlamasına ve bunun sonucunda kimlik doğrulaması yapılmamış kod çalıştırılmasına yol açar. “Yama Uygulandıktan Birkaç Gün Sonra Sömürülen Kritik WordPress WP Rocket Güvenlik Açığı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "84253d84a830",
-   "tarih": "2026-12-01",
-   "kaynak": "Help Net Security",
-   "baslik": "Hackers grab dm shoppers’ personal data through Bazaarvoice breach",
-   "url": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
-   "ozet": "Online shoppers of German drugstore chain dm had their personal information exposed in a cyberattack on Bazaarvoice, a third-party service that runs the retailer&#8217;s product reviews, the retailer told its customers. Bazaarvoice is a Texas-based company behind the star ratings and customer review",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Hackerlar, Bazaarvoice’daki güvenlik ihlali yoluyla dm müşterilerinin kişisel verilerini ele geçirdi",
-   "ozetTr": "Alman eczane zinciri dm, müşterilerine yaptığı açıklamada, perakendecinin ürün yorumlarını yöneten üçüncü taraf hizmet sağlayıcısı Bazaarvoice’a yönelik bir siber saldırı sonucunda, dm’den çevrimiçi alışveriş yapan müşterilerin kişisel bilgilerinin sızdırıldığını bildirdi. Bazaarvoice, yıldız puanlamaları ve müşteri yorumlarının arkasında yer alan, Teksas merkezli bir şirkettir."
   },
   {
    "id": "8113a7be409b",
@@ -443,6 +479,18 @@
    "ozetTr": "Anthropic, güvenlik standartlarını karşıladığından emin olmak için en yeni yapay zeka modelinin eğitim sürecini en az altı hafta erteliyor. “Anthropic, Güvenlik Endişeleri Nedeniyle En Yeni Yapay Zeka Modelinin Eğitimini Erteliyor” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
   },
   {
+   "id": "72274d0d1f77",
+   "tarih": "2026-12-01",
+   "kaynak": "Hackread",
+   "baslik": "The Art of Making Digital Stories Feel Real: A New Era of AI-Powered Audio Production",
+   "url": "https://hackread.com/art-of-making-digital-stories-ai-audio-production/",
+   "ozet": "See how Seed Audio 1.5 uses AI to generate dialogue, background sounds and sound effects for videos from text prompts, reference audio or video clips.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Dijital Hikayeleri Gerçekçi Kılma Sanatı: Yapay Zeka Destekli Ses Prodüksiyonunda Yeni Bir Dönem",
+   "ozetTr": "Seed Audio 1.5'in, metin komutları, referans ses veya video kliplerden yola çıkarak videolar için diyaloglar, arka plan sesleri ve ses efektleri oluşturmak üzere yapay zekayı nasıl kullandığını görün."
+  },
+  {
    "id": "6c6175be1a8d",
    "tarih": "2026-12-01",
    "kaynak": "SecurityWeek",
@@ -453,30 +501,6 @@
    "kategori": "Genel",
    "baslikTr": "Kanada Hükümeti, Yapay Zeka Destekli Olduğu Şüphelenilen Bir Siber Saldırıyı Tespit Etti ve Bazı Hizmetlerin Çevrimdışı Kalabileceği Konusunda Uyarıda Bulundu",
    "ozetTr": "Bilgi Teknolojileri Direktörlüğü, bu faaliyetin son birkaç hafta içinde tespit edildiğini açıkladı. “Kanada Hükümeti, Yapay Zeka Destekli Olduğu Şüphelenilen Bir Siber Saldırıyı Tespit Etti; Bazı Hizmetlerin Çevrimdışı Kalabileceği Konusunda Uyardı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "6b6019694ab9",
-   "tarih": "2026-12-01",
-   "kaynak": "GBHackers",
-   "baslik": "CISA Warns of ARTEX, PentAGI and HexStrike Frameworks Used in Real-World Cyberattacks",
-   "url": "https://gbhackers.com/cisa-warns-of-artex-pentagi-and-hexstrike-frameworks/",
-   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has issued a warning about threat actors utilizing various AI-driven tools, including ARTEX, PentAGI, HexStrike, Cairn, and Cyber Strike, to enhance their cyber intrusion efforts. CISA reported that it had observed and responded to num",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "CISA, Gerçek Hayattaki Siber Saldırılarda Kullanılan ARTEX, PentAGI ve HexStrike Çerçeveleri Konusunda Uyarıda Bulundu",
-   "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), siber saldırı girişimlerini güçlendirmek amacıyla ARTEX, PentAGI, HexStrike, Cairn ve Cyber Strike gibi çeşitli yapay zeka tabanlı araçları kullanan tehdit aktörleri hakkında bir uyarı yayınladı. CISA, çok sayıda vakayı gözlemlediğini ve bunlara müdahale ettiğini bildirdi."
-  },
-  {
-   "id": "61209818faef",
-   "tarih": "2026-12-01",
-   "kaynak": "BleepingComputer",
-   "baslik": "Japan's largest power company JERA hacked, operations unaffected",
-   "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-   "ozet": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Japonya'nın en büyük enerji şirketi JERA'ya siber saldırı düzenlendi; faaliyetlerde herhangi bir aksama yaşanmadı",
-   "ozetTr": "Japonya'nın en büyük elektrik üretim şirketi olan JERA, saldırganların sistemlerine sızarak verileri çalmasının ardından hafta sonu bir veri ihlali yaşadığını açıkladı. [...]"
   },
   {
    "id": "5b541b438604",
@@ -513,6 +537,18 @@
    "kategori": "Genel",
    "baslikTr": "GitHub’da Kod Tahrifatı İddialarının Ardından SAP Güvenlik Olayını Soruşturuyor",
    "ozetTr": "SAP, GitHub’da kaynak kodunun tahrif edildiğine dair iddiaları araştırıyor ve bilgisayar korsanlarının müşterilerinin iş verilerine eriştiğine dair herhangi bir kanıt bulamadığını belirtiyor."
+  },
+  {
+   "id": "0e2edf667d8d",
+   "tarih": "2026-12-01",
+   "kaynak": "Dark Reading",
+   "baslik": "Canada Spots AI Threats to Government Networks",
+   "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+   "ozet": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Kanada, Devlet Ağlarına Yönelik Yapay Zeka Tehditlerini Tespit Etti",
+   "ozetTr": "Kanada ve diğer ülkelerde devlet sistemlerini hedef alan yapay zeka destekli saldırılar ortaya çıkması üzerine yetkililer, önlem amaçlı web sitesi kapatmaları planlıyor."
   },
   {
    "id": "04125147d070",
@@ -575,18 +611,6 @@
    "ozetTr": "Sürekli tespit, ekiplerin istismar edilebilir riskleri daha hızlı tespit etmesine ve gidermesine nasıl yardımcı olur?"
   },
   {
-   "id": "ae54c5d312b4",
-   "tarih": "2026-11-30",
-   "kaynak": "Hackread",
-   "baslik": "TrojanPony Campaign Uses Notepad++ Updater to Spread MopsStealer",
-   "url": "https://hackread.com/trojanpony-notepad-updater-mopsstealer/",
-   "ozet": "AIR Research Lab found 487 public GitHub repositories carrying the campaign's malicious code, which uses a signed Notepad++ updater to install MopsStealer and steal developer credentials.",
-   "grup": "Genel",
-   "kategori": "Zararlı Yazılım",
-   "baslikTr": "TrojanPony Kampanyası, MopsStealer’ı Yaymak İçin Notepad++ Güncelleyicisini Kullanıyor",
-   "ozetTr": "AIR Research Lab, kampanyanın kötü amaçlı kodunu barındıran 487 adet halka açık GitHub deposu tespit etti. Bu kod, imzalanmış bir Notepad++ güncelleyicisini kullanarak MopsStealer’ı yükleyip geliştiricilerin kimlik bilgilerini çalıyor."
-  },
-  {
    "id": "97af748c920c",
    "tarih": "2026-11-30",
    "kaynak": "Dark Reading",
@@ -599,18 +623,6 @@
    "ozetTr": "Saldırganlar, zararlı kodlama araçları ve eklentiler yoluyla yazılım tedarik zincirini tehdit ediyor ve MopsStealer bulaşmaları hâlâ yayılmaya devam ediyor."
   },
   {
-   "id": "7ff1590fc720",
-   "tarih": "2026-11-30",
-   "kaynak": "Dark Reading",
-   "baslik": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
-   "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
-   "ozet": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "Yapay Zeka İş Yüklerinin Güvenliğini Sağlamada Açık Kaynağın Önemi: KubeCon 2026’nın Önemli Noktaları",
-   "ozetTr": "Güvenlik ekiplerine yönelik, bulut tabanlı topluluktan gelen ve güvenli ajan tabanlı yapay zeka uygulamasına yönelik yeni açık kaynak araçlarla ilgili önemli çıkarımlar."
-  },
-  {
    "id": "796fff95852d",
    "tarih": "2026-11-30",
    "kaynak": "Cybersecurity Dive",
@@ -621,18 +633,6 @@
    "kategori": "Genel",
    "baslikTr": "Yapay zeka ile insan SOC analistleri arasında yeni bir denge kurulması",
    "ozetTr": "Modern güvenlik operasyonları, yapay zeka ajanlarının sorunları bağımsız olarak tespit edebileceği bir platform ve işletim modelini gerektirir."
-  },
-  {
-   "id": "5b29f335800f",
-   "tarih": "2026-11-30",
-   "kaynak": "Dark Reading",
-   "baslik": "The CISO's Evolving Role: From Risk to Resilience",
-   "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
-   "ozet": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "CISO’nun Değişen Rolü: Riskten Dayanıklılığa",
-   "ozetTr": "Bu videoda, uzun yıllar CISO olarak görev yapmış Renee Guttmann, siber güvenlik alanında geçirdiği otuz yılı aşkın süreyi değerlendiriyor ve büyük küresel şirketlerde güvenlik programlarının oluşturulmasına ilişkin dersleri paylaşırken, bir siber güvenlik lideri olmanın nasıl değiştiğini anlatıyor."
   },
   {
    "id": "31f0906b8ac8",
