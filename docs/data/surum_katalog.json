@@ -3018,8 +3018,8 @@
   "ad": "tomcat",
   "kategori": "Uygulama Sunucusu",
   "dal": "11.0",
-  "surum": "11.0.29",
-  "tarih": "2026-11-09",
+  "surum": "11.0.30",
+  "tarih": "2026-12-03",
   "destek": true,
   "eol": null,
   "grup": "Apache"
@@ -7418,8 +7418,8 @@
   "ad": "firefox",
   "kategori": "Tarayici",
   "dal": "161",
-  "surum": "161.0",
-  "tarih": "2026-11-24",
+  "surum": "161.0.1",
+  "tarih": "2026-12-02",
   "destek": true,
   "eol": "2026-12-08",
   "grup": "Mozilla"
@@ -9486,8 +9486,8 @@
   "ad": "jira-software",
   "kategori": "Proje Yonetimi",
   "dal": "11.3",
-  "surum": "11.3.14",
-  "tarih": "2026-11-24",
+  "surum": "11.3.15",
+  "tarih": "2026-12-02",
   "destek": true,
   "eol": "2027-12-03",
   "grup": "Atlassian"
