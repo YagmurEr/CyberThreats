@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T04:11:41+00:00",
+ "guncelleme": "2026-12-04T08:44:44+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -59,6 +59,66 @@
  ],
  "haberler": [
   {
+   "id": "f826bc33c8c8",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "ozet": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be annou",
+   "grup": "Genel",
+   "kategori": "Fidye Yazılımı",
+   "baslikTr": "İngiltere, Hastanelerin, Okulların ve Kritik Altyapı Kurumlarının Fidye Yazılımı Çetelerine Ödeme Yapmasını Yasaklayacak",
+   "ozetTr": "Birleşik Krallık hükümeti, siber suçlarla mücadele etmek ve bu suç modelinin temelini oluşturan mali güdüyü ortadan kaldırmak amacıyla, kamu sektörü kurumlarının ve kritik ulusal altyapı (CNI) sağlayıcılarının fidye yazılımı çetelerine ödeme yapmasını yasaklamaya yönelik planlarını açıkladı. Yakında açıklanması beklenen Ulusal Siber Eylem Planı’nın bir parçası olarak..."
+  },
+  {
+   "id": "f41c43f43844",
+   "tarih": "2026-12-04",
+   "kaynak": "Wccftech",
+   "baslik": "Dispatch Season 2 Is Confirmed by AdHoc Studio, Brings Back Aaron Paul as Robert Robertson III and Carries Over Player Decisions From Season 1",
+   "url": "https://wccftech.com/dispatch-season-2-confirmed-adhoc-studio-aaron-paul/",
+   "ozet": "Yesterday, during the Dispatch: Night Shift concert in Los Angeles, AdHoc Studio announced that Dispatch Season 2 is in development. It's not a big surprise, given the success of the first season, but it's nonetheless welcome news for fans. Nick Herman, Co-Creative Director &#38; Executive Producer,",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "AdHoc Studio, “Dispatch”ın 2. sezonunu doğruladı; Aaron Paul, Robert Robertson III rolüyle geri dönecek ve 1. sezondaki oyuncu kararları yeni sezona aktarılacak",
+   "ozetTr": "Dün, Los Angeles’ta düzenlenen “Dispatch: Night Shift” konseri sırasında AdHoc Studio, “Dispatch”in 2. sezonunun yapım aşamasında olduğunu duyurdu. İlk sezonun başarısı göz önüne alındığında bu pek de sürpriz sayılmaz, ancak yine de hayranlar için sevindirici bir haber. Nick Herman, Ortak Yaratıcı Yönetmen ve Yürütücü Yapımcı,"
+  },
+  {
+   "id": "e5372ab36c87",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Best Free Antivirus Software: Top 10 No-Cost Tools (2027)",
+   "url": "https://gbhackers.com/best-free-antivirus-software/",
+   "ozet": "The verdict up front: free antivirus in 2027 is genuinely capable several no-cost engines post protection scores that rival paid products but “free” comes with strings. Most free tiers are licensed for personal, non-commercial use only, lack central management, and hold back the business features (r",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "En İyi Ücretsiz Antivirüs Yazılımları: En İyi 10 Ücretsiz Araç (2027)",
+   "ozetTr": "Öncelikle şunu belirtelim: 2027 yılında ücretsiz antivirüs yazılımları gerçekten de yeteneklidir; birçok ücretsiz motor, ücretli ürünlerle rekabet edebilecek düzeyde koruma puanları sunmaktadır; ancak “ücretsiz” olmanın bazı şartları vardır. Çoğu ücretsiz sürüm, yalnızca kişisel ve ticari olmayan kullanım için lisanslanmıştır, merkezi yönetim özelliğinden yoksundur ve kurumsal özellikler kısıtlanmıştır (r"
+  },
+  {
+   "id": "e4c28b463b9e",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Woolworths discloses data breach affecting 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "ozet": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "Woolworths, 14 milyon Avustralyalıyı etkileyen veri ihlalini açıkladı",
+   "ozetTr": "Avustralya ve Yeni Zelanda’nın en büyük süpermarket zinciri olan Woolworths Group, bugün saldırganların 14 milyon Avustralyalının kişisel bilgilerini içeren bir müşteri veritabanına eriştiğini açıkladı. [...]"
+  },
+  {
+   "id": "d90d73473f8a",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "ozet": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five o",
+   "grup": "Synacor",
+   "kategori": "Zafiyet",
+   "baslikTr": "Zimbra’da Yama Uygulanmamış Yeni Bir Güvenlik Açığı, Şifre Sıfırlandıktan Sonra Bile Bilgisayar Korsanlarının Posta Kutusuna Erişimini Sürdürmelerine Olanak Tanıyor",
+   "ozetTr": "Siber güvenlik şirketi Rapid7 Çarşamba günü yaptığı açıklamada, kendi sunucusunda barındırılan bir e-posta ve takvim platformu olan Zimbra Collaboration Suite’te bir posta kutusunu ele geçiren bir saldırganın, sahibinin şifresini değiştirdikten sonra bile fark edilmeden erişimini sürdürebileceğini belirtti. Bu teknik, raporda ayrıntılı olarak ele alınan dokuz güvenlik açığından biridir; bunlardan beşi..."
+  },
+  {
    "id": "c7c62d4ce62d",
    "tarih": "2026-12-04",
    "kaynak": "BleepingComputer",
@@ -83,28 +143,148 @@
    "ozetTr": "Önde gelen bir sızıntı kaynağına göre, Intel tüm Nova Lake-S işlemcilerini aynı gün piyasaya sürecek, ancak perakende satışa sunulması daha sonra gerçekleşecek. Intel, tüm Core Ultra Serisi 4 masaüstü işlemcilerini Raptor Lake Next ile birlikte aynı gün piyasaya sürecek; dizüstü bilgisayar serisi ise daha sonra tanıtılacak. Önde gelen sızıntı kaynağı @jayki"
   },
   {
-   "id": "ff4cda95911e",
-   "tarih": "2026-12-03",
+   "id": "b443c5b41d3d",
+   "tarih": "2026-12-04",
    "kaynak": "GBHackers",
-   "baslik": "Researchers Link China-Linked LapDogs Cyberattack Network to Suspected State Contractor",
-   "url": "https://gbhackers.com/lapdogs-cyberattack-network/",
-   "ozet": "A new academic case study ties the LapDogs Operational Relay Box (ORB) network to a probable private contractor serving China&#8217;s Ministry of State Security. The researchers also uncovered fresh relay infrastructure that appeared after earlier disclosures. Adam Dorian Wong and Cody Welu of Dakot",
+   "baslik": "Best Antivirus Software for the Financial Services Sector: Top 10 (2027)",
+   "url": "https://gbhackers.com/best-antivirus-software-financial-services/",
+   "ozet": "The verdict up front: financial-services antivirus operates under a microscope. It must protect card and customer data under PCI DSS and GLBA, satisfy operational-resilience rules like the EU’s DORA, produce airtight audit evidence, and run on latency-sensitive systems where a clumsy agent causes re",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Araştırmacılar, Çin ile bağlantılı “LapDogs” siber saldırı ağını, devletle iş birliği yaptığı şüphelenilen bir yükleniciyle ilişkilendirdi",
-   "ozetTr": "Yeni bir akademik vaka çalışması, LapDogs Operasyonel Aktarım Kutusu (ORB) ağını, Çin Devlet Güvenlik Bakanlığı’na hizmet verdiği düşünülen bir özel yükleniciyle ilişkilendiriyor. Araştırmacılar ayrıca, daha önceki ifşaatların ardından ortaya çıkan yeni bir aktarım altyapısını da ortaya çıkardılar. Dakot’tan Adam Dorian Wong ve Cody Welu"
+   "baslikTr": "Finans Hizmetleri Sektörü için En İyi Antivirüs Yazılımları: İlk 10 (2027)",
+   "ozetTr": "Öncelikle şunu belirtelim: Finansal hizmetler sektörüne yönelik antivirüs yazılımları, mercek altında çalışır. Bu yazılımlar, PCI DSS ve GLBA kapsamında kart ve müşteri verilerini korumalı, AB’nin DORA’sı gibi operasyonel dayanıklılık kurallarını yerine getirmeli, kusursuz denetim kanıtları sunmalı ve gecikmeye duyarlı sistemlerde çalışmalıdır; bu tür sistemlerde, hatalı çalışan bir ajan yeniden..."
   },
   {
-   "id": "fdaa0ddc49ba",
-   "tarih": "2026-12-03",
+   "id": "b37c91ca654f",
+   "tarih": "2026-12-04",
    "kaynak": "GBHackers",
-   "baslik": "Microsoft AD RMS Attack Allows Hackers to Access Encrypted Documents Across Trusted Domains",
-   "url": "https://gbhackers.com/microsoft-ad-rms-attack/",
-   "ozet": "Security researchers have revealed a new attack technique that targets Microsoft Active Directory Rights Management Services (AD RMS). This method allows attackers to access encrypted documents across trusted domains by exploiting compromised cryptographic keys and forging user identities. The attac",
-   "grup": "Microsoft",
+   "baslik": "EU Warns Meta Over Deceptive Ads Exposing Users to Severe Financial Losses",
+   "url": "https://gbhackers.com/eu-warns-meta-over-deceptive-ads-exposing-users/",
+   "ozet": "The European Commission said on December 3 that it had preliminarily found Meta in breach of the EU’s Digital Services Act for failing to adequately assess and mitigate the risk of scam advertisements on Facebook and Instagram. Investigators said millions of deceptive ads generated billions of impre",
+   "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Microsoft AD RMS’ye yönelik saldırı, bilgisayar korsanlarının güvenilir etki alanları genelinde şifrelenmiş belgelere erişmesine olanak tanıyor",
-   "ozetTr": "Güvenlik araştırmacıları, Microsoft Active Directory Hak Yönetimi Hizmetleri’ni (AD RMS) hedef alan yeni bir saldırı tekniğini ortaya çıkardı. Bu yöntem, saldırganların ele geçirilmiş şifreleme anahtarlarından yararlanarak ve kullanıcı kimliklerini taklit ederek güvenilir etki alanları genelinde şifrelenmiş belgelere erişmesine olanak tanıyor. Saldırı"
+   "baslikTr": "AB, Kullanıcıları Ciddi Mali Kayıplara Maruz Bırakan Aldatıcı Reklamlar Nedeniyle Meta’yı Uyardı",
+   "ozetTr": "Avrupa Komisyonu, 3 Aralık’ta yaptığı açıklamada, Meta’nın Facebook ve Instagram’daki dolandırıcılık amaçlı reklamların riskini yeterince değerlendirip azaltmadığından dolayı AB’nin Dijital Hizmetler Yasası’nı ihlal ettiği yönünde ön bir karar verdiğini belirtti. Soruşturmacılar, milyonlarca aldatıcı reklamın milyarlarca gösterim yarattığını belirtti."
+  },
+  {
+   "id": "b1036be59f9a",
+   "tarih": "2026-12-04",
+   "kaynak": "Wccftech",
+   "baslik": "Elon Musk Slams Jensen Huang’s Senate Hearings As “Fake,” Believes Politicians Are Only “Looking For Soundbites,” As NVIDIA CEO Gets Grilled By Lawmakers",
+   "url": "https://wccftech.com/elon-musk-slams-jensen-huang-senate-hearings-fake-soundbites/",
+   "ozet": "It was a safe bet to assume that Jensen Huang’s Senate hearings didn’t go unnoticed by Tesla CEO Elon Musk, as the vocal SpaceX founder decided to provide his own take on the recent events that transpired for several hours. Musk dismissed these congressional hearings altogether as nothing more than ",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Elon Musk, Jensen Huang’ın Senato oturumlarını “sahte” olarak nitelendirdi; politikacıların sadece “kulağa hoş gelen sözler” peşinde olduğunu düşündüğünü belirtti; NVIDIA CEO’su ise milletvekilleri tarafından sert bir şekilde sorguya çekildi",
+   "ozetTr": "Jensen Huang’ın Senato oturumlarının Tesla CEO’su Elon Musk’ın dikkatinden kaçmadığını varsaymak pek de yanlış olmazdı; zira sözünü sakınmayan SpaceX kurucusu, birkaç saat süren son gelişmeler hakkında kendi görüşünü belirtmeye karar verdi. Musk, bu kongre oturumlarını tamamen, şundan başka bir şey olarak görmedi: "
+  },
+  {
+   "id": "ab14d9714c71",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
+   "ozet": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Lin",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Ürün tanıtımı: AVO Phone Security, iPhone ayarlarını kontrol eder ve dolandırıcılık belirtilerini tespit eder",
+   "ozetTr": "Aifinity Solutions tarafından geliştirilen AVO Security, mobil güvenlik kontrolünü web filtreleme, bağlantı ve QR kodu kontrolleri, yapay zeka destekli dolandırıcılık analizi ve e-posta ihlali izleme özellikleriyle bir araya getiriyor. iPhone uygulamasını test ettim; önce ilk çalıştırma kontrolünden başladım, ardından Web Shield, AI Scam Checker ve Lin"
+  },
+  {
+   "id": "a2915dd51667",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "AWS Warns Hackers Could Steal Cloud Credentials Through Exposed AI Servers as Attacks Surge",
+   "url": "https://gbhackers.com/ai-server-attacks/",
+   "ozet": "Amazon Web Services says internet-exposed AI infrastructure is now the fastest-growing target for threat actors. MadPot honeypot network recorded an AI agent running an autonomous intrusion attempt in under 13 minutes. The findings come from a 12-month review of sensor activity. Self-hosted inferenc",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "AWS, saldırıların artmasıyla birlikte hackerların güvenlik açığı bulunan yapay zeka sunucuları aracılığıyla bulut erişim bilgilerini çalabileceği konusunda uyarıyor",
+   "ozetTr": "Amazon Web Services, internete açık yapay zeka altyapısının artık siber tehdit aktörleri için en hızlı büyüyen hedef olduğunu belirtiyor. MadPot honeypot ağı, bir yapay zeka ajanın 13 dakikadan kısa bir sürede otonom bir sızma girişimi gerçekleştirdiğini kaydetti. Bu bulgular, sensör faaliyetlerinin 12 aylık bir incelemesinden elde edildi. Kendi sunucusunda barındırılan çıkarım"
+  },
+  {
+   "id": "9c0c2d343bf6",
+   "tarih": "2026-12-04",
+   "kaynak": "GBHackers",
+   "baslik": "Best Antivirus Software for the Healthcare Sector: Top 10 (2027)",
+   "url": "https://gbhackers.com/best-antivirus-software-healthcare/",
+   "ozet": "The verdict up front: healthcare antivirus has a harder job than almost any other sector. It must protect electronic protected health information (ePHI) under HIPAA, shield legacy clinical systems that cannot be patched, coexist with thousands of connected medical devices, and above all never disrup",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Sağlık Sektörü için En İyi Antivirüs Yazılımları: İlk 10 (2027)",
+   "ozetTr": "Öncelikle şunu belirtelim: Sağlık sektöründeki antivirüs çözümlerinin görevi, neredeyse diğer tüm sektörlerden daha zordur. Bu çözümler, HIPAA kapsamında elektronik korunan sağlık bilgilerini (ePHI) korumalı, yama uygulanamayan eski klinik sistemleri güvence altına almalı, binlerce bağlı tıbbi cihazla uyumlu çalışmalı ve her şeyden önce hizmet akışını asla kesintiye uğratmamalıdır."
+  },
+  {
+   "id": "924e41f241bd",
+   "tarih": "2026-12-04",
+   "kaynak": "BleepingComputer",
+   "baslik": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "ozet": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Bilgisayar korsanları, Acronis Backup’ta ortaya çıkan yeni güvenlik açığını aktif olarak istismar ediyor",
+   "ozetTr": "Acronis, cPanel, WebHost Manager (WHM) ve Plesk yedekleme eklentisinde aktif olarak istismar edilen bir güvenlik açığına yönelik düzeltme yamaları yayınladı. [...]"
+  },
+  {
+   "id": "853187f21bfe",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
+   "ozet": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records can",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Hastanelerde güvenlik önlemlerinin yetersizliği saldırganları durdurmaz, doktorları durdurur",
+   "ozetTr": "Help Net Security ile yapılan bu röportajda, Girit Üniversitesi’nde profesör ve ICS-FORTH’taki DCS Laboratuvarı’nın başkanı olan Evangelos Markatos, sağlık sektöründeki güvenliğin diğer sektörlerden nasıl farklı olduğunu açıklıyor. Markatos, hastanelerin erişilebilirlik ve bütünlüğü öncelikli tutmaları gerektiğini, çünkü hizmet kesintileri veya kayıtlarda yapılan değişikliklerin"
+  },
+  {
+   "id": "5623203eba91",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "AI has ended the assumption that an obscure OT device is a safe one",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/sans-ot-security-ai-threats-report/",
+   "ozet": "Devices reachable from the internet became the fastest-growing way into industrial networks this year, named as an initial attack vector by 44% compared with 33% in 2025, according to the SANS Institute&#8217;s 2026 survey on AI threats to OT and IC security. The survey also found that 39% had seen ",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Yapay zeka, bilinmeyen bir OT cihazının güvenli olduğu yönündeki varsayımı ortadan kaldırdı",
+   "ozetTr": "SANS Enstitüsü’nün OT ve IC güvenliğine yönelik yapay zeka tehditleri üzerine 2026 yılında yaptığı ankete göre, internet üzerinden erişilebilen cihazlar bu yıl endüstriyel ağlara giriş için en hızlı büyüyen yol haline geldi; katılımcıların %44’ü bunları ilk saldırı vektörü olarak belirtirken, bu oran 2025 yılında %33 idi. Anket ayrıca, katılımcıların %39’unun "
+  },
+  {
+   "id": "364b978cc5a3",
+   "tarih": "2026-12-04",
+   "kaynak": "Help Net Security",
+   "baslik": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/",
+   "ozet": "I normally look for patch activity to slow down at the end of the year, but it doesn’t look like a break is on the way. Microsoft continues to crank out updates pushing 1,000 CVEs or more reported in each of the past three months. The Patch Apocalypse is here Last month we saw 1,093 CVEs reported, b",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Aralık 2026 “Patch Tuesday” tahmini: Beklenmedik kesintiye yol açmayacak güncelleme",
+   "ozetTr": "Normalde yıl sonunda yama faaliyetlerinin yavaşlamasını beklerim, ancak bir duraklama olacağına pek benzemiyor. Microsoft, son üç ayın her birinde 1.000 veya daha fazla CVE bildirilen güncellemeleri arka arkaya yayınlamaya devam ediyor. \"Yama Kıyameti\" başladı. Geçen ay 1.093 CVE bildirildi, b"
+  },
+  {
+   "id": "1e6bab83f990",
+   "tarih": "2026-12-04",
+   "kaynak": "SecurityWeek",
+   "baslik": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "ozet": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Saldırılarda Kullanıma Açılan Bir Başka Acronis Yedekleme Eklentisi Sıfır Günü Açığı",
+   "ozetTr": "Eklentide bulunan yüksek önem derecesine sahip bir yetkisiz erişim açığı, hassas bilgilerin ifşa edilmesine yol açabilir. “Saldırılarda Kullanıma Açılan Bir Başka Acronis Backup Eklentisi Sıfır Gün Açığı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
+   "id": "00eb51171ea8",
+   "tarih": "2026-12-04",
+   "kaynak": "The Hacker News",
+   "baslik": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing ",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Hackerlar, aktif bir istismar kampanyası kapsamında cPanel ve WHM için Acronis Yedekleme Eklentisini hedef alıyor",
+   "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Perşembe günü, cPanel ve WebHost Manager (WHM) için Acronis Backup eklentisini ve Linux için Plesk'e yönelik Acronis Backup uzantısını etkileyen yüksek önem derecesine sahip bir güvenlik açığını, \"Bilinen İstismar Edilen Güvenlik Açıkları\" (KEV) kataloğuna ekledi ve bunun nedenini şöyle açıkladı: "
   },
   {
    "id": "fb97b99f1785",
@@ -117,18 +297,6 @@
    "kategori": "Genel",
    "baslikTr": "Hükümetler ve teknoloji devleri, kuantum sonrası kriptografiye daha hızlı geçiş çağrısında bulunuyor",
    "ozetTr": "NSA, yapay zeka geliştiricilerinin mevcut kriptografiyi etkileyen keşiflerini özel olarak paylaştıklarını ve bunun da kuantum sonrası kriptografinin daha hızlı benimsenmesi yönünde çağrılara yol açtığını belirtiyor. “Hükümetler ve Teknoloji Devleri, Kuantum Sonrası Kriptografiye Daha Hızlı Geçişi Teşvik Ediyor” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "fb69ee5f6f0b",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "Multiple Axios Vulnerabilities Could Let Hackers Steal Credentials and Crash Node.js Applications",
-   "url": "https://gbhackers.com/multiple-axios-vulnerabilities/",
-   "ozet": "Axios maintainers have fixed four high-severity vulnerabilities in the JavaScript HTTP client. One of these vulnerabilities could expose bearer tokens or session cookies if a trusted server redirects a request. The other three vulnerabilities can disrupt a Node.js application for different reasons. ",
-   "grup": "Apple",
-   "kategori": "Genel",
-   "baslikTr": "Axios’taki Birden Fazla Güvenlik Açığı, Bilgisayar Korsanlarının Kimlik Bilgilerini Çalmasına ve Node.js Uygulamalarını Çökertmesine Yol Açabilir",
-   "ozetTr": "Axios geliştiricileri, JavaScript HTTP istemcisindeki dört adet yüksek önem derecesine sahip güvenlik açığını giderdi. Bu güvenlik açıklarından biri, güvenilir bir sunucu bir isteği yeniden yönlendirdiğinde taşıyıcı belirteçlerini veya oturum çerezlerini açığa çıkarabilir. Diğer üç güvenlik açığı ise farklı nedenlerle bir Node.js uygulamasının çalışmasını aksatabilir. "
   },
   {
    "id": "f998a7d78b60",
@@ -167,42 +335,6 @@
    "ozetTr": "Akeyless, Akeyless Identity & Secrets Intelligence ürününün genel kullanıma sunulduğunu duyurdu. Artık işletmeler, ortamları genelinde yönetilmeyen kimlikleri, açığa çıkmış kimlik bilgilerini ve riskli erişimleri tespit edebiliyor. Bağlamsal zeka, bu güvenlik açıklarının kritik sistemleri ve verileri nasıl tehdit ettiğini ortaya koyuyor,"
   },
   {
-   "id": "f387f49d2aba",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "vBulletin2Shell Exploit Lets Hackers Gain Remote Code Execution Without Login",
-   "url": "https://gbhackers.com/vbulletin2shell-exploit/",
-   "ozet": "A critical security vulnerability dubbed vBulletin2Shell has been disclosed in vBulletin forum software, allowing unauthenticated attackers to execute arbitrary PHP functions and operating system commands on vulnerable servers through a single HTTP request. Tracked as CVE-2026-137330, the vulnerabil",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "vBulletin2Shell Güvenlik Açığı, Bilgisayar Korsanlarının Oturum Açmadan Uzaktan Kod Yürütme Yetkisi Elde Etmelerini Sağlıyor",
-   "ozetTr": "vBulletin forum yazılımında “vBulletin2Shell” olarak adlandırılan kritik bir güvenlik açığı ortaya çıkmıştır. Bu güvenlik açığı, kimlik doğrulaması yapılmamış saldırganların tek bir HTTP isteği yoluyla güvenlik açığına sahip sunucularda istedikleri PHP işlevlerini ve işletim sistemi komutlarını çalıştırmasına olanak tanımaktadır. CVE-2026-137330 numarasıyla takip edilen bu güvenlik açığı,"
-  },
-  {
-   "id": "f2aa06b1a3e6",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "GitHub scans the code your pull request never touched",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/",
-   "ozet": "GitHub outlined how developers can check code for vulnerabilities as they write it, review pull requests before merging, and scan existing code. The company said it detected more than 200 million vulnerabilities from January through October 2026, citing internal data. In an ArmorCode survey of 200 s",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "GitHub, çekme isteğinizin hiç dokunmadığı kodu tarar",
-   "ozetTr": "GitHub, geliştiricilerin kod yazarken güvenlik açıklarını nasıl kontrol edebileceklerini, birleştirme işleminden önce çekme isteklerini nasıl inceleyebileceklerini ve mevcut kodu nasıl tarayabileceklerini açıkladı. Şirket, iç verilere dayanarak Ocak-Ekim 2026 döneminde 200 milyondan fazla güvenlik açığı tespit ettiğini belirtti. ArmorCode’un 200 s ile yapılan bir anketinde"
-  },
-  {
-   "id": "efe25986c1c6",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
-   "ozet": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with ",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "TeamCity’deki kritik güvenlik açığı, kimlik doğrulaması yapılmamış saldırganların derleme aracı gibi davranmasına ve gizli bilgileri ele geçirmesine olanak tanıyor (CVE-2026-136858)",
-   "ozetTr": "JetBrains, TeamCity On-Premises’te, kimlik doğrulaması yapılmamış saldırganların meşru derleme aracılarının kimliğine bürünmesine olanak tanıyan kritik bir kimlik doğrulama atlama güvenlik açığını (CVE-2026-136858) gidermiştir. Bu güvenlik açığının başarılı bir şekilde istismar edilmesi, saldırganların derlemeleri ele geçirmesine, kendilerine aktarılan gizli bilgilere erişmesine ve "
-  },
-  {
    "id": "ef77bd9e0205",
    "tarih": "2026-12-03",
    "kaynak": "Dark Reading",
@@ -213,18 +345,6 @@
    "kategori": "Genel",
    "baslikTr": "Oyun Konsolları ve Akıllı Saatler, Kritik Ağlarda Gizleniyor",
    "ozetTr": "Yeni bir araştırma, OT ve sağlık hizmetleri ağlarında on binlerce tüketici cihazının bulunduğunu ortaya çıkardı; bu durum, saldırganlar için potansiyel giriş noktaları oluşturuyor."
-  },
-  {
-   "id": "eb38cfb79966",
-   "tarih": "2026-12-03",
-   "kaynak": "GBHackers",
-   "baslik": "OpenSSH Urges Users to Adopt Post-Quantum Cryptography to Prevent Future Decryption Attacks",
-   "url": "https://gbhackers.com/openssh-warns-hackers-could-harvest-encrypted-ssh-traffic/",
-   "ozet": "OpenSSH warns that attackers could record encrypted Secure Shell traffic today and decrypt it later if quantum computers become powerful enough to break the classical key exchange that protected it. OpenSSH 10.1 introduced a client warning that appears by default when a connection negotiates a key e",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "OpenSSH, gelecekteki şifre çözme saldırılarını önlemek için kullanıcılara kuantum sonrası kriptografiyi benimsemelerini tavsiye ediyor",
-   "ozetTr": "OpenSSH, saldırganların bugün şifrelenmiş Secure Shell trafiğini kaydedip, kuantum bilgisayarlar bu trafiği koruyan klasik anahtar değişimini kıracak kadar güçlü hale gelirse daha sonra şifresini çözebileceği konusunda uyarıyor. OpenSSH 10.1 sürümünde, bir bağlantı sırasında anahtar müzakeresi yapıldığında varsayılan olarak görüntülenen bir istemci uyarısı e"
   },
   {
    "id": "e3a15fa83a76",
@@ -323,18 +443,6 @@
    "ozetTr": "Washington DC, Amerika Birleşik Devletleri, 3 Aralık 2026, CyberNewswire"
   },
   {
-   "id": "ce0c4fb6008b",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Patches Take Weeks, Here's What to Do Until Then",
-   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-   "ozet": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach ",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "Güncellemeler Haftalar Sürüyor, O Zamana Kadar Yapmanız Gerekenler Şunlar",
-   "ozetTr": "Yeni bir güvenlik açığı ortaya çıktığında, çoğu ekip yamanın yayınlanmasını bekler. Sorun şu ki, yamanın yayınlanmasına genellikle hâlâ haftalar var ve sistemler o zamandan çok önce risk altında kalmaya başlıyor. Günümüzde bu bekleme süresi giderek daha da önem kazanıyor, çünkü saldırganlar güvenlik açıklarından yararlanarak sisteme girme sıklığını artırıyor. Verizon’un 2026 Veri İhlali Raporu "
-  },
-  {
    "id": "c304995626e0",
    "tarih": "2026-12-03",
    "kaynak": "Dark Reading",
@@ -345,18 +453,6 @@
    "kategori": "Genel",
    "baslikTr": "Su İdaresi Kurumları Uzmanlık ve Finansman Sıkıntısıyla Karşı Karşıya; Düzenleyici Kurumlar ise Çözüm Yollarını Tartışıyor",
    "ozetTr": "Su ve kanalizasyon sistemlerine yönelik son zamanlarda gerçekleşen saldırılar, hükümet yetkililerini harekete geçmeye zorluyor; ancak acilen ihtiyaç duyulan uzmanlık ve finansman kaynaklarının sağlanması muhtemelen zaman alacaktır."
-  },
-  {
-   "id": "c233ffe7abe8",
-   "tarih": "2026-12-03",
-   "kaynak": "Wccftech",
-   "baslik": "Steam Records A Big Jump In 8 GB And 12 GB GPU Share As RTX 5070 Climbs Near 4.0% While 8 GB Cards Gain Ground",
-   "url": "https://wccftech.com/steam-records-a-big-jump-in-8-gb-and-12-gb-gpu-share/",
-   "ozet": "The new Steam Hardware Survey is here, and there seems to be a big change in the VRAM share. Steam Hardware Survey November 2026 Stats Reveal Lower VRAM Capacity GPUs are Getting More Popular We shouldn't be surprised if we see a rise in 8 GB GPUs in the market. While Steam Hardware Survey isn't the",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "RTX 5070’in payı %4,0’a yaklaşırken 8 GB’lık kartlar da pazar payını artırdı; Steam, 8 GB ve 12 GB GPU’larda büyük bir artış kaydetti",
-   "ozetTr": "Yeni Steam Donanım Anketi yayınlandı ve VRAM dağılımında büyük bir değişiklik olduğu görülüyor. Steam Donanım Anketi’nin Kasım 2026 İstatistikleri, Düşük VRAM Kapasiteli GPU’ların Giderek Daha Popüler Hal Aldığını Ortaya Koyuyor. Piyasada 8 GB’lık GPU’ların sayısında bir artış görürsek buna şaşırmamalıyız. Steam Donanım Anketi,"
   },
   {
    "id": "c062fba5e88a",
@@ -371,18 +467,6 @@
    "ozetTr": "Kurumsal sunucular için yedi farklı donanım yazılımı güvenlik platformunu, donanım kapsamı, doğrulama yöntemi, izleme, dağıtım ve denetim kanıtları açısından karşılaştırın.&#8230;"
   },
   {
-   "id": "bfc8b50758ad",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "ozet": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user ",
-   "grup": "Linux Kernel",
-   "kategori": "Genel",
-   "baslikTr": "21 yıldır var olan kritik bir Linux çekirdek açığı, saldırganların özel olarak hazırlanmış IPv6 paketleri kullanarak güvenlik duvarlarını atlamasına olanak tanıyor",
-   "ozetTr": "Linux çekirdeğinin Netfilter bağlantı izleme sistemindeki kritik bir güvenlik açığı, uzaktaki bir saldırganın, durum bilgisine dayalı güvenlik duvarı kurallarını atlatarak, bu kuralların engellemesi gereken hizmetlere özel olarak hazırlanmış IPv6 trafiği göndermesine olanak tanıyabilir. CVE-2026-139281 olarak takip edilen bu hata, Red Hat tarafından 10 üzerinden 9,1 olarak derecelendirilmiştir ve herhangi bir kimlik bilgisi veya kullanıcı gerektirmez. "
-  },
-  {
    "id": "bf06e01db760",
    "tarih": "2026-12-03",
    "kaynak": "Hackread",
@@ -395,30 +479,6 @@
    "ozetTr": "Claude, bir İsrailli erkeğin karısını öldürme tehditleri içerdiği iddia edilen mesajları işaretledikten sonra bu kişi hakkında dava açıldı. Polis, söz konusu kişinin yapay zeka sohbet robotundan tüm sohbeti silmesini istediğini belirtti."
   },
   {
-   "id": "bca15257e0d5",
-   "tarih": "2026-12-03",
-   "kaynak": "Wccftech",
-   "baslik": "Cronos: Lazarus Review – A Short But Sharp Expansion Elevated By Excellent Combat",
-   "url": "https://wccftech.com/review/cronos-lazarus-review-a-short-but-sharp-expansion-elevated-by-excellent-combat/",
-   "ozet": "The release of the Silent Hill 2 remake was a pivotal moment for developer Bloober Team. While the Polish development studio developed many horror games, including the&#160;Layers of Fear&#160;series, none of them received the recognition that the remake of the second entry in the series by Konami&#",
-   "grup": "Genel",
-   "kategori": "APT / Tehdit Aktörü",
-   "baslikTr": "Cronos: Lazarus İncelemesi – Mükemmel Dövüş Sahneleriyle Zenginleştirilmiş, Kısa Ama Etkili Bir Genişletme Paketi",
-   "ozetTr": "Silent Hill 2’nin yeniden yapımının piyasaya sürülmesi, geliştirici Bloober Team için bir dönüm noktası oldu. Polonyalı geliştirme stüdyosu, “Layers of Fear” serisi de dahil olmak üzere pek çok korku oyunu geliştirmiş olsa da, bunların hiçbiri Konami’nin serinin ikinci oyununun yeniden yapımı kadar takdir görmedi&#160;"
-  },
-  {
-   "id": "bc8757e404d2",
-   "tarih": "2026-12-03",
-   "kaynak": "SecurityWeek",
-   "baslik": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-   "ozet": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Foxconn, 15 milyon dolarlık şantaj girişimi sırasında sunucularının ele geçirildiğini doğruladı",
-   "ozetTr": "WhiteArmor fidye yazılımı grubu, Foxconn’dan işe alım ve çalışan kayıtlarını çaldığını iddia ediyor ve fidye talep ediyor. “Foxconn, 15 Milyon Dolarlık Şantaj Girişimi Sırasında Sunucu Saldırısını Doğruladı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
    "id": "b6b9a3276aa8",
    "tarih": "2026-12-03",
    "kaynak": "Dark Reading",
@@ -429,30 +489,6 @@
    "kategori": "Veri İhlali",
    "baslikTr": "Gözden Kaçırdıklarımız: 1Password, GitHub Hesabı Üzerinden Sızdırıldı",
    "ozetTr": "Bu videoda, Dark Reading editörleri, ABD hükümeti ağlarına yönelik bir dizi büyük çaplı siber saldırı da dahil olmak üzere, ele alma fırsatı bulamadıkları bazı haberleri tartışıyorlar."
-  },
-  {
-   "id": "b664155e0dd9",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/",
-   "ozet": "Wireshark 5.0.0, the first release of the 5.0 branch, can tag each captured packet with the process on the capturing host that sent or received it. The Wireshark developers turned the feature on by default in the GUI, which records process IDs and names unless you switch it off. That changes what a ",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Wireshark 5.0.0’a yükseltme mi yapacaksınız? Kurulumunuzda sorunlara yol açmadan önce bu değişiklikleri gözden geçirin",
-   "ozetTr": "5.0 dalının ilk sürümü olan Wireshark 5.0.0, yakalanan her paketi, onu gönderen veya alan yakalama ana bilgisayarındaki işleme göre etiketleyebilir. Wireshark geliştiricileri, bu özelliği GUI’de varsayılan olarak etkin hale getirmiştir; bu sayede, siz devre dışı bırakmadığınız sürece işlem kimlikleri ve adları kaydedilir. Bu durum, bir "
-  },
-  {
-   "id": "b504084c2aeb",
-   "tarih": "2026-12-03",
-   "kaynak": "The Hacker News",
-   "baslik": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-   "ozet": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attem",
-   "grup": "Plex",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Otonom Yapay Zeka Hackerı Perplexity’yi Hedef Aldı; İddiaya Göre İki Başka Şirkete de Saldırı Düzenledi",
-   "ozetTr": "Yapay zeka (AI) şirketi Perplexity, altyapısının 2026 yılının Ekim sonu ile Kasım başında, bulut ve yapay zeka hizmetlerine ait erişim bilgilerini ele geçirme amacıyla, otonom bir büyük dil modeli (LLM) tarafından yönlendirilen bir ajanın gerçekleştirdiği ancak başarısız olan bir saldırının hedefi olduğunu açıkladı. \"Bu saldırı girişiminde"
   },
   {
    "id": "af05e056071f",
@@ -503,18 +539,6 @@
    "ozetTr": "vBulletin forum yazılımındaki kritik bir uzaktan kod yürütme açığı, kimlik doğrulaması yapılmamış saldırganların, güvenlik açığı bulunan sunucuya tek bir istek göndererek PHP işlevlerini veya işletim sistemi komutlarını çalıştırmasına olanak tanır. [...]"
   },
   {
-   "id": "9c6ad30951f8",
-   "tarih": "2026-12-03",
-   "kaynak": "Help Net Security",
-   "baslik": "A CISO walks through executive incident response hour by hour",
-   "url": "https://www.helpnetsecurity.com/2026/12/03/executive-incident-response-video/",
-   "ozet": "In this Help Net Security video, Mario DiNatale, CISO at Odyssey Group, walks through a simulated cyberattack hour by hour from the CISO&#8217;s seat. The story starts days before the attack, when rising tensions between two countries lead the company to put its trans-attack plan into action: limiti",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Bir CISO, üst düzey olay müdahale sürecini saat saat anlatıyor",
-   "ozetTr": "Bu Help Net Security videosunda, Odyssey Group’un Bilgi Güvenliği Direktörü (CISO) Mario DiNatale, bir siber saldırıyı CISO’nun bakış açısıyla saat saat simüle ederek anlatıyor. Hikâye, saldırıdan birkaç gün önce, iki ülke arasındaki gerginliğin tırmanması üzerine şirketin saldırı önleme planını devreye sokmasıyla başlıyor: sınırlama"
-  },
-  {
    "id": "91e9a15e3c67",
    "tarih": "2026-12-03",
    "kaynak": "Cybersecurity Dive",
@@ -527,18 +551,6 @@
    "ozetTr": "Hükümet ayrıca, büyük ve orta ölçekli işletmelerden saldırıların zorunlu olarak bildirilmesini talep edecek."
   },
   {
-   "id": "8d874a183ff4",
-   "tarih": "2026-12-03",
-   "kaynak": "BleepingComputer",
-   "baslik": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "ozet": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "App Store’daki sahte Meta Ads Manager uygulamaları, Facebook hesaplarını çaldı",
-   "ozetTr": "Apple, Facebook hesaplarına erişim bilgilerini çalmak amacıyla Meta’nın Ad Manager uygulamasını taklit eden 19 sahte reklam yönetimi uygulamasını App Store’dan kaldırdı. [...]"
-  },
-  {
    "id": "85d4829df298",
    "tarih": "2026-12-03",
    "kaynak": "Cybersecurity Dive",
@@ -549,18 +561,6 @@
    "kategori": "Genel",
    "baslikTr": "Hükümetin şifreleme uyarılarının kafa karışıklığına yol açması üzerine siber güvenlik uzmanları sükûnet çağrısında bulunuyor",
    "ozetTr": "Uzmanlar, yapay zekanın modern şifreleme sistemlerini kırdığına dair herhangi bir kanıt bulunmadığını belirttiler; ancak yine de işletmelerin yeni algoritmaları benimsemek için acele etmeleri gerektiğini vurguladılar."
-  },
-  {
-   "id": "7545287f0d70",
-   "tarih": "2026-12-03",
-   "kaynak": "BleepingComputer",
-   "baslik": "American Bar Association battles AI-powered cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "ozet": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Amerikan Barolar Birliği, yapay zeka destekli siber saldırıyla mücadele ediyor",
-   "ozetTr": "Amerikan Barolar Birliği (ABA), kendi ifadesiyle yapay zeka destekli kötü niyetli faaliyetlere tepki olarak web sitesini çevrimdışı hale getirdi; bu kesinti şu anda bir haftadan uzun süredir devam ediyor. [...]"
   },
   {
    "id": "7479e0d753c9",
