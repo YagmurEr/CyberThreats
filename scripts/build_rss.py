@@ -16,6 +16,8 @@ MAX_ITEMS = 60
 
 def load_items(filename):
     obj = json.loads((DATA / filename).read_text(encoding="utf-8"))
+    if isinstance(obj, list):
+        return obj
     return obj.get("haberler", [])
 
 
