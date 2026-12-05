@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-04T18:02:29+00:00",
+ "guncelleme": "2026-12-05T02:55:49+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -58,6 +58,18 @@
   }
  ],
  "haberler": [
+  {
+   "id": "1b612fe5f95c",
+   "tarih": "2026-12-05",
+   "kaynak": "Hackread",
+   "baslik": "Bronx Man Arrested in $6 Million Fake Coinbase Support Scam",
+   "url": "https://hackread.com/bronx-man-arrested-fake-coinbase-support-scam/",
+   "ozet": "U.S. prosecutors charged a Bronx man in a fake Coinbase support scam that allegedly stole more than $6 million in crypto from over 50 Coinbase users.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Bronx'lu Bir Adam, 6 Milyon Dolarlık Sahte Coinbase Destek Dolandırıcılığı Nedeniyle Tutuklandı",
+   "ozetTr": "ABD’deki savcılar, 50’den fazla Coinbase kullanıcısından 6 milyon dolardan fazla kripto para çaldığı iddia edilen sahte Coinbase destek dolandırıcılığı olayına karışan Bronx’lu bir adam hakkında dava açtı."
+  },
   {
    "id": "f9a9baf3ddfc",
    "tarih": "2026-12-04",
@@ -263,6 +275,18 @@
    "ozetTr": "Avrupa Komisyonu Perşembe günü, Dijital Hizmetler Yasası (DSA) kapsamında yayınladığı ön bulgularda, Facebook ve Instagram’daki milyonlarca dolandırıcılık reklamının AB’de milyarlarca gösterim sayısına ulaştığını ve Meta’nın bu reklamların kullanıcılar için oluşturduğu tehlikeyi anlamak veya sınırlamak için yeterince çaba göstermediğini belirtti. DSA, AB’nin"
   },
   {
+   "id": "d341a5302e6e",
+   "tarih": "2026-12-04",
+   "kaynak": "Schneier on Security",
+   "baslik": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+   "ozet": "The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Cuma Günleri Kalamar Blogu: Newfoundland’daki Dev Kalamar",
+   "ozetTr": "Bu ikisinin ilginç bir geçmişi var. Her zamanki gibi, bu “squid” başlıklı yazıyı, benim ele almadığım haberlerdeki güvenlik konularını tartışmak için de kullanabilirsiniz. Blog denetim politikası."
+  },
+  {
    "id": "ccbeed83a0ad",
    "tarih": "2026-12-04",
    "kaynak": "SecurityWeek",
@@ -431,6 +455,18 @@
    "ozetTr": "Şirket, müşterilerine Acquia ortamlarında ve iş akışlarında depolanan tüm kimlik bilgilerini iptal edip yeniden oluşturmalarını tavsiye ediyor. “Acquia Veri İhlali Müşteri Kimlik Bilgilerini Risk Altına Koyuyor” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
+   "id": "7d247f4a25f9",
+   "tarih": "2026-12-04",
+   "kaynak": "Dark Reading",
+   "baslik": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "ozet": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "40 Yeni CODESYS Hatası Nedeniyle Milyonlarca PLC Risk Altında",
+   "ozetTr": "Programlanabilir mantık denetleyicilerindeki (PLC) güvenlik açıkları, güvenlik açısından kritik öneme sahip makineleri saldırılara maruz bırakabilir ve yama uygulamak basit bir çözüm değildir."
+  },
+  {
    "id": "7c0dc986abc4",
    "tarih": "2026-12-04",
    "kaynak": "Dark Reading",
@@ -527,6 +563,18 @@
    "ozetTr": "FAA’dan Microsoft’a kadar, bir ay süren büyük çaplı kesintilerin kaynağı, yanlış giden yetkili değişikliklere dayanıyor ve bu durum, ağların kendi güncellemelerine karşı ne kadar kırılgan olduklarını ortaya koyuyor."
   },
   {
+   "id": "307f1a9df9aa",
+   "tarih": "2026-12-04",
+   "kaynak": "Hackread",
+   "baslik": "How to Deploy a Healthcare Fax API Without Exposing Legacy Lines",
+   "url": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
+   "ozet": "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Eski Hatları Açığa Çıkarmadan Sağlık Sektörü Faks API’si Nasıl Dağıtılır?",
+   "ozetTr": "Eski faks hatlarını devre dışı bırakmadan bir sağlık sektörü faks API’sini nasıl devreye alacağınızı öğrenin; EHR bağlantılarının ve geri aramaların güvenliğini sağlamaktan kademeli geçiş planlamasına kadar."
+  },
+  {
    "id": "04161675e605",
    "tarih": "2026-12-04",
    "kaynak": "Dark Reading",
@@ -551,18 +599,6 @@
    "ozetTr": "AWS Re:Invent etkinliğinde Amazon Web Services, daha önce yalnızca Glasswing veya Daybreak programlarındaki kuruluşların yararlanabildiği güvenlik özelliklerini tanıttı ve bu özellikleri kurumsal müşterilerin de kullanımına açtı."
   },
   {
-   "id": "f4fccf13d75f",
-   "tarih": "2026-12-03",
-   "kaynak": "Dark Reading",
-   "baslik": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-   "ozet": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Ganalı Bankalara Yönelik Siber Saldırılar, ‘AI Sürüler’ Endişesini Ateşledi",
-   "ozetTr": "Finansal hizmet şirketlerine yönelik yaygın saldırılar sürerken, belirsiz resmi açıklamalar ve doğrulanmamış haberler bu Afrika ülkesini kargaşaya sürükledi."
-  },
-  {
    "id": "d464b8d10a57",
    "tarih": "2026-12-03",
    "kaynak": "Hackread",
@@ -573,30 +609,6 @@
    "kategori": "Genel",
    "baslikTr": "Yetersiz Hesap İzolasyonu, Bayi Barındırma Müşterilerini Nasıl Risk Altına Sokabilir?",
    "ozetTr": "Yetersiz hesap yalıtımının Bayi Barındırma müşterilerini nasıl riske attığını ve ayrı cPanel hesaplarının müşteri sitelerini paylaşılan tehditlerden nasıl koruduğunu öğrenin."
-  },
-  {
-   "id": "ce0fb0aa1abd",
-   "tarih": "2026-12-03",
-   "kaynak": "Hackread",
-   "baslik": "Internet Society Foundation Awards $3.85 Million to Strengthen Cybersecurity Worldwide",
-   "url": "https://hackread.com/internet-society-foundation-awards-3-85-million-to-strengthen-cybersecurity-worldwide/",
-   "ozet": "Washington DC, United States, 3rd December 2026, CyberNewswire",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "İnternet Topluluğu Vakfı, Dünya Çapında Siber Güvenliği Güçlendirmek İçin 3,85 Milyon Dolar Hibe Verdi",
-   "ozetTr": "Washington DC, Amerika Birleşik Devletleri, 3 Aralık 2026, CyberNewswire"
-  },
-  {
-   "id": "c062fba5e88a",
-   "tarih": "2026-12-03",
-   "kaynak": "Hackread",
-   "baslik": "Firmware Security Selection Guide: 7 Best Platforms for Enterprise Servers",
-   "url": "https://hackread.com/firmware-security-selection-guide-platforms-enterprise-servers/",
-   "ozet": "Compare seven firmware security platforms for enterprise servers by hardware coverage, verification method, monitoring, deployment and audit evidence.&#8230;",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Firmware Güvenliği Seçim Kılavuzu: Kurumsal Sunucular İçin En İyi 7 Platform",
-   "ozetTr": "Kurumsal sunucular için yedi farklı donanım yazılımı güvenlik platformunu, donanım kapsamı, doğrulama yöntemi, izleme, dağıtım ve denetim kanıtları açısından karşılaştırın.&#8230;"
   },
   {
    "id": "af05e056071f",
@@ -666,9 +678,7 @@
    "url": "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
    "ozet": "Totally impractical, but interesting: Here&#8217;s how that plays out for the new protocol. Imagine you get a call from someone claiming to be your bank, Shalm began, and you want to make sure that this isn&#8217;t a phishing scam. You and a trusted second party are the &#8220;verifiers,&#8221; wher",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Kuantum Mekaniği Kullanılarak Konum Tespiti",
-   "ozetTr": "Tamamen pratik olmayan, ama ilginç bir durum: İşte yeni protokolde bu durum nasıl işliyor. Shalm, “Bankanızdan aradığını iddia eden birinden bir telefon aldığınızı ve bunun bir kimlik hırsızlığı dolandırıcılığı olmadığından emin olmak istediğinizi hayal edin” diye söze başladı. Siz ve güvendiğiniz bir üçüncü taraf, “doğrulayıcılar” olarak görev yaparsınız, burada"
+   "kategori": "Genel"
   },
   {
    "id": "a05f08ea5091",
@@ -679,16 +689,6 @@
    "ozet": "Six Apart has released urgent security updates addressing CVE-2026-125615, a critical unauthenticated OS command injection vulnerability affecting the Movable Type content management system. The flaw resides in the installation wizard and enables a remote attacker to execute arbitrary operating syst",
    "grup": "Genel",
    "kategori": "Zafiyet"
-  },
-  {
-   "id": "979b01f6c50a",
-   "tarih": "2026-12-01",
-   "kaynak": "Schneier on Security",
-   "baslik": "Will AI Break Cryptography This Week?",
-   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-   "ozet": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of results they are expecting a",
-   "grup": "Genel",
-   "kategori": "Genel"
   },
   {
    "id": "92e8db8bf23b",
