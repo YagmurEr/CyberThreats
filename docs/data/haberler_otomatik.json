@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T11:51:56+00:00",
+ "guncelleme": "2026-12-05T18:03:41+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -59,6 +59,18 @@
  ],
  "haberler": [
   {
+   "id": "f7572e563d76",
+   "tarih": "2026-12-05",
+   "kaynak": "Wccftech",
+   "baslik": "V-Color 128GB DDR5 OC RDIMM Modules Hit 8000 MT/s On GIGABYTE’s WRX90 AI TOP Board For Threadripper PRO Workstations",
+   "url": "https://wccftech.com/v-color-launches-128gb-ddr5-oc-rdimm-modules-with-up-to-8000-mt-s/",
+   "ozet": "V-Color debuts high capacity workstation memory, featuring dedicated GBS lighting control software with three signature presets. V-Color's New DDR5 OC RDIMM GBS Memory Features Up To 128 GB Capacity Per Module, 8000 MT/s of Frequency, and 1 TB Workstation Configurations on AMD Threadripper Pro Platf",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "V-Color 128 GB DDR5 OC RDIMM Modülleri, Threadripper PRO İş İstasyonları için GIGABYTE’ın WRX90 AI TOP Anakartında 8000 MT/s Hızına Ulaştı",
+   "ozetTr": "V-Color, üç özel ön ayara sahip özel GBS aydınlatma kontrol yazılımını içeren yüksek kapasiteli iş istasyonu belleğini piyasaya sürdü. V-Color’un yeni DDR5 OC RDIMM GBS belleği, modül başına 128 GB’a kadar kapasite, 8000 MT/s frekans ve AMD Threadripper Pro platformunda 1 TB’lık iş istasyonu yapılandırmaları sunuyor."
+  },
+  {
    "id": "f723dfd3ac1f",
    "tarih": "2026-12-05",
    "kaynak": "GBHackers",
@@ -81,6 +93,18 @@
    "kategori": "Zafiyet",
    "baslikTr": "AWS, Bulut Kimlik Bilgilerini Yapay Zeka Aracı Saldırılarına Karşı Korumak İçin Açık Kaynaklı Bir Kimlik Bilgisi Arka Plan Programı Yayınladı",
    "ozetTr": "Amazon Web Services, geliştirici iş istasyonlarındaki bulut kimlik bilgilerini korumak amacıyla 4 Aralık 2026 tarihinde AWS Credential Daemon (credsd) uygulamasını yayınladı. Apache 2.0 lisansı altında sunulan bu arka plan programı, depolanan uzun ömürlü gizli bilgileri şifreler, arka planda oturum açma işlemlerini yeniler ve kısa ömürlü AWS kimlik bilgilerini "
+  },
+  {
+   "id": "e23e61dbbb91",
+   "tarih": "2026-12-05",
+   "kaynak": "Wccftech",
+   "baslik": "At least Seven Corsair Nautilus II AIO Coolers Leaked In Just Two Months While Corsair Is Yet To Provide An Explanation",
+   "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/",
+   "ozet": "Several users have reported leakage on the Corsair Nautilus II AIO cooler, damaging multiple components inside the rigs. Multiple Corsair Nautilus II AIO Leakage Reports Pile up in a Couple of Weeks, Users Report Damaged GPUs, Motherboards, and SSDs It has been hardly two or three months since the l",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "Corsair Henüz Bir Açıklama Yapmamışken, Sadece İki Ay İçinde En Az Yedi Adet Corsair Nautilus II AIO Soğutucu Sızdırıldı",
+   "ozetTr": "Birkaç kullanıcı, Corsair Nautilus II AIO soğutucuda sızıntı yaşandığını ve bunun sistemlerdeki birçok bileşene zarar verdiğini bildirdi. Birkaç hafta içinde çok sayıda Corsair Nautilus II AIO sızıntı raporu birikti; kullanıcılar hasar gören GPU’lar, anakartlar ve SSD’lerden şikayetçi. Bu durumun ortaya çıkmasının üzerinden henüz iki ya da üç ay geçmedi."
   },
   {
    "id": "dfc66a568f54",
@@ -119,6 +143,18 @@
    "ozetTr": "Insider Gaming’e göre, 2026 The Game Awards’ta birçok Star Wars oyununun tanıtılmasının planlandığı düşünülüyor, ancak Star Wars Eclipse bunların arasında yer almıyor. Insider Gaming Weekly’nin son bölümünde Mike Straw şöyle dedi: “O oyun, geliştirme cehennemi denilebilecek en kötü durumda.” Tek oyun"
   },
   {
+   "id": "c30d0cad8669",
+   "tarih": "2026-12-05",
+   "kaynak": "Wccftech",
+   "baslik": "Chamath Palihapitiya Says Jensen Huang’s “King Of The Kings” Era Will Not Come Back, As TSMC’s C.C. Wei Issues NVIDIA A Snub",
+   "url": "https://wccftech.com/you-cant-unlose-your-virginity-chamath-palihapitiya-says-jensen-huangs-peak-era-wont-come-back-as-tsmcs-c-c-wei-issues-nvidia-a-snub/",
+   "ozet": "Jensen Huang and NVIDIA appear to have lost their aura, claims the venture capitalist Chamath Palihapitiya. And the industry appears to be no longer building around NVIDIA's product launch cadence, as evidenced by a pointed recent snub from none other than TSMC Chairman C.C. Wei. On the All-In podca",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Chamath Palihapitiya, Jensen Huang’ın “Kralların Kralı” döneminin geri gelmeyeceğini söylerken, TSMC’den C.C. Wei ise NVIDIA’ya soğuk bir tavır sergiledi",
+   "ozetTr": "Risk sermayedarı Chamath Palihapitiya, Jensen Huang ve NVIDIA’nın artık eskisi gibi bir çekiciliğe sahip olmadıklarını iddia ediyor. Ayrıca, sektör artık NVIDIA’nın ürün lansman takvimine göre hareket etmiyor gibi görünüyor; bunu, TSMC Yönetim Kurulu Başkanı C.C. Wei’nin bizzat kendisinin yakın zamanda yaptığı keskin bir reddetme de kanıtlıyor. All-In podcast’inde"
+  },
+  {
    "id": "bf5b1116b5d1",
    "tarih": "2026-12-05",
    "kaynak": "The Hacker News",
@@ -131,18 +167,6 @@
    "ozetTr": "İtalyan dijital haklar grubu Osservatorio Nessuno’nun yeni bulgularına göre, daha önce bilinmeyen bir İtalyan casus yazılım satıcısı olan Robco SpA, bir casus yazılım uygulamasını Apple App Store’a gizlice sokmayı başardı ve bu uygulama altı ay boyunca fark edilmeden kalmayı başardı. UltraMob olarak adlandırılan bu casus yazılım, App Store’da"
   },
   {
-   "id": "a29a12889faf",
-   "tarih": "2026-12-05",
-   "kaynak": "Wccftech",
-   "baslik": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up",
-   "url": "https://wccftech.com/tim-sweeney-calls-gemini-neon-wildly-intelligent-advanced-math/",
-   "ozet": "Newer and improved iterations of Google’s Gemini 4 are starting to get noticed by notable names in the gaming industry. Epic Games founder and CEO Tim Sweeney has praised Gemini Neon, calling the model “wildly intelligent” after testing its reasoning capabilities on a complex mathematical problem in",
-   "grup": "Google",
-   "kategori": "Genel",
-   "baslikTr": "Epic Games CEO’su Tim Sweeney, Google’ın Gemini Neon’unu ileri düzey matematik problemlerinde kullandıktan sonra bu sistemi “olağanüstü zeki” olarak nitelendirdi ve sistemin kendi takip etme yeteneğini geride bıraktığını kabul etti",
-   "ozetTr": "Google’ın Gemini 4 modelinin daha yeni ve geliştirilmiş versiyonları, oyun sektörünün önde gelen isimlerinin dikkatini çekmeye başladı. Epic Games’in kurucusu ve CEO’su Tim Sweeney, Gemini Neon’u överek, modelin karmaşık bir matematik problemi üzerindeki akıl yürütme yeteneklerini test ettikten sonra bu modeli “olağanüstü zeki” olarak nitelendirdi."
-  },
-  {
    "id": "a1ce6eda0fee",
    "tarih": "2026-12-05",
    "kaynak": "The Hacker News",
@@ -153,18 +177,6 @@
    "kategori": "Zafiyet",
    "baslikTr": "CISA, aktif olarak istismar edilen 3 kritik PingIDM ve Azure API Management güvenlik açığına ilişkin uyarıda bulundu",
    "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Cuma günü Ping Identity PingIDM (eski adıyla ForgeRock Identity Management) ve Microsoft Azure API Management’ı etkileyen üç güvenlik açığını “Bilinen Sömürülen Güvenlik Açıkları” (KEV) kataloğuna ekleyerek federal kurumlara 7 Aralık’a kadar süre tanıdı,"
-  },
-  {
-   "id": "9a53c09c5bd7",
-   "tarih": "2026-12-05",
-   "kaynak": "Wccftech",
-   "baslik": "Nintendo Stays Quiet on Zelda: Ocarina of Time Remake Expansion Plans, but a Fan-Made DLC Already Makes Sheik and Zelda Playable",
-   "url": "https://wccftech.com/nintendo-zelda-ocarina-of-time-remake-expansion-dlc-sheik-zelda-playable/",
-   "ozet": "The Legend of Zelda: Ocarina of Time remake was only released last month, yet all those who have completed this stunning reimagining of one of the best games of all time are wondering what's next for both the game and the series as a whole, especially now that it has been fully revitalized since the",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Nintendo, Zelda: Ocarina of Time Remake’in genişletme planları konusunda sessizliğini koruyor, ancak hayranlar tarafından hazırlanan bir DLC sayesinde Sheik ve Zelda karakterleri şimdiden oynanabilir hale geldi",
-   "ozetTr": "The Legend of Zelda: Ocarina of Time’ın yeniden yapımı daha geçen ay piyasaya sürüldü; ancak tüm zamanların en iyi oyunlarından birinin bu muhteşem yeniden yorumlamasını tamamlayan herkes, özellikle de oyunun yeniden canlandırılmasından bu yana, hem oyunun hem de serinin genel olarak bundan sonra ne olacağını merak ediyor."
   },
   {
    "id": "9141feccdbf6",
@@ -191,18 +203,6 @@
    "ozetTr": "Bilgisayar korsanları, Rusya’nın HelloNet casusluk kampanyasında güncellenmiş bir PhantomNet arka kapısı kullandılar; erişimi sürdürmek için bir WebAssembly yükleyicisi, komutları yürütmek ve dosya aktarımı yapmak için ise modüler eklentiler kullandılar. Kaspersky araştırmacıları Anton Kargin ve Konstantin Isakov, bu varyantı ondan az sayıda Rus"
   },
   {
-   "id": "67a9a360aa19",
-   "tarih": "2026-12-05",
-   "kaynak": "Wccftech",
-   "baslik": "Huawei AI Accelerator Roadmap Highlights Ascend 960DT & Ascend 980, Starting In Q1 2027; Up To 384GB Memory, 38.4TB/s Bandwidth To Outpace NVIDIA Rubin",
-   "url": "https://wccftech.com/huawei-ascend-960dt-980-roadmap-q1-2027-outpace-nvidia-rubin/",
-   "ozet": "As AI firms like DeepSeek are now laser-focused on acquiring Huawei’s AI accelerators for the expansion of their facilities, the technology giant has also obtained motivation to develop significantly more powerful chips to succeed its Ascend 950DT, starting with the Ascend 960DT, which is due to arr",
-   "grup": "Huawei",
-   "kategori": "Genel",
-   "baslikTr": "Huawei’nin AI Hızlandırıcı Yol Haritası, 2027’nin 1. çeyreğinde piyasaya çıkacak Ascend 960DT ve Ascend 980 modellerini öne çıkarıyor; 384 GB’a kadar bellek ve 38,4 TB/s bant genişliği ile NVIDIA Rubin’i geride bırakacak",
-   "ozetTr": "DeepSeek gibi yapay zeka şirketleri, tesislerini genişletmek amacıyla Huawei’nin yapay zeka hızlandırıcılarını elde etmeye yoğun bir şekilde odaklanmışken, teknoloji devi de Ascend 950DT’nin yerini alacak, Ascend 960DT ile başlayacak ve piyasaya sürülmesi beklenen çok daha güçlü yongalar geliştirme konusunda motivasyon kazanmıştır."
-  },
-  {
    "id": "615036abdf2c",
    "tarih": "2026-12-05",
    "kaynak": "The Hacker News",
@@ -213,6 +213,18 @@
    "kategori": "Genel",
    "baslikTr": "Yapay Zeka Çağında Siber Güvenlik Durumu",
    "ozetTr": "Geleceği şekillendiren şirketlerden içgörüler ve yenilikler. Öne çıkan konu: Siber güvenlik, hızlı bir değişim dönemine giriyor. Bulut ortamları, birbirine bağlı uygulamalar, dijital varlıklar ve yapay zeka sistemleri saldırı yüzeyini genişletirken, saldırganlar ise daha sofistike yöntemler kullanarak"
+  },
+  {
+   "id": "3a40f2d15c4d",
+   "tarih": "2026-12-05",
+   "kaynak": "BleepingComputer",
+   "baslik": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "ozet": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "GL.iNet, güvenlik ihlali müdahalesi sırasında yönlendiricilerde ters kabuklar kullandığını kabul etti",
+   "ozetTr": "GL.iNet, Kasım ayında meydana gelen bir güvenlik ihlaline müdahale ederken, güvenlik araştırmacılarının daha önce şüpheli olarak işaretlediği bir IP adresini kullanarak müşterilerin yönlendiricilerine ters kabuk bağlantıları kurduğunu doğruladı. [...]"
   },
   {
    "id": "2ce1bfce29ed",
@@ -249,6 +261,18 @@
    "kategori": "Zafiyet",
    "baslikTr": "Bilgisayar korsanları, GeoVision kamera yazılımındaki bir güvenlik açığını kullanarak Windows sistemlerine XMRig kripto madencilik yazılımını yükledi",
    "ozetTr": "Saldırganlar, internete açık GeoVision kamera yönetim yazılımını kötüye kullanarak Windows sunucularında komutlar çalıştırdı, Microsoft Defender’ı tahrif etti ve XMRig kripto madencilik yazılımını yükledi. Huntress, çeşitli sektörlerdeki 13 kuruluşu kapsayan 10 müşteri hesabında kötü niyetli faaliyetler tespit etti; bunların çoğu "
+  },
+  {
+   "id": "09ee05503634",
+   "tarih": "2026-12-05",
+   "kaynak": "BleepingComputer",
+   "baslik": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "ozet": "[...]",
+   "grup": "Google",
+   "kategori": "Genel",
+   "baslikTr": "CTM360: Sahte Google Play ve App Store sayfaları, kumarhane dolandırıcılıklarını teşvik ediyor",
+   "ozetTr": "[...]"
   },
   {
    "id": "f9a9baf3ddfc",
@@ -407,18 +431,6 @@
    "ozetTr": "Woolworths, yaklaşık 14 milyon Avustralyalı müşteri ve üye kaydını barındıran bir veritabanında veri sızıntısı yaşandığını doğruladı. Etkilenen kişi sayısı hâlâ değerlendirilmektedir."
   },
   {
-   "id": "a2bf04cb1348",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "OpenEMR healthcare software bugs exploited for credential theft",
-   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-   "ozet": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "OpenEMR sağlık yazılımındaki güvenlik açıkları, kimlik bilgilerinin çalınması amacıyla istismar edildi",
-   "ozetTr": "Saldırganlar, açık kaynaklı OpenEMR elektronik sağlık kayıtları sistemindeki birçok güvenlik açığını, bu açıkların kamuoyuna duyurulmasından sonraki 24 saat içinde istismar etmeye başladı. [...]"
-  },
-  {
    "id": "987863d21c3f",
    "tarih": "2026-12-04",
    "kaynak": "SOC Prime",
@@ -429,18 +441,6 @@
    "kategori": "Genel",
    "baslikTr": "SOC Prime, Kuantum Sonrası Kriptografiye Geçişi Hızlandırma Yönündeki ABD Çağrısını Destekliyor",
    "ozetTr": "2 Aralık 2026 tarihinde, Ulusal Siber Direktörlük Ofisi (ONCD), Ulusal Güvenlik Ajansı (NSA) ve Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), kriptografi ve siber güvenlik yeteneklerindeki son gelişmelerle ilgili ortak bir bildiri yayınladı. Ajanslara göre, öncü "
-  },
-  {
-   "id": "924e41f241bd",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "ozet": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "Bilgisayar korsanları, Acronis Backup’ta ortaya çıkan yeni güvenlik açığını aktif olarak istismar ediyor",
-   "ozetTr": "Acronis, cPanel, WebHost Manager (WHM) ve Plesk yedekleme eklentisinde aktif olarak istismar edilen bir güvenlik açığına yönelik düzeltme yamaları yayınladı. [...]"
   },
   {
    "id": "8f3addc98139",
