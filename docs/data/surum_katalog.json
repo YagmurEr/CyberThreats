@@ -3029,8 +3029,8 @@
   "ad": "tomcat",
   "kategori": "Uygulama Sunucusu",
   "dal": "10.1",
-  "surum": "10.1.62",
-  "tarih": "2026-11-10",
+  "surum": "10.1.63",
+  "tarih": "2026-12-04",
   "destek": true,
   "eol": null,
   "grup": "Apache"
@@ -3051,8 +3051,8 @@
   "ad": "tomcat",
   "kategori": "Uygulama Sunucusu",
   "dal": "9.0",
-  "surum": "9.0.124",
-  "tarih": "2026-11-09",
+  "surum": "9.0.125",
+  "tarih": "2026-12-03",
   "destek": true,
   "eol": "2027-03-31",
   "grup": "Apache"
