@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-05T18:03:41+00:00",
+ "guncelleme": "2026-12-06T02:22:45+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -167,6 +167,18 @@
    "ozetTr": "İtalyan dijital haklar grubu Osservatorio Nessuno’nun yeni bulgularına göre, daha önce bilinmeyen bir İtalyan casus yazılım satıcısı olan Robco SpA, bir casus yazılım uygulamasını Apple App Store’a gizlice sokmayı başardı ve bu uygulama altı ay boyunca fark edilmeden kalmayı başardı. UltraMob olarak adlandırılan bu casus yazılım, App Store’da"
   },
   {
+   "id": "adfec11ac3ac",
+   "tarih": "2026-12-05",
+   "kaynak": "The Hacker News",
+   "baslik": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "ozet": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools autom",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "FBI, hackerların hükümeti ve kritik altyapıyı hedef almak için otonom yapay zeka kullandıkları konusunda uyarıda bulundu",
+   "ozetTr": "ABD Federal Soruşturma Bürosu (FBI), bugün yaptığı açıklamada, bilgisayar korsanlarının dünya çapında hükümet kurumlarına, kolluk kuvvetlerine ve kritik altyapı kuruluşlarına saldırmak için otonom yapay zeka (AI) çerçevelerini kullandıkları konusunda uyarıda bulundu. Bu saldırı kampanyaları en azından Ekim ayından beri devam ediyor. Bu araçlar otomatik olarak"
+  },
+  {
    "id": "a1ce6eda0fee",
    "tarih": "2026-12-05",
    "kaynak": "The Hacker News",
@@ -179,6 +191,30 @@
    "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Cuma günü Ping Identity PingIDM (eski adıyla ForgeRock Identity Management) ve Microsoft Azure API Management’ı etkileyen üç güvenlik açığını “Bilinen Sömürülen Güvenlik Açıkları” (KEV) kataloğuna ekleyerek federal kurumlara 7 Aralık’a kadar süre tanıdı,"
   },
   {
+   "id": "9b8de0da4a23",
+   "tarih": "2026-12-05",
+   "kaynak": "BleepingComputer",
+   "baslik": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "ozet": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Anthropic ve OpenAI, internetin güvenliğini sağlayan kriptografide bulunan güvenlik açıklarını doğruladı",
+   "ozetTr": "Anthropic ve OpenAI, her iki şirketin araştırmacılarının, internetin güvenliğini sağlamak için halihazırda kullanılan kriptografide bulunan zayıflıkları bağımsız olarak keşfettiklerini açıkladı. [...]"
+  },
+  {
+   "id": "9926459b9adc",
+   "tarih": "2026-12-05",
+   "kaynak": "SecurityWeek",
+   "baslik": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "ozet": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "İngiliz İstihbarat Şefi, Yapay Zekanın ‘Felaket Niteliğindeki Riskleri’ ve Önümüzdeki Dönemde Yaşanacak Siber Kesintiler Konusunda Uyardı",
+   "ozetTr": "Geliştiricilere, laboratuvarlarını ve teknolojilerini testlere açmalarını ve tüm önemli karar alma süreçlerine insanları dahil etmeye devam etmelerini tavsiye etti. “İngiliz İstihbarat Şefi, Yapay Zekanın ‘Felaket Niteliğindeki Riskleri’ ve Önümüzdeki Dönemde Yaşanacak Siber Kesintiler Konusunda Uyardı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
    "id": "9141feccdbf6",
    "tarih": "2026-12-05",
    "kaynak": "GBHackers",
@@ -189,6 +225,18 @@
    "kategori": "Genel",
    "baslikTr": "Microsoft Edge, Kuantum Sonrası Kimlik Doğrulama için Merkle Ağacı Sertifikalarını Kullanıma Sunacak",
    "ozetTr": "Microsoft, 2027 yılının başlarında Edge’de Merkle Ağaç Sertifikaları’nı (MTC) devreye almayı planlıyor ve böylece HTTPS’ye kuantum sonrası sunucu kimlik doğrulaması getiriyor. 4 Aralık tarihli duyurusunda Edge ekibi, bir sertifika yetkilisi (CA) sertifikası içeren sertifika zincirlerine güvenmeyi sonlandırmak için 15 Mart 2027 tarihini son tarih olarak belirledi."
+  },
+  {
+   "id": "8483b137831a",
+   "tarih": "2026-12-05",
+   "kaynak": "BleepingComputer",
+   "baslik": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "ozet": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "Mixpanel, müşterilerini etkileyen yeni bir güvenlik ihlalini açıkladı",
+   "ozetTr": "Analitik platformu Mixpanel, kötü niyetli aktörlerin üçüncü taraf bir yazılımdaki bir güvenlik açığını istismar ederek sistemlerine yetkisiz erişim sağlamasının ardından yeni bir güvenlik olayını açıkladı. [...]"
   },
   {
    "id": "7782c42c5311",
@@ -225,18 +273,6 @@
    "kategori": "Veri İhlali",
    "baslikTr": "GL.iNet, güvenlik ihlali müdahalesi sırasında yönlendiricilerde ters kabuklar kullandığını kabul etti",
    "ozetTr": "GL.iNet, Kasım ayında meydana gelen bir güvenlik ihlaline müdahale ederken, güvenlik araştırmacılarının daha önce şüpheli olarak işaretlediği bir IP adresini kullanarak müşterilerin yönlendiricilerine ters kabuk bağlantıları kurduğunu doğruladı. [...]"
-  },
-  {
-   "id": "2ce1bfce29ed",
-   "tarih": "2026-12-05",
-   "kaynak": "The Hacker News",
-   "baslik": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "ozet": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will se",
-   "grup": "Google",
-   "kategori": "Genel",
-   "baslikTr": "Artan kriptografi endişeleri nedeniyle Google Chrome, Mart 2027’de P-256 CA anahtarlarını güvenilmez olarak işaretleyecek",
-   "ozetTr": "Google Chrome, 15 Mart 2027 tarihinden itibaren, sertifika zincirleri web’deki en yaygın anahtar türlerinden biri olan ECDSA P-256 kullanan bir sertifika yetkilisi (CA) anahtarına dayanan web sitelerine güvenmeyi sonlandırmayı planlıyor. Google’ın dün duyurduğu plana göre, bu tarihten itibaren, etkilenen bir siteyi ziyaret eden kullanıcılar şunu görecekler:"
   },
   {
    "id": "1b612fe5f95c",
@@ -311,18 +347,6 @@
    "ozetTr": "Anthropic, yazılımdaki mantık hatalarını bulmak için büyük dil modellerini (LLM) kullanan dört yöntemi test etti. Modelin yalnızca kaynak kodunu aldığı durumlarda, “Agentic” kod incelemesi en fazla hata tespit etti. Ayrı bir test turunda araştırmacılar, Caliptra, macOS, Linux eBPF doğrulayıcısı ve Rust com’da daha önce ortaya çıkmamış hatalar buldu."
   },
   {
-   "id": "e4c28b463b9e",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "ozet": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Woolworths, 14 milyona kadar Avustralyalıyı etkileyen veri ihlalini açıkladı",
-   "ozetTr": "Avustralya ve Yeni Zelanda’nın en büyük süpermarket zinciri olan Woolworths Group, bugün saldırganların 14 milyona kadar Avustralyalının kişisel bilgilerini içeren bir müşteri veritabanına eriştiğini açıkladı. [...]"
-  },
-  {
    "id": "d58007794ae0",
    "tarih": "2026-12-04",
    "kaynak": "Help Net Security",
@@ -357,18 +381,6 @@
    "kategori": "Genel",
    "baslikTr": "AI Destekli Saldırı Sonucu DoorDash Kullanıcı Bilgileri Ele Geçirildi",
    "ozetTr": "Saldırganlar, isimlere, e-posta adreslerine, telefon numaralarına ve teslimat adreslerine erişim sağladı. “DoorDash Kullanıcı Bilgileri, Yapay Zeka Destekli Saldırı Sonucu Ele Geçirildi” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "c7c62d4ce62d",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "ozet": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "DoorDash, yapay zeka destekli bir siber saldırının yol açtığı veri ihlalini açıkladı",
-   "ozetTr": "DoorDash, siber suçluların otomatik yapay zeka araçlarını kullanarak şirketin sistemlerine sızıp müşteri bilgilerini çalmasının ardından, kullanıcıları bir veri ihlali konusunda bilgilendiriyor. [...]"
   },
   {
    "id": "b74f09ff421f",
@@ -429,6 +441,18 @@
    "kategori": "Veri İhlali",
    "baslikTr": "Woolworths, 14 milyon müşteri kaydının yer aldığı veritabanında bir güvenlik ihlali yaşandığını doğruladı",
    "ozetTr": "Woolworths, yaklaşık 14 milyon Avustralyalı müşteri ve üye kaydını barındıran bir veritabanında veri sızıntısı yaşandığını doğruladı. Etkilenen kişi sayısı hâlâ değerlendirilmektedir."
+  },
+  {
+   "id": "a6a8896269f9",
+   "tarih": "2026-12-04",
+   "kaynak": "Dark Reading",
+   "baslik": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+   "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "ozet": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Frontier Modelleri Siber Güvenlik Konusunda Her Şeyi ve Hiçbir Şeyi Nasıl Değiştiriyor?",
+   "ozetTr": "Yapay zekanın gelişiminin siber güvenliğin görünümünü nasıl değiştireceğine dair paradoksları inceliyoruz. Tüm bu değişikliklerin ortasında, temel ilkeler hâlâ aynı kalıyor."
   },
   {
    "id": "987863d21c3f",
@@ -539,18 +563,6 @@
    "ozetTr": "Kamu sektörü kuruluşları ve kritik altyapı işletmecilerinin fidye ödemesi yasaklanacak; büyük şirketler ise saldırıları bildirmekle yükümlü olacak. “İngiltere, Hedefli Fidye Yazılımı Ödeme Yasağını Geliştiriyor” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
-   "id": "4edf83fff5e5",
-   "tarih": "2026-12-04",
-   "kaynak": "SecurityWeek",
-   "baslik": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-   "ozet": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities appeared first on SecurityWe",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "Diğer Haberler: Veeam’de İstismar Edilen Hatalar, Yapay Zeka Destekli Linux Saldırıları, PLC2Shell Güvenlik Açıkları",
-   "ozetTr": "Gözden kaçmış olabilecek dikkat çekici haberler: İran’ın uydu yapay zekasıyla bağlantılı Nvidia yongaları, Perplexity’nin yapay zeka saldırganını püskürtmesi, OpenEMR’de istismar, Gemini CLI’daki güvenlik açığı. “Diğer Haberler: İstismar Edilen Veeam Hataları, Yapay Zeka Destekli Linux Saldırısı, PLC2Shell Güvenlik Açıkları” başlıklı yazı ilk olarak SecurityWe’de yayınlandı."
-  },
-  {
    "id": "4b3aec135898",
    "tarih": "2026-12-04",
    "kaynak": "Dark Reading",
@@ -575,28 +587,16 @@
    "ozetTr": "Eski faks hatlarını devre dışı bırakmadan bir sağlık sektörü faks API’sini nasıl devreye alacağınızı öğrenin; EHR bağlantılarının ve geri aramaların güvenliğini sağlamaktan kademeli geçiş planlamasına kadar."
   },
   {
-   "id": "04161675e605",
+   "id": "19945d1a6ce4",
    "tarih": "2026-12-04",
    "kaynak": "Dark Reading",
-   "baslik": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-   "ozet": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "baslik": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "ozet": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Yapay Zeka, Şifreleme Zırhındaki Açıkları Ortaya Çıkarırken PQC’ye Geçiş Konusunda Baskı Artıyor",
-   "ozetTr": "ABD’deki devlet kurumları, teknoloji şirketleri ve siber güvenlik uzmanları, yaygın olarak kullanılan şifreleme standartlarındaki yeni güvenlik açıklarına karşı uyarıda bulunuyor; ancak ayrıntılar henüz netleşmiş değil."
-  },
-  {
-   "id": "fd6efd20b3ef",
-   "tarih": "2026-12-03",
-   "kaynak": "Dark Reading",
-   "baslik": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "ozet": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "AWS, Yapay Zeka Güvenliğini Artıracak Yeni Continuum Özelliklerini Duyurdu",
-   "ozetTr": "AWS Re:Invent etkinliğinde Amazon Web Services, daha önce yalnızca Glasswing veya Daybreak programlarındaki kuruluşların yararlanabildiği güvenlik özelliklerini tanıttı ve bu özellikleri kurumsal müşterilerin de kullanımına açtı."
+   "baslikTr": "Bir Güvenlik Şüphecisinin Frontier Modeli Spekülasyonuna İlişkin Rehberi",
+   "ozetTr": "En yeni yapay zeka modelleriyle ilgili en çok tartışılan iddialara dengeli bir bakış: Daha fazla sorun ortaya çıkacaktır, ancak paniğe kapılmayın."
   },
   {
    "id": "d464b8d10a57",
@@ -606,9 +606,7 @@
    "url": "https://hackread.com/poor-account-isolation-reseller-hosting-customers-risk/",
    "ozet": "See how poor account isolation puts Reseller Hosting customers at risk and how separate cPanel accounts help protect client sites from shared threats.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Yetersiz Hesap İzolasyonu, Bayi Barındırma Müşterilerini Nasıl Risk Altına Sokabilir?",
-   "ozetTr": "Yetersiz hesap yalıtımının Bayi Barındırma müşterilerini nasıl riske attığını ve ayrı cPanel hesaplarının müşteri sitelerini paylaşılan tehditlerden nasıl koruduğunu öğrenin."
+   "kategori": "Genel"
   },
   {
    "id": "af05e056071f",
@@ -618,9 +616,7 @@
    "url": "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
    "ozet": "We all kind of knew this, but the UK government has been forced to admit it: Up until today, the UK government&#8217;s position has essentially been that it would neither confirm nor deny whether it issued Apple with a Technical Capability Notice (TCN). These are secret orders issued under Section 2",
    "grup": "Apple",
-   "kategori": "Zafiyet",
-   "baslikTr": "İngiltere, Apple’a Gizli Bir Şifre Çözme Emri Gönderdiğini Kabul Etmek Zorunda Kaldı",
-   "ozetTr": "Hepimiz bunu bir şekilde biliyorduk, ancak Birleşik Krallık hükümeti bunu kabul etmek zorunda kaldı: Bugüne kadar Birleşik Krallık hükümetinin tutumu, Apple’a bir Teknik Yetenek Bildirimi (TCN) gönderip göndermediğini ne doğrulamak ne de yalanlamak yönündeydi. Bunlar, 2. Madde uyarınca çıkarılan gizli emirlerdir"
+   "kategori": "Zafiyet"
   },
   {
    "id": "91e9a15e3c67",
@@ -630,9 +626,7 @@
    "url": "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/",
    "ozet": "The government will also require mandatory reporting of attacks for large and medium-sized businesses.",
    "grup": "Genel",
-   "kategori": "Fidye Yazılımı",
-   "baslikTr": "İngiltere, kamu sektörü ve kritik altyapı için fidye yazılımı ödemelerini yasaklayacak",
-   "ozetTr": "Hükümet ayrıca, büyük ve orta ölçekli işletmelerden saldırıların zorunlu olarak bildirilmesini talep edecek."
+   "kategori": "Fidye Yazılımı"
   },
   {
    "id": "85d4829df298",
@@ -642,9 +636,7 @@
    "url": "https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/",
    "ozet": "There is no evidence that AI has cracked modern encryption, experts said, but businesses should move quickly to adopt new algorithms all the same.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Hükümetin şifreleme uyarılarının kafa karışıklığına yol açması üzerine siber güvenlik uzmanları sükûnet çağrısında bulunuyor",
-   "ozetTr": "Uzmanlar, yapay zekanın modern şifreleme sistemlerini kırdığına dair herhangi bir kanıt bulunmadığını belirttiler; ancak yine de işletmelerin yeni algoritmaları benimsemek için acele etmeleri gerektiğini vurguladılar."
+   "kategori": "Genel"
   },
   {
    "id": "7479e0d753c9",
@@ -654,9 +646,7 @@
    "url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/",
    "ozet": "The electronics manufacturer said the incident will have no material impact on operations or finances.",
    "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Foxconn, siber saldırı aktörünün ihlal iddiasının ardından siber saldırıyı doğruladı",
-   "ozetTr": "Elektronik üreticisi, bu olayın faaliyetleri veya mali durumu üzerinde önemli bir etkisi olmayacağını belirtti."
+   "kategori": "Veri İhlali"
   },
   {
    "id": "384b94efe2a9",
@@ -666,9 +656,7 @@
    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
    "ozet": "The NSA just published a press release&#8212;&#8221;NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems&#8221;: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some crypt",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "NSA, Kuantum Sonrası Şifrelemeye Hızlı Geçişi Teşvik Ediyor",
-   "ozetTr": "NSA az önce bir basın açıklaması yayınladı — “NSA, Ulusal Güvenlik Sistemlerini Korumak İçin Kuantum Sonrası Şifrelemeye Derhal Geçilmesini Tavsiye Ediyor”: Frontier SI şirketleri, bazı şifreleme sistemlerinin güvenliğini etkileyen son keşifleri sorumlu bir şekilde açıklamak üzere ABD hükümetiyle işbirliği yapmıştır."
+   "kategori": "Genel"
   },
   {
    "id": "3d3f6993585d",
