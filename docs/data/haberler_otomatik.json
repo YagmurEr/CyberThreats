@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T02:22:45+00:00",
+ "guncelleme": "2026-12-06T11:48:55+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -59,6 +59,54 @@
  ],
  "haberler": [
   {
+   "id": "f25aec09c883",
+   "tarih": "2026-12-06",
+   "kaynak": "Help Net Security",
+   "baslik": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+   "url": "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/",
+   "ozet": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents In this Help Net Security interview, René Christian Gehlen, CISO for the City of Zürich, explains how a city whose security team wo",
+   "grup": "SAP",
+   "kategori": "Veri İhlali",
+   "baslikTr": "Haftanın özeti: SAP, GitHub ortamındaki güvenlik ihlali konusunda sessizliğini koruyor; Patch Tuesday öngörüleri",
+   "ozetTr": "İşte geçen haftanın en ilginç haberleri, makaleleri, röportajları ve videolarından bir özet: Zürih’in CISO’su Microsoft 365, izinsiz yapay zeka projeleri ve sabah saat 3’teki olaylar hakkında konuşuyor. Help Net Security’ye verdiği bu röportajda, Zürih Belediyesi CISO’su René Christian Gehlen, güvenlik ekibi çalışan bir şehrin nasıl..."
+  },
+  {
+   "id": "8b2880600e14",
+   "tarih": "2026-12-06",
+   "kaynak": "Wccftech",
+   "baslik": "Final Fantasy VII Rebirth Path Tracing Mod Promises to Light Up Interiors With Red XIII’s Glowing Tail and NVIDIA Ray Reconstruction",
+   "url": "https://wccftech.com/final-fantasy-vii-rebirth-path-tracing-mod-ray-reconstruction/",
+   "ozet": "The vibrant Final Fantasy VII Rebirth modding scene continues to deliver substantial improvements to the base game. Just recently, we covered a roguelite endgame mod as well as a random encounters mod. A while ago, the Shader Injector mod took the spotlight, elevating visuals to another level by add",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Final Fantasy VII Rebirth’in yol izleme modası, Red XIII’ün parıldayan kuyruğu ve NVIDIA Ray Reconstruction teknolojisiyle iç mekanları aydınlatmayı vaat ediyor",
+   "ozetTr": "Canlı Final Fantasy VII Rebirth modding camiası, ana oyuna önemli iyileştirmeler sunmaya devam ediyor. Kısa bir süre önce, bir roguelite son aşama modunu ve rastgele karşılaşma modunu ele almıştık. Bir süre önce ise Shader Injector modu gündeme gelmiş ve aşağıdakileri ekleyerek görselleri bambaşka bir düzeye taşımıştı:"
+  },
+  {
+   "id": "75e9ca65b3f4",
+   "tarih": "2026-12-06",
+   "kaynak": "Wccftech",
+   "baslik": "LiberNovo Omni Pro Review – A Premium Piece of Arse Technology",
+   "url": "https://wccftech.com/review/libernovo-omni-pro-review-a-premium-piece-of-arse-technology/",
+   "ozet": "I have long been a believer that buying the cheapest option often results in spending more down the line on repairs or replacements. Far too often, I see people buying something because they think it's a bargain, only to realise it's actually just an utter ripoff. At the same time, this can go the o",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "LiberNovo Omni Pro İncelemesi – Birinci Sınıf Bir Saçmalık Teknolojisi",
+   "ozetTr": "Uzun zamandır, en ucuz seçeneği satın almanın genellikle ileride onarım veya yenileme masraflarına yol açtığına inanıyorum. Çok sık, insanların bir şeyi “ucuz” olduğunu düşündükleri için satın aldıklarını, ancak daha sonra bunun aslında tam bir dolandırıcılık olduğunu fark ettiklerini görüyorum. Aynı zamanda, bu durum tam tersi yönde de gelişebilir..."
+  },
+  {
+   "id": "64c607749a4f",
+   "tarih": "2026-12-06",
+   "kaynak": "Wccftech",
+   "baslik": "Qualcomm CEO Cristiano Amon’s Dream Of Phones Running 100B LLMs By 2028 Just Hit A Massive Wall As SK hynix Halts 24GB LPDDR5X RAM Production",
+   "url": "https://wccftech.com/qualcomm-ceo-cristiano-amon-100b-llm-phones-2028-sk-hynix-halts-24gb-lpddr5x/",
+   "ozet": "A bold claim was made by Qualcomm CEO Cristiano Amon, who believes that smartphones will have the capability to run 100B AI models by 2028. Unfortunately, South Korean memory giant SK hynix is going to put a major dent in those ambitions, as a recent report states that the firm has decided to stop p",
+   "grup": "Qualcomm",
+   "kategori": "Genel",
+   "baslikTr": "Qualcomm CEO’su Cristiano Amon’un 2028’e kadar 100 milyar LLM çalıştıran telefonlar hayali, SK hynix’in 24 GB LPDDR5X RAM üretimini durdurmasıyla büyük bir engelle karşılaştı",
+   "ozetTr": "Qualcomm CEO’su Cristiano Amon, 2028 yılına kadar akıllı telefonların 100 milyar yapay zeka modelini çalıştırabileceğine inandığını belirterek cesur bir iddiada bulundu. Ne yazık ki, Güney Koreli bellek devi SK hynix bu hedefleri büyük ölçüde sekteye uğratacak gibi görünüyor; zira yakın zamanda yayınlanan bir rapora göre şirket, üretimi durdurma kararı aldı."
+  },
+  {
    "id": "f7572e563d76",
    "tarih": "2026-12-05",
    "kaynak": "Wccftech",
@@ -107,18 +155,6 @@
    "ozetTr": "Birkaç kullanıcı, Corsair Nautilus II AIO soğutucuda sızıntı yaşandığını ve bunun sistemlerdeki birçok bileşene zarar verdiğini bildirdi. Birkaç hafta içinde çok sayıda Corsair Nautilus II AIO sızıntı raporu birikti; kullanıcılar hasar gören GPU’lar, anakartlar ve SSD’lerden şikayetçi. Bu durumun ortaya çıkmasının üzerinden henüz iki ya da üç ay geçmedi."
   },
   {
-   "id": "dfc66a568f54",
-   "tarih": "2026-12-05",
-   "kaynak": "Wccftech",
-   "baslik": "The Magic That Is Alibaba’s Qwen4-35B-A3B LLM, A 57B Sparse Engine & 1M Context Window, With The Ability To Run Comfortably On Everyday Laptops",
-   "url": "https://wccftech.com/alibaba-qwen4-35b-a3b-llm-1m-context-run-everyday-laptops/",
-   "ozet": "Don’t let Alibaba’s Qwen4-35B-A3B name fool you, because despite carrying “35B” in its name, the AI model actually comprises 57 billion total parameters on disk, taking up roughly 113.68GB in unquantized BF16 safetensors. In short, Alibaba has certainly raised the bar for open weights and, depending",
-   "grup": "Genel",
-   "kategori": "APT / Tehdit Aktörü",
-   "baslikTr": "Alibaba’nın Qwen4-35B-A3B LLM’sinin Sihirbazlığı: 57 milyar boyutlu seyrek yapıya sahip motor ve 1 milyon bağlam penceresi ile sıradan dizüstü bilgisayarlarda rahatlıkla çalışabilme özelliği",
-   "ozetTr": "Alibaba’nın Qwen4-35B-A3B adının sizi yanıltmasına izin vermeyin; çünkü adında “35B” ifadesi bulunmasına rağmen, bu yapay zeka modeli aslında diskte toplam 57 milyar parametreden oluşuyor ve nicelendirilmemiş BF16 safetensörlerde yaklaşık 113,68 GB yer kaplıyor. Kısacası, Alibaba açık ağırlıklar konusunda çıtayı kesinlikle yükseltti ve duruma bağlı olarak"
-  },
-  {
    "id": "d4d78b40951e",
    "tarih": "2026-12-05",
    "kaynak": "The Hacker News",
@@ -129,30 +165,6 @@
    "kategori": "Zafiyet",
    "baslikTr": "Hackerlar, Devam Eden Siber Saldırılarda 10 Adet Veeam ve OpenEMR Güvenlik Açığını Kötüye Kullanıyor",
    "ozetTr": "Kanada Siber Güvenlik Merkezi, Hizmet Sağlayıcı Konsolu’nu etkileyen ve şu anda yamalanmış olan iki güvenlik açığının, gerçek ortamda aktif olarak istismar edildiği konusunda uyarıda bulundu. Veeam tarafından Ağustos 2026'da 9.3.0.35057 sürümünde yamalanan bu güvenlik açıkları aşağıda listelenmiştir: CVE-2026-58072 (CVS"
-  },
-  {
-   "id": "cf50896fb9e6",
-   "tarih": "2026-12-05",
-   "kaynak": "Wccftech",
-   "baslik": "Quantic Dream’s Star Wars Eclipse Remains in Development Hell, While Star Wars Jedi Part 3 and KOTOR Remake Are Expected to Show Up at TGA 2026",
-   "url": "https://wccftech.com/star-wars-eclipse-development-hell-jedi-3-kotor-remake-tga-2026/",
-   "ozet": "Multiple Star Wars games are believed to be scheduled for a reveal at The Game Awards 2026, according to Insider Gaming, but Star Wars Eclipse is not among them. In the latest episode of Insider Gaming Weekly, Mike Straw said: That game is as development hell as development hell can be. The only gam",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Quantic Dream’in Star Wars Eclipse oyunu hâlâ geliştirme cehenneminde kalmaya devam ederken, Star Wars Jedi 3. Bölüm ve KOTOR’un yeniden yapımı ise TGA 2026’da tanıtılması bekleniyor",
-   "ozetTr": "Insider Gaming’e göre, 2026 The Game Awards’ta birçok Star Wars oyununun tanıtılmasının planlandığı düşünülüyor, ancak Star Wars Eclipse bunların arasında yer almıyor. Insider Gaming Weekly’nin son bölümünde Mike Straw şöyle dedi: “O oyun, geliştirme cehennemi denilebilecek en kötü durumda.” Tek oyun"
-  },
-  {
-   "id": "c30d0cad8669",
-   "tarih": "2026-12-05",
-   "kaynak": "Wccftech",
-   "baslik": "Chamath Palihapitiya Says Jensen Huang’s “King Of The Kings” Era Will Not Come Back, As TSMC’s C.C. Wei Issues NVIDIA A Snub",
-   "url": "https://wccftech.com/you-cant-unlose-your-virginity-chamath-palihapitiya-says-jensen-huangs-peak-era-wont-come-back-as-tsmcs-c-c-wei-issues-nvidia-a-snub/",
-   "ozet": "Jensen Huang and NVIDIA appear to have lost their aura, claims the venture capitalist Chamath Palihapitiya. And the industry appears to be no longer building around NVIDIA's product launch cadence, as evidenced by a pointed recent snub from none other than TSMC Chairman C.C. Wei. On the All-In podca",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Chamath Palihapitiya, Jensen Huang’ın “Kralların Kralı” döneminin geri gelmeyeceğini söylerken, TSMC’den C.C. Wei ise NVIDIA’ya soğuk bir tavır sergiledi",
-   "ozetTr": "Risk sermayedarı Chamath Palihapitiya, Jensen Huang ve NVIDIA’nın artık eskisi gibi bir çekiciliğe sahip olmadıklarını iddia ediyor. Ayrıca, sektör artık NVIDIA’nın ürün lansman takvimine göre hareket etmiyor gibi görünüyor; bunu, TSMC Yönetim Kurulu Başkanı C.C. Wei’nin bizzat kendisinin yakın zamanda yaptığı keskin bir reddetme de kanıtlıyor. All-In podcast’inde"
   },
   {
    "id": "bf5b1116b5d1",
@@ -477,18 +489,6 @@
    "kategori": "Zafiyet",
    "baslikTr": "CVE-2026-124827: Django4Shell'deki güvenlik açığı, uzaktan kod çalıştırmaya olanak tanıyor",
    "ozetTr": "Django bakım ekibi, GeoDjango’da bulunan ve bir saldırganın sunucuya rastgele dosyalar yazmasına ve potansiyel olarak uzaktan kod yürütmesine olanak tanıyabilen yüksek önem derecesine sahip bir güvenlik açığı olan CVE-2026-124827’yi gideren güvenlik güncellemelerini yayınladı. Güvenlik araştırmacısı Mohammed Fathy tarafından “Django4Shell” olarak adlandırılan bu güvenlik açığı,"
-  },
-  {
-   "id": "853187f21bfe",
-   "tarih": "2026-12-04",
-   "kaynak": "Help Net Security",
-   "baslik": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/",
-   "ozet": "In this interview with Help Net Security, Evangelos Markatos, a professor at the University of Crete and Head of the DCS Lab at ICS-FORTH, explains how healthcare security differs from other sectors. He says hospitals must put availability and integrity first, because downtime or altered records can",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Hastanelerde güvenlik önlemlerinin yetersizliği saldırganları durdurmaz, doktorları durdurur",
-   "ozetTr": "Help Net Security ile yapılan bu röportajda, Girit Üniversitesi’nde profesör ve ICS-FORTH’taki DCS Laboratuvarı’nın başkanı olan Evangelos Markatos, sağlık sektöründeki güvenliğin diğer sektörlerden nasıl farklı olduğunu açıklıyor. Markatos, hastanelerin erişilebilirlik ve bütünlüğü öncelikli tutmaları gerektiğini, çünkü hizmet kesintileri veya kayıtlarda yapılan değişikliklerin"
   },
   {
    "id": "82a2c6db012c",
