@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T11:48:55+00:00",
+ "guncelleme": "2026-12-06T17:56:18+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -59,6 +59,18 @@
  ],
  "haberler": [
   {
+   "id": "fdbce446463e",
+   "tarih": "2026-12-06",
+   "kaynak": "Wccftech",
+   "baslik": "China’s Moore Threads Delivers 20,000 MTT S5000 GPUs For A Single AI Cluster, Marking Its Largest Deployment Yet And Another Step Towards Replacing NVIDIA Hardware",
+   "url": "https://wccftech.com/china-moore-threads-delivers-20000-mtt-s5000-gpus-single-ai-cluster/",
+   "ozet": "NVIDIA’s CUDA moat and the superior compute of its AI GPUs are well-known attributes of its accelerators, but that’s not stopping China from gaining autonomy from the graphics chip manufacturer, especially during turbulent U.S. trade relations, where a complete severance of shipments could happen. T",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Çinli Moore Threads, tek bir yapay zeka kümesi için 20.000 adet MTT S5000 GPU teslim ederek, bugüne kadarki en büyük kurulumunu gerçekleştirdi ve NVIDIA donanımını değiştirme yolunda bir adım daha attı.",
+   "ozetTr": "NVIDIA’nın CUDA rekabet avantajı ve yapay zeka GPU’larının üstün hesaplama gücü, hızlandırıcılarının iyi bilinen özellikleridir; ancak bu durum, özellikle ABD ile ticaret ilişkilerinin çalkantılı olduğu ve sevkiyatların tamamen kesilme ihtimalinin bulunduğu bir dönemde, Çin’in bu grafik yonga üreticisinden bağımsızlığını kazanmasını engellememektedir. T"
+  },
+  {
    "id": "f25aec09c883",
    "tarih": "2026-12-06",
    "kaynak": "Help Net Security",
@@ -69,6 +81,18 @@
    "kategori": "Veri İhlali",
    "baslikTr": "Haftanın özeti: SAP, GitHub ortamındaki güvenlik ihlali konusunda sessizliğini koruyor; Patch Tuesday öngörüleri",
    "ozetTr": "İşte geçen haftanın en ilginç haberleri, makaleleri, röportajları ve videolarından bir özet: Zürih’in CISO’su Microsoft 365, izinsiz yapay zeka projeleri ve sabah saat 3’teki olaylar hakkında konuşuyor. Help Net Security’ye verdiği bu röportajda, Zürih Belediyesi CISO’su René Christian Gehlen, güvenlik ekibi çalışan bir şehrin nasıl..."
+  },
+  {
+   "id": "af6bbfa027ec",
+   "tarih": "2026-12-06",
+   "kaynak": "BleepingComputer",
+   "baslik": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "ozet": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "FBI, yapay zeka destekli siber saldırılara karşı otomatik savunma sistemlerinin kurulmasını tavsiye ediyor",
+   "ozetTr": "FBI, bilgisayar korsanlarının yapay zeka kullanarak dünya çapında devlet kurumlarına ve özel sektör kuruluşlarına yönelik siber saldırıları otomatikleştirdiğini belirterek, savunma ekibini bu saldırıların hızına karşı koymak için olay müdahalesini otomatikleştirmeye çağırıyor. [...]"
   },
   {
    "id": "8b2880600e14",
@@ -107,16 +131,28 @@
    "ozetTr": "Qualcomm CEO’su Cristiano Amon, 2028 yılına kadar akıllı telefonların 100 milyar yapay zeka modelini çalıştırabileceğine inandığını belirterek cesur bir iddiada bulundu. Ne yazık ki, Güney Koreli bellek devi SK hynix bu hedefleri büyük ölçüde sekteye uğratacak gibi görünüyor; zira yakın zamanda yayınlanan bir rapora göre şirket, üretimi durdurma kararı aldı."
   },
   {
-   "id": "f7572e563d76",
-   "tarih": "2026-12-05",
+   "id": "3873e33ee28e",
+   "tarih": "2026-12-06",
+   "kaynak": "BleepingComputer",
+   "baslik": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "ozet": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "grup": "QNAP",
+   "kategori": "Veri İhlali",
+   "baslikTr": "Monash IVF’deki veri sızıntısı, doğurganlık ve hasta verilerini açığa çıkardı",
+   "ozetTr": "Avustralyalı sağlık şirketi Monash IVF Group, bilgisayar korsanlarının ağlarına sızdığını ve bazı hastalarına ait sağlık ve doğurganlık tedavisi bilgilerini çaldığını açıkladı. [...]"
+  },
+  {
+   "id": "2c43f1ad91a9",
+   "tarih": "2026-12-06",
    "kaynak": "Wccftech",
-   "baslik": "V-Color 128GB DDR5 OC RDIMM Modules Hit 8000 MT/s On GIGABYTE’s WRX90 AI TOP Board For Threadripper PRO Workstations",
-   "url": "https://wccftech.com/v-color-launches-128gb-ddr5-oc-rdimm-modules-with-up-to-8000-mt-s/",
-   "ozet": "V-Color debuts high capacity workstation memory, featuring dedicated GBS lighting control software with three signature presets. V-Color's New DDR5 OC RDIMM GBS Memory Features Up To 128 GB Capacity Per Module, 8000 MT/s of Frequency, and 1 TB Workstation Configurations on AMD Threadripper Pro Platf",
+   "baslik": "Intel Could Bring Back Hyper-Threading For Hammer Lake CPUs After Its Removal On Core Ultra Processors",
+   "url": "https://wccftech.com/intel-could-bring-back-hyper-threading-for-hammer-lake-cpus/",
+   "ozet": "Even though the current-gen Intel CPU series dropped hyper-threading feature, the company could still bring it back for one of the upcoming CPU families. Intel Hammer Lake Expected to Feature Hyper-Threading With Unified Cores, Although New HT Raises Questions About Implementation According to the p",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "V-Color 128 GB DDR5 OC RDIMM Modülleri, Threadripper PRO İş İstasyonları için GIGABYTE’ın WRX90 AI TOP Anakartında 8000 MT/s Hızına Ulaştı",
-   "ozetTr": "V-Color, üç özel ön ayara sahip özel GBS aydınlatma kontrol yazılımını içeren yüksek kapasiteli iş istasyonu belleğini piyasaya sürdü. V-Color’un yeni DDR5 OC RDIMM GBS belleği, modül başına 128 GB’a kadar kapasite, 8000 MT/s frekans ve AMD Threadripper Pro platformunda 1 TB’lık iş istasyonu yapılandırmaları sunuyor."
+   "baslikTr": "Intel, Core Ultra işlemcilerde kaldırılan Hyper-Threading özelliğini Hammer Lake işlemcilerde yeniden sunabilir",
+   "ozetTr": "Mevcut nesil Intel işlemci serisinde hiper iş parçacığı özelliği kaldırılmış olsa da, şirket bu özelliği yakında piyasaya çıkacak işlemci ailelerinden birinde yeniden sunabilir. Intel Hammer Lake’in birleşik çekirdeklerle hiper iş parçacığı özelliğine sahip olması bekleniyor; ancak yeni HT, uygulamanın nasıl olacağı konusunda soru işaretleri yaratıyor. p’ye göre"
   },
   {
    "id": "f723dfd3ac1f",
@@ -141,18 +177,6 @@
    "kategori": "Zafiyet",
    "baslikTr": "AWS, Bulut Kimlik Bilgilerini Yapay Zeka Aracı Saldırılarına Karşı Korumak İçin Açık Kaynaklı Bir Kimlik Bilgisi Arka Plan Programı Yayınladı",
    "ozetTr": "Amazon Web Services, geliştirici iş istasyonlarındaki bulut kimlik bilgilerini korumak amacıyla 4 Aralık 2026 tarihinde AWS Credential Daemon (credsd) uygulamasını yayınladı. Apache 2.0 lisansı altında sunulan bu arka plan programı, depolanan uzun ömürlü gizli bilgileri şifreler, arka planda oturum açma işlemlerini yeniler ve kısa ömürlü AWS kimlik bilgilerini "
-  },
-  {
-   "id": "e23e61dbbb91",
-   "tarih": "2026-12-05",
-   "kaynak": "Wccftech",
-   "baslik": "At least Seven Corsair Nautilus II AIO Coolers Leaked In Just Two Months While Corsair Is Yet To Provide An Explanation",
-   "url": "https://wccftech.com/at-least-seven-corsair-nautilus-ii-aio-coolers-leaked-in-just-two-months/",
-   "ozet": "Several users have reported leakage on the Corsair Nautilus II AIO cooler, damaging multiple components inside the rigs. Multiple Corsair Nautilus II AIO Leakage Reports Pile up in a Couple of Weeks, Users Report Damaged GPUs, Motherboards, and SSDs It has been hardly two or three months since the l",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Corsair Henüz Bir Açıklama Yapmamışken, Sadece İki Ay İçinde En Az Yedi Adet Corsair Nautilus II AIO Soğutucu Sızdırıldı",
-   "ozetTr": "Birkaç kullanıcı, Corsair Nautilus II AIO soğutucuda sızıntı yaşandığını ve bunun sistemlerdeki birçok bileşene zarar verdiğini bildirdi. Birkaç hafta içinde çok sayıda Corsair Nautilus II AIO sızıntı raporu birikti; kullanıcılar hasar gören GPU’lar, anakartlar ve SSD’lerden şikayetçi. Bu durumun ortaya çıkmasının üzerinden henüz iki ya da üç ay geçmedi."
   },
   {
    "id": "d4d78b40951e",
@@ -311,18 +335,6 @@
    "ozetTr": "Saldırganlar, internete açık GeoVision kamera yönetim yazılımını kötüye kullanarak Windows sunucularında komutlar çalıştırdı, Microsoft Defender’ı tahrif etti ve XMRig kripto madencilik yazılımını yükledi. Huntress, çeşitli sektörlerdeki 13 kuruluşu kapsayan 10 müşteri hesabında kötü niyetli faaliyetler tespit etti; bunların çoğu "
   },
   {
-   "id": "09ee05503634",
-   "tarih": "2026-12-05",
-   "kaynak": "BleepingComputer",
-   "baslik": "CTM360: Fake Google Play and App Store pages push casino scams",
-   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-   "ozet": "[...]",
-   "grup": "Google",
-   "kategori": "Genel",
-   "baslikTr": "CTM360: Sahte Google Play ve App Store sayfaları, kumarhane dolandırıcılıklarını teşvik ediyor",
-   "ozetTr": "[...]"
-  },
-  {
    "id": "f9a9baf3ddfc",
    "tarih": "2026-12-04",
    "kaynak": "Help Net Security",
@@ -333,18 +345,6 @@
    "kategori": "Zafiyet",
    "baslikTr": "Saldırganlar, Acronis yedekleme eklentisindeki yeni güvenlik açığını (CVE-2026-87887) istismar ediyor",
    "ozetTr": "Şirket, saldırganların Acronis’in cPanel, WebHost Manager (WHM) ve Plesk için geliştirdiği yedekleme eklentilerindeki hatalı yetkilendirme güvenlik açığını (CVE-2026-87887) istismar ettiklerini uyarıyor. “Bu güvenlik açığının, Acronis Bac’a yönelik sınırlı ve hedefli saldırılarda gerçek ortamda istismar edildiği tespit edilmiştir.”"
-  },
-  {
-   "id": "f1026d54089f",
-   "tarih": "2026-12-04",
-   "kaynak": "BleepingComputer",
-   "baslik": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-   "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-   "ozet": "The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]",
-   "grup": "Genel",
-   "kategori": "Regülasyon",
-   "baslikTr": "Meta, Facebook ve Instagram’daki dolandırıcılık amaçlı reklamlar nedeniyle AB’den devasa bir para cezasına çarptırıldı",
-   "ozetTr": "Avrupa Komisyonu Perşembe günü Meta’ya, Instagram ve Facebook kullanıcılarını milyarlarca gösterim sayısına sahip milyonlarca dolandırıcılık reklamından korumadaki başarısızlığı nedeniyle, dünya çapındaki toplam yıllık cirosunun %6’sına varan bir para cezasına çarptırılabileceği uyarısında bulundu. [...]"
   },
   {
    "id": "ee11d870be57",
