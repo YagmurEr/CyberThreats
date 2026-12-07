@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T17:56:18+00:00",
+ "guncelleme": "2026-12-07T02:35:35+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -59,6 +59,18 @@
  ],
  "haberler": [
   {
+   "id": "86e163fe928a",
+   "tarih": "2026-12-07",
+   "kaynak": "Hackread",
+   "baslik": "AI Calling and Consent: The Compliance Risks Businesses Miss",
+   "url": "https://hackread.com/ai-calling-consent-compliance-risks-businesses-miss/",
+   "ozet": "Learn how AI calling consent, TCPA compliance, written permissions and opt-out requirements help businesses avoid legal risks and regulatory violations.",
+   "grup": "Genel",
+   "kategori": "Regülasyon",
+   "baslikTr": "Yapay Zeka Destekli Arama ve Onay: İşletmelerin Gözden Kaçırdığı Uyum Riskleri",
+   "ozetTr": "Yapay zeka destekli arama izni, TCPA uyumu, yazılı izinler ve abonelikten çıkma gerekliliklerinin, işletmelerin yasal risklerden ve mevzuat ihlallerinden kaçınmasına nasıl yardımcı olduğunu öğrenin."
+  },
+  {
    "id": "fdbce446463e",
    "tarih": "2026-12-06",
    "kaynak": "Wccftech",
@@ -69,6 +81,18 @@
    "kategori": "Genel",
    "baslikTr": "Çinli Moore Threads, tek bir yapay zeka kümesi için 20.000 adet MTT S5000 GPU teslim ederek, bugüne kadarki en büyük kurulumunu gerçekleştirdi ve NVIDIA donanımını değiştirme yolunda bir adım daha attı.",
    "ozetTr": "NVIDIA’nın CUDA rekabet avantajı ve yapay zeka GPU’larının üstün hesaplama gücü, hızlandırıcılarının iyi bilinen özellikleridir; ancak bu durum, özellikle ABD ile ticaret ilişkilerinin çalkantılı olduğu ve sevkiyatların tamamen kesilme ihtimalinin bulunduğu bir dönemde, Çin’in bu grafik yonga üreticisinden bağımsızlığını kazanmasını engellememektedir. T"
+  },
+  {
+   "id": "f69ffe79c283",
+   "tarih": "2026-12-06",
+   "kaynak": "Help Net Security",
+   "baslik": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
+   "ozet": "ParrotOS 7.5 moves the distribution&#8217;s APT repository settings into a new file, fixes OpenVAS/GVM packages that failed to install on Echo, and adds a tiling Hyprland desktop. Users on 7.4 can upgrade in place with sudo parrot-upgrade, without reinstalling. If you run a custom mirror, check your",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "ParrotOS 7.5, Metasploit, Burp Suite ve GVM tarayıcı yığınını güncelliyor",
+   "ozetTr": "ParrotOS 7.5, dağıtımın APT depo ayarlarını yeni bir dosyaya taşıyor, Echo’da yüklenemeyen OpenVAS/GVM paketlerindeki sorunları gideriyor ve döşeme tabanlı bir Hyprland masaüstü ekliyor. 7.4 sürümünü kullanan kullanıcılar, yeniden yükleme yapmadan `sudo parrot-upgrade` komutuyla yerinde yükseltme yapabilirler. Özel bir ayna sunucusu işletiyorsanız,"
   },
   {
    "id": "f25aec09c883",
@@ -83,6 +107,18 @@
    "ozetTr": "İşte geçen haftanın en ilginç haberleri, makaleleri, röportajları ve videolarından bir özet: Zürih’in CISO’su Microsoft 365, izinsiz yapay zeka projeleri ve sabah saat 3’teki olaylar hakkında konuşuyor. Help Net Security’ye verdiği bu röportajda, Zürih Belediyesi CISO’su René Christian Gehlen, güvenlik ekibi çalışan bir şehrin nasıl..."
   },
   {
+   "id": "def52dc26a11",
+   "tarih": "2026-12-06",
+   "kaynak": "BleepingComputer",
+   "baslik": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "ozet": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "ArtexPot honeypot, ARTEX yapay zeka sistemindeki güvenlik açıklarını kullanarak saldırganlara karşı misilleme yapıyor",
+   "ozetTr": "ArtexPot adlı açık kaynaklı bir honeypot, ARTEX AI siber saldırı testi çerçevesindeki bir güvenlik açığını istismar ederek durumu tersine çeviriyor ve saldırganın ortamını ele geçirerek “karşılık olarak saldırı” gerçekleştiriyor. [...]"
+  },
+  {
    "id": "af6bbfa027ec",
    "tarih": "2026-12-06",
    "kaynak": "BleepingComputer",
@@ -95,6 +131,18 @@
    "ozetTr": "FBI, bilgisayar korsanlarının yapay zeka kullanarak dünya çapında devlet kurumlarına ve özel sektör kuruluşlarına yönelik siber saldırıları otomatikleştirdiğini belirterek, savunma ekibini bu saldırıların hızına karşı koymak için olay müdahalesini otomatikleştirmeye çağırıyor. [...]"
   },
   {
+   "id": "aed2d28d20a6",
+   "tarih": "2026-12-06",
+   "kaynak": "BleepingComputer",
+   "baslik": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "ozet": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "Liberty Mutual, bilgisayar korsanlarının müşterilere e-posta göndermesinin ardından veri ihlalini araştırıyor",
+   "ozetTr": "Redwire adıyla bilinen yeni bir veri şantaj grubunun, müşterilerin kişisel bilgilerini çaldığını ve sızdırdığını iddia ederek onlara e-posta göndermeye başlamasının ardından, Liberty Mutual, bir üçüncü taraf tedarikçiyi ilgilendiren bir veri ihlali vakasını soruşturuyor. [...]"
+  },
+  {
    "id": "8b2880600e14",
    "tarih": "2026-12-06",
    "kaynak": "Wccftech",
@@ -105,6 +153,18 @@
    "kategori": "Genel",
    "baslikTr": "Final Fantasy VII Rebirth’in yol izleme modası, Red XIII’ün parıldayan kuyruğu ve NVIDIA Ray Reconstruction teknolojisiyle iç mekanları aydınlatmayı vaat ediyor",
    "ozetTr": "Canlı Final Fantasy VII Rebirth modding camiası, ana oyuna önemli iyileştirmeler sunmaya devam ediyor. Kısa bir süre önce, bir roguelite son aşama modunu ve rastgele karşılaşma modunu ele almıştık. Bir süre önce ise Shader Injector modu gündeme gelmiş ve aşağıdakileri ekleyerek görselleri bambaşka bir düzeye taşımıştı:"
+  },
+  {
+   "id": "79b7166fde9a",
+   "tarih": "2026-12-06",
+   "kaynak": "BleepingComputer",
+   "baslik": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "ozet": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Principal Financial Group siber saldırıya uğradı, sistemlerini çevrimdışı hale getirdi",
+   "ozetTr": "Principal Financial Group, bir güvenlik ihlali yaşadı; bu durum, şirketin tüm sistemlerini çevrimdışı hale getirmesine neden oldu ve son birkaç gündür müşteriler için hizmet kesintilerine yol açtı. [...]"
   },
   {
    "id": "75e9ca65b3f4",
@@ -227,18 +287,6 @@
    "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Cuma günü Ping Identity PingIDM (eski adıyla ForgeRock Identity Management) ve Microsoft Azure API Management’ı etkileyen üç güvenlik açığını “Bilinen Sömürülen Güvenlik Açıkları” (KEV) kataloğuna ekleyerek federal kurumlara 7 Aralık’a kadar süre tanıdı,"
   },
   {
-   "id": "9b8de0da4a23",
-   "tarih": "2026-12-05",
-   "kaynak": "BleepingComputer",
-   "baslik": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "ozet": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Anthropic ve OpenAI, internetin güvenliğini sağlayan kriptografide bulunan güvenlik açıklarını doğruladı",
-   "ozetTr": "Anthropic ve OpenAI, her iki şirketin araştırmacılarının, internetin güvenliğini sağlamak için halihazırda kullanılan kriptografide bulunan zayıflıkları bağımsız olarak keşfettiklerini açıkladı. [...]"
-  },
-  {
    "id": "9926459b9adc",
    "tarih": "2026-12-05",
    "kaynak": "SecurityWeek",
@@ -263,18 +311,6 @@
    "ozetTr": "Microsoft, 2027 yılının başlarında Edge’de Merkle Ağaç Sertifikaları’nı (MTC) devreye almayı planlıyor ve böylece HTTPS’ye kuantum sonrası sunucu kimlik doğrulaması getiriyor. 4 Aralık tarihli duyurusunda Edge ekibi, bir sertifika yetkilisi (CA) sertifikası içeren sertifika zincirlerine güvenmeyi sonlandırmak için 15 Mart 2027 tarihini son tarih olarak belirledi."
   },
   {
-   "id": "8483b137831a",
-   "tarih": "2026-12-05",
-   "kaynak": "BleepingComputer",
-   "baslik": "Mixpanel discloses new security breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "ozet": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Mixpanel, müşterilerini etkileyen yeni bir güvenlik ihlalini açıkladı",
-   "ozetTr": "Analitik platformu Mixpanel, kötü niyetli aktörlerin üçüncü taraf bir yazılımdaki bir güvenlik açığını istismar ederek sistemlerine yetkisiz erişim sağlamasının ardından yeni bir güvenlik olayını açıkladı. [...]"
-  },
-  {
    "id": "7782c42c5311",
    "tarih": "2026-12-05",
    "kaynak": "GBHackers",
@@ -297,18 +333,6 @@
    "kategori": "Genel",
    "baslikTr": "Yapay Zeka Çağında Siber Güvenlik Durumu",
    "ozetTr": "Geleceği şekillendiren şirketlerden içgörüler ve yenilikler. Öne çıkan konu: Siber güvenlik, hızlı bir değişim dönemine giriyor. Bulut ortamları, birbirine bağlı uygulamalar, dijital varlıklar ve yapay zeka sistemleri saldırı yüzeyini genişletirken, saldırganlar ise daha sofistike yöntemler kullanarak"
-  },
-  {
-   "id": "3a40f2d15c4d",
-   "tarih": "2026-12-05",
-   "kaynak": "BleepingComputer",
-   "baslik": "GL.iNet admits using reverse shells on routers during breach response",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "ozet": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "GL.iNet, güvenlik ihlali müdahalesi sırasında yönlendiricilerde ters kabuklar kullandığını kabul etti",
-   "ozetTr": "GL.iNet, Kasım ayında meydana gelen bir güvenlik ihlaline müdahale ederken, güvenlik araştırmacılarının daha önce şüpheli olarak işaretlediği bir IP adresini kullanarak müşterilerin yönlendiricilerine ters kabuk bağlantıları kurduğunu doğruladı. [...]"
   },
   {
    "id": "1b612fe5f95c",
@@ -342,9 +366,7 @@
    "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
    "ozet": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis&#8217; backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. &#8220;Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Bac",
    "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "Saldırganlar, Acronis yedekleme eklentisindeki yeni güvenlik açığını (CVE-2026-87887) istismar ediyor",
-   "ozetTr": "Şirket, saldırganların Acronis’in cPanel, WebHost Manager (WHM) ve Plesk için geliştirdiği yedekleme eklentilerindeki hatalı yetkilendirme güvenlik açığını (CVE-2026-87887) istismar ettiklerini uyarıyor. “Bu güvenlik açığının, Acronis Bac’a yönelik sınırlı ve hedefli saldırılarda gerçek ortamda istismar edildiği tespit edilmiştir.”"
+   "kategori": "Zafiyet"
   },
   {
    "id": "ee11d870be57",
@@ -354,9 +376,7 @@
    "url": "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
    "ozet": "Anthropic tested four methods that use LLMs to find logic bugs in software. Agentic code review found the most bugs when the model received only the source code. In a separate round of testing, researchers found previously undisclosed bugs in Caliptra, macOS, the Linux eBPF verifier and the Rust com",
    "grup": "Apple",
-   "kategori": "Genel",
-   "baslikTr": "Anthropic’in yapay zeka hata testleri, macOS, Linux ve Rust’ta daha önce açıklanmamış güvenlik açıklarını ortaya çıkardı",
-   "ozetTr": "Anthropic, yazılımdaki mantık hatalarını bulmak için büyük dil modellerini (LLM) kullanan dört yöntemi test etti. Modelin yalnızca kaynak kodunu aldığı durumlarda, “Agentic” kod incelemesi en fazla hata tespit etti. Ayrı bir test turunda araştırmacılar, Caliptra, macOS, Linux eBPF doğrulayıcısı ve Rust com’da daha önce ortaya çıkmamış hatalar buldu."
+   "kategori": "Genel"
   },
   {
    "id": "d58007794ae0",
@@ -366,9 +386,7 @@
    "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/",
    "ozet": "Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA). The DSA is the EU",
    "grup": "Genel",
-   "kategori": "Regülasyon",
-   "baslikTr": "Meta, Facebook ve Instagram’da yayınlanan milyonlarca dolandırıcılık reklamı nedeniyle AB’den yüksek miktarda para cezasına çarptırılabilir",
-   "ozetTr": "Avrupa Komisyonu Perşembe günü, Dijital Hizmetler Yasası (DSA) kapsamında yayınladığı ön bulgularda, Facebook ve Instagram’daki milyonlarca dolandırıcılık reklamının AB’de milyarlarca gösterim sayısına ulaştığını ve Meta’nın bu reklamların kullanıcılar için oluşturduğu tehlikeyi anlamak veya sınırlamak için yeterince çaba göstermediğini belirtti. DSA, AB’nin"
+   "kategori": "Regülasyon"
   },
   {
    "id": "d341a5302e6e",
@@ -378,9 +396,7 @@
    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
    "ozet": "The two have an interesting history. As usual, you can also use this squid post to talk about the security stories in the news that I haven&#8217;t covered. Blog moderation policy.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Cuma Günleri Kalamar Blogu: Newfoundland’daki Dev Kalamar",
-   "ozetTr": "Bu ikisinin ilginç bir geçmişi var. Her zamanki gibi, bu “squid” başlıklı yazıyı, benim ele almadığım haberlerdeki güvenlik konularını tartışmak için de kullanabilirsiniz. Blog denetim politikası."
+   "kategori": "Genel"
   },
   {
    "id": "ccbeed83a0ad",
@@ -390,21 +406,17 @@
    "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
    "ozet": "The attackers accessed names, email addresses, phone numbers, and delivery locations. The post DoorDash User Information Compromised in AI-Assisted Attack appeared first on SecurityWeek.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "AI Destekli Saldırı Sonucu DoorDash Kullanıcı Bilgileri Ele Geçirildi",
-   "ozetTr": "Saldırganlar, isimlere, e-posta adreslerine, telefon numaralarına ve teslimat adreslerine erişim sağladı. “DoorDash Kullanıcı Bilgileri, Yapay Zeka Destekli Saldırı Sonucu Ele Geçirildi” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+   "kategori": "Genel"
   },
   {
    "id": "b74f09ff421f",
    "tarih": "2026-12-04",
    "kaynak": "Cybersecurity Dive",
-   "baslik": "DoorDash uncovered cyberattack in November that employed automated AI tools",
+   "baslik": "DoorDash uncovered cyberattack that employed automated AI tools",
    "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
    "ozet": "The food delivery platform said passwords and payment card data remains secure, but additional measures are being taken to harden company systems.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "DoorDash, Kasım ayında otomatikleştirilmiş yapay zeka araçlarının kullanıldığı bir siber saldırıyı ortaya çıkardı",
-   "ozetTr": "Yemek sipariş platformu, şifrelerin ve ödeme kartı bilgilerinin güvende olduğunu, ancak şirket sistemlerinin güvenliğini artırmak için ek önlemlerin alındığını belirtti."
+   "kategori": "Genel"
   },
   {
    "id": "b15295eb6df2",
@@ -414,9 +426,7 @@
    "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
    "ozet": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: &#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals w",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Wi-Fi ve Bluetooth Kullanarak Polis Arabalarını Tespit Etme",
-   "ozetTr": "SØPHIA, gizli polis araçlarını elektromanyetik yayınlarından tespit eden bir Android uygulamasıdır: Geliştiriciden daha fazla ayrıntı: “SØPHIA, telefonunuzun algılayabildiği kablosuz bilgileri izler. Bazı insansız hava araçları, kameralar, araçlar ve diğer ekipmanlar, desteklenen sinyalleri yaydıklarında tespit edilebilir.”"
+   "kategori": "Genel"
   },
   {
    "id": "b077b12cfeb6",
@@ -426,21 +436,7 @@
    "url": "https://hackread.com/top-geo-agencies-sports-fitness-brands-ai-search/",
    "ozet": "Compare 8 GEO agencies for sports and fitness brands looking to improve AI search visibility through technical SEO, content, digital PR and ecommerce.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "AI Arama Alanında Başarılı Olan Spor ve Fitness Markaları İçin En İyi 8 GEO Ajansı",
-   "ozetTr": "Teknik SEO, içerik, dijital halkla ilişkiler ve e-ticaret yoluyla yapay zeka (AI) arama görünürlüğünü artırmak isteyen spor ve fitness markaları için 8 GEO ajansını karşılaştırın."
-  },
-  {
-   "id": "ab14d9714c71",
-   "tarih": "2026-12-04",
-   "kaynak": "Help Net Security",
-   "baslik": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
-   "url": "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/",
-   "ozet": "AVO Security, developed by Aifinity Solutions, combines a mobile security checkup with web filtering, link and QR code checks, AI-assisted scam analysis, and email breach monitoring. I tested the iPhone app, starting with the first-run checkup and then trying Web Shield, the AI Scam Checker, the Lin",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Ürün tanıtımı: AVO Phone Security, iPhone ayarlarını kontrol eder ve dolandırıcılık belirtilerini tespit eder",
-   "ozetTr": "Aifinity Solutions tarafından geliştirilen AVO Security, mobil güvenlik kontrolünü web filtreleme, bağlantı ve QR kodu kontrolleri, yapay zeka destekli dolandırıcılık analizi ve e-posta ihlali izleme özellikleriyle bir araya getiriyor. iPhone uygulamasını test ettim; önce ilk çalıştırma kontrolünden başladım, ardından Web Shield, AI Scam Checker ve Lin"
+   "kategori": "Genel"
   },
   {
    "id": "a7370d096dcb",
@@ -450,9 +446,7 @@
    "url": "https://hackread.com/woolworths-database-breach-14m-customer-records/",
    "ozet": "Woolworths confirms breach of a database holding about 14 million Australian customer and member records. The number affected is still being assessed.",
    "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Woolworths, 14 milyon müşteri kaydının yer aldığı veritabanında bir güvenlik ihlali yaşandığını doğruladı",
-   "ozetTr": "Woolworths, yaklaşık 14 milyon Avustralyalı müşteri ve üye kaydını barındıran bir veritabanında veri sızıntısı yaşandığını doğruladı. Etkilenen kişi sayısı hâlâ değerlendirilmektedir."
+   "kategori": "Veri İhlali"
   },
   {
    "id": "a6a8896269f9",
@@ -462,9 +456,7 @@
    "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
    "ozet": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Frontier Modelleri Siber Güvenlik Konusunda Her Şeyi ve Hiçbir Şeyi Nasıl Değiştiriyor?",
-   "ozetTr": "Yapay zekanın gelişiminin siber güvenliğin görünümünü nasıl değiştireceğine dair paradoksları inceliyoruz. Tüm bu değişikliklerin ortasında, temel ilkeler hâlâ aynı kalıyor."
+   "kategori": "Genel"
   },
   {
    "id": "987863d21c3f",
@@ -474,9 +466,7 @@
    "url": "https://socprime.com/blog/soc-prime-backs-u-s-call-to-accelerate-post-quantum-cryptography-migration/",
    "ozet": "On December 2, 2026, the Office of the National Cyber Director (ONCD), the National Security Agency (NSA), and the Cybersecurity and Infrastructure Security Agency (CISA) issued a joint statement on recent advances in cryptographic and cybersecurity capabilities. According to the agencies, frontier ",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "SOC Prime, Kuantum Sonrası Kriptografiye Geçişi Hızlandırma Yönündeki ABD Çağrısını Destekliyor",
-   "ozetTr": "2 Aralık 2026 tarihinde, Ulusal Siber Direktörlük Ofisi (ONCD), Ulusal Güvenlik Ajansı (NSA) ve Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), kriptografi ve siber güvenlik yeteneklerindeki son gelişmelerle ilgili ortak bir bildiri yayınladı. Ajanslara göre, öncü "
+   "kategori": "Genel"
   },
   {
    "id": "8f3addc98139",
@@ -486,9 +476,7 @@
    "url": "https://socprime.com/blog/cve-2026-124827-django4shell-flaw-enables-remote-code-execution/",
    "ozet": "Django maintainers have released security updates addressing CVE-2026-124827, a high-severity vulnerability in GeoDjango that can allow an attacker to write arbitrary files to the server and potentially achieve remote code execution. Dubbed Django4Shell by security researcher Mohammed Fathy, the fla",
    "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "CVE-2026-124827: Django4Shell'deki güvenlik açığı, uzaktan kod çalıştırmaya olanak tanıyor",
-   "ozetTr": "Django bakım ekibi, GeoDjango’da bulunan ve bir saldırganın sunucuya rastgele dosyalar yazmasına ve potansiyel olarak uzaktan kod yürütmesine olanak tanıyabilen yüksek önem derecesine sahip bir güvenlik açığı olan CVE-2026-124827’yi gideren güvenlik güncellemelerini yayınladı. Güvenlik araştırmacısı Mohammed Fathy tarafından “Django4Shell” olarak adlandırılan bu güvenlik açığı,"
+   "kategori": "Zafiyet"
   },
   {
    "id": "82a2c6db012c",
@@ -498,9 +486,7 @@
    "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
    "ozet": "The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines. The post Acquia Data Breach Puts Customer Credentials at Risk appeared first on SecurityWeek.",
    "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Acquia’daki Veri İhlali, Müşteri Kimlik Bilgilerini Tehlikeye Atıyor",
-   "ozetTr": "Şirket, müşterilerine Acquia ortamlarında ve iş akışlarında depolanan tüm kimlik bilgilerini iptal edip yeniden oluşturmalarını tavsiye ediyor. “Acquia Veri İhlali Müşteri Kimlik Bilgilerini Risk Altına Koyuyor” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+   "kategori": "Veri İhlali"
   },
   {
    "id": "7d247f4a25f9",
@@ -510,9 +496,7 @@
    "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
    "ozet": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "40 Yeni CODESYS Hatası Nedeniyle Milyonlarca PLC Risk Altında",
-   "ozetTr": "Programlanabilir mantık denetleyicilerindeki (PLC) güvenlik açıkları, güvenlik açısından kritik öneme sahip makineleri saldırılara maruz bırakabilir ve yama uygulamak basit bir çözüm değildir."
+   "kategori": "Genel"
   },
   {
    "id": "7c0dc986abc4",
@@ -522,9 +506,7 @@
    "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
    "ozet": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Ağınızda Çalışan Yapay Zeka Ajanlarından Kim Sorumlu?",
-   "ozetTr": "Eğer kimse, bir ajanın yetkisini kimin verdiğini, neyi değiştirebileceğini, nasıl durdurulabileceğini ve sonuçların sorumluluğunun kime ait olduğunu açıklayamıyorsa, o ajanın kullanıma hazır olduğu söylenemez."
+   "kategori": "Genel"
   },
   {
    "id": "7af80f27f51e",
@@ -534,9 +516,7 @@
    "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
    "ozet": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek.",
    "grup": "Genel",
-   "kategori": "Zafiyet",
-   "baslikTr": "JetBrains TeamCity’deki güvenlik açığı, açıklanmasından bir gün sonra istismar edildi",
-   "ozetTr": "CVE-2026-136858 olarak kaydedilen bu güvenlik açığı, saldırganların bir derleme aracısının kimliğine bürünmesine ve bu araca atanan derlemeleri ele geçirmesine olanak tanıyor. “JetBrains TeamCity Güvenlik Açığı, Açıklanmasından Bir Gün Sonra İstismar Edildi” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+   "kategori": "Zafiyet"
   },
   {
    "id": "6f73840d4b32",
@@ -544,11 +524,9 @@
    "kaynak": "Cybersecurity Dive",
    "baslik": "Iran-linked hackers renew targeting of water, energy utilities",
    "url": "https://www.cybersecuritydive.com/news/iran-cyberattacks-water-energy/876333/",
-   "ozet": "A prolific threat actor has expanded its capabilities and now poses a larger threat, researchers said.",
+   "ozet": "A prolific threat actor has expanded its capabilities and now poses a larger concern, researchers said.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "İran bağlantılı siber suçlular, su ve enerji hizmetlerini yeniden hedef almaya başladı",
-   "ozetTr": "Araştırmacılar, oldukça aktif bir siber tehdit aktörünün yeteneklerini genişlettiğini ve artık daha büyük bir tehdit oluşturduğunu belirtti."
+   "kategori": "Genel"
   },
   {
    "id": "6e430d660a7a",
@@ -558,9 +536,7 @@
    "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
    "ozet": "Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks. The post UK Advances Targeted Ransomware Payment Ban appeared first on SecurityWeek.",
    "grup": "Genel",
-   "kategori": "Fidye Yazılımı",
-   "baslikTr": "İngiltere, Hedefli Fidye Yazılımı Ödemelerine Yönelik Yasağı İlerletiyor",
-   "ozetTr": "Kamu sektörü kuruluşları ve kritik altyapı işletmecilerinin fidye ödemesi yasaklanacak; büyük şirketler ise saldırıları bildirmekle yükümlü olacak. “İngiltere, Hedefli Fidye Yazılımı Ödeme Yasağını Geliştiriyor” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+   "kategori": "Fidye Yazılımı"
   },
   {
    "id": "4b3aec135898",
@@ -570,9 +546,7 @@
    "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
    "ozet": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Kasım Ayındaki Kesintiler, Dayanıklılık Konusunda Bir Uyarı Sinyali",
-   "ozetTr": "FAA’dan Microsoft’a kadar, bir ay süren büyük çaplı kesintilerin kaynağı, yanlış giden yetkili değişikliklere dayanıyor ve bu durum, ağların kendi güncellemelerine karşı ne kadar kırılgan olduklarını ortaya koyuyor."
+   "kategori": "Genel"
   },
   {
    "id": "307f1a9df9aa",
@@ -582,9 +556,7 @@
    "url": "https://hackread.com/deploy-healthcare-fax-api-without-expose-legacy-lines/",
    "ozet": "Learn how to deploy a healthcare fax API without exposing legacy fax lines, from securing EHR connections and callbacks to planning a gradual cutover.",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Eski Hatları Açığa Çıkarmadan Sağlık Sektörü Faks API’si Nasıl Dağıtılır?",
-   "ozetTr": "Eski faks hatlarını devre dışı bırakmadan bir sağlık sektörü faks API’sini nasıl devreye alacağınızı öğrenin; EHR bağlantılarının ve geri aramaların güvenliğini sağlamaktan kademeli geçiş planlamasına kadar."
+   "kategori": "Genel"
   },
   {
    "id": "19945d1a6ce4",
@@ -593,18 +565,6 @@
    "baslik": "A Security Skeptic's Guide to Frontier Model Speculation",
    "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
    "ozet": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Bir Güvenlik Şüphecisinin Frontier Modeli Spekülasyonuna İlişkin Rehberi",
-   "ozetTr": "En yeni yapay zeka modelleriyle ilgili en çok tartışılan iddialara dengeli bir bakış: Daha fazla sorun ortaya çıkacaktır, ancak paniğe kapılmayın."
-  },
-  {
-   "id": "d464b8d10a57",
-   "tarih": "2026-12-03",
-   "kaynak": "Hackread",
-   "baslik": "How Poor Account Isolation can Put Reseller Hosting Customers at Risk",
-   "url": "https://hackread.com/poor-account-isolation-reseller-hosting-customers-risk/",
-   "ozet": "See how poor account isolation puts Reseller Hosting customers at risk and how separate cPanel accounts help protect client sites from shared threats.",
    "grup": "Genel",
    "kategori": "Genel"
   },
