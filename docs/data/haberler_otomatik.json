@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T12:27:03+00:00",
+ "guncelleme": "2026-12-08T14:19:28+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -59,6 +59,18 @@
  ],
  "haberler": [
   {
+   "id": "fae8f95f66b2",
+   "tarih": "2026-12-08",
+   "kaynak": "Wccftech",
+   "baslik": "GIGABYTE Brings 720p Back To Gaming Monitors With Its G27Q26MT, Trading Resolution For 400 Hz But Keeping 1440p At 260 Hz",
+   "url": "https://wccftech.com/gigabyte-silently-readies-triple-mode-monitor-hitting-400-hz/",
+   "ozet": "This is GIGABYTE's second triple-mode gaming monitor, launching nearly six months after its first triple-mode mini LED monitor. GIGABYTE Quietly Launches G27Q26MT Triple-Mode Monitor With SuperSpeed IPS Panel; Features Up To 400 Hz Refresh Rate, but at 720p Popular hardware and peripheral maker GIGA",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "GIGABYTE, G27Q26MT modeliyle 720p çözünürlüğü oyun monitörlerine geri getiriyor; 400 Hz frekans için çözünürlükten ödün verirken, 1440p çözünürlüğü 260 Hz frekansta koruyor",
+   "ozetTr": "Bu, GIGABYTE’ın ilk üç modlu mini LED monitörünün piyasaya sürülmesinden yaklaşık altı ay sonra piyasaya çıkan ikinci üç modlu oyun monitörüdür. GIGABYTE, SuperSpeed IPS panelli G27Q26MT üç modlu monitörünü sessizce piyasaya sürdü; monitör, 720p çözünürlükte 400 Hz'e kadar yenileme hızı sunuyor. Popüler donanım ve çevre birimi üreticisi GIGA"
+  },
+  {
    "id": "f003afd8453f",
    "tarih": "2026-12-08",
    "kaynak": "Wccftech",
@@ -81,6 +93,18 @@
    "kategori": "Genel",
    "baslikTr": "Square Enix, Final Fantasy VIII’deki dengesizlik sorununu hiçbir zaman ele almadı; ancak Cronos Modu, düşman zorluk seviyesini, karakterleri ve bağlantı sistemini yeniden yapılandırarak çok daha keyifli bir oyun deneyimi sunuyor",
    "ozetTr": "Birçok kişi tarafından sevilse de, Final Fantasy VIII, Square Enix serisinin en tartışmalı oyunlarından biri olmaya devam ediyor. Hikâye ve karakterlerin ne kadar iyi olduğu tartışmaya açık olsa da, oyun oynanışıyla ilgili sorunlar çok daha nesnel bir konudur; zira Japon geliştirici, oyunun şu hale gelmesine yol açan pek çok tuhaf seçimde bulunmuştur: "
+  },
+  {
+   "id": "ef865790853a",
+   "tarih": "2026-12-08",
+   "kaynak": "The Hacker News",
+   "baslik": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "ozet": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay a",
+   "grup": "Google",
+   "kategori": "Genel",
+   "baslikTr": "Google, NFC aktarım saldırılarına karşı koruma ve Rust PNG kodekini içeren Android 18 Beta 1 sürümünü yayınladı",
+   "ozetTr": "Google, Android’in bir sonraki büyük sürümünün önizlemesini yayınlayarak, temassız ödemelere yönelik değişiklikleri ve Skia 2D grafik kütüphanesinde Rust tabanlı bir PNG kodekini özetledi. Android 18’e gelecek en önemli güncellemelerden biri, yakın alan iletişimi (NFC) aktarımına karşı koruma önlemlerinin getirilmesidir."
   },
   {
    "id": "edc56b341d85",
@@ -119,6 +143,18 @@
    "ozetTr": "İlginç: Ya size, her Mac’te, tek amacı sizin ve çevrenizdeki kişiler hakkında bir grafik oluşturmak olan bir çift arka plan programı bulunduğunu söylesek: kim olduğunuz, kimleri tanıdığınız, bu kişilerin sizinle ve birbirleriyle nasıl ilişkili olduğu, onlarla nasıl iletişim kurduğunuz, nereye gittiğiniz, kiminle gittiğiniz, ne yaptığınız... "
   },
   {
+   "id": "ec7a6d5c12c1",
+   "tarih": "2026-12-08",
+   "kaynak": "Help Net Security",
+   "baslik": "Cobalt Strike licenses revoked by Fortra after security incident",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
+   "ozet": "Fortra has revoked all current Cobalt Strike license keys and is reissuing them to every customer, following a security incident that came to light last week. The company took the Cobalt Strike download server offline on November 30, 2026, after detecting what it describes as &#8220;an AI-driven cyb",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Bir güvenlik olayı sonrasında Fortra tarafından Cobalt Strike lisansları iptal edildi",
+   "ozetTr": "Fortra, geçen hafta ortaya çıkan bir güvenlik olayının ardından mevcut tüm Cobalt Strike lisans anahtarlarını iptal etti ve bunları her müşteriye yeniden düzenliyor. Şirket, kendi ifadesiyle “yapay zeka destekli bir siber” saldırı tespit ettikten sonra 30 Kasım 2026 tarihinde Cobalt Strike indirme sunucusunu çevrimdışı hale getirdi."
+  },
+  {
    "id": "e906bd066f17",
    "tarih": "2026-12-08",
    "kaynak": "Help Net Security",
@@ -153,6 +189,18 @@
    "kategori": "Genel",
    "baslikTr": "1.000 dolarlık bir CORSAIR VENGEANCE DDR5 RAM kiti, şirket tarafından alıcıya doğrudan buruşuk bir kağıt içinde gönderildi; müşteri bunu alaycı bir şekilde “birinci sınıf teslimat deneyimi” olarak nitelendirdi",
    "ozetTr": "DRAM’ın ne kadar gülünç derecede pahalı hale geldiği düşünüldüğünde – örneğin Amazon gibi çevrimiçi perakendecilerde 64 GB’lık bir DDR5 CORSAIR VENGEANCE kiti 999,99 dolara satılıyor – üreticinin ürünü bol miktarda koruyucu kabarcık sargısı ya da özenle tasarlanmış bir ambalajla paketlemesi neredeyse zorunludur. Ne yazık ki,"
+  },
+  {
+   "id": "df9f55e1ceb9",
+   "tarih": "2026-12-08",
+   "kaynak": "Help Net Security",
+   "baslik": "DataVisor gives banks real-time control over how they respond to AI agents",
+   "url": "https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/",
+   "ozet": "DataVisor has announced the launch of Agentic Detection, a new capability that shows when an AI agent is acting in a digital session and which agent it is. The signals feed DataVisor’s real-time decisioning, where each financial institution sets its own policies and chooses the action to take before",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "DataVisor, bankalara yapay zeka ajanlarına nasıl tepki verecekleri konusunda gerçek zamanlı kontrol imkanı sunar",
+   "ozetTr": "DataVisor, bir yapay zeka ajanın dijital oturumda ne zaman hareket ettiğini ve bu ajanın hangisi olduğunu gösteren yeni bir özellik olan “Agentic Detection”ın piyasaya sürüldüğünü duyurdu. Bu sinyaller, DataVisor’ın gerçek zamanlı karar verme sistemine aktarılır; burada her finans kurumu kendi politikalarını belirler ve alınacak önlemi seçer."
   },
   {
    "id": "dc67830f2927",
@@ -191,16 +239,16 @@
    "ozetTr": "TeamViewer, Remote, Tensor ve ONE istemcilerindeki kritik bir güvenlik açığını gidermiştir. Bu güvenlik açığı, kimlik doğrulaması yapılmamış bir saldırganın ağ üzerinden etkilenen cihazlarda kod çalıştırmasına olanak tanıyabilir. CVE-2026-125690 olarak tanımlanan bu güvenlik açığının maksimum CVSS 3.1 puanı 10,0'dır. Ulusal Güvenlik Açığı"
   },
   {
-   "id": "c9899a966a9b",
+   "id": "c9d331df9f5c",
    "tarih": "2026-12-08",
-   "kaynak": "Wccftech",
-   "baslik": "Geoff Keighley’s The Game Awards 2026 Could Host the Back 4 Blood 2 Reveal, With a Closed Beta Test Already Spotted on SteamDB",
-   "url": "https://wccftech.com/back-4-blood-2-reveal-the-game-awards-2026-steamdb-closed-beta/",
-   "ozet": "Back 4 Blood 2 is real. It's been more than two years since we reported that a sequel to the zombie co-op action game was spotted on the resume of actor Jesse Hutch. The project was listed as Gobi 2, and, given that the first installment was codenamed Gobi, fans immediately guessed it was a sequel. ",
+   "kaynak": "GBHackers",
+   "baslik": "Australia Post Data Breach Exposes Personal Information of Over 5 Million Australians",
+   "url": "https://gbhackers.com/australia-post-data-breach/",
+   "ozet": "Australia Post has reported a cyberattack that compromised the personal information of approximately 5 million customers, including both sender and recipient details, as well as employment records for 335,000 current and former employees. The government-owned postal service revealed that an unauthor",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Geoff Keighley’in düzenleyeceği The Game Awards 2026’da Back 4 Blood 2’nin tanıtımı yapılabilir; SteamDB’de kapalı beta testi şimdiden tespit edildi",
-   "ozetTr": "Back 4 Blood 2 gerçekten var. Bu zombi temalı kooperatif aksiyon oyununun devam oyununun, aktör Jesse Hutch’ın özgeçmişinde görüldüğünü haber yaptığımızdan bu yana iki yıldan fazla zaman geçti. Proje, “Gobi 2” olarak listelenmişti ve ilk oyunun kod adının “Gobi” olduğu göz önüne alındığında, hayranlar bunun bir devam oyunu olduğunu hemen tahmin etmişti. "
+   "kategori": "Veri İhlali",
+   "baslikTr": "Avustralya Postası’ndaki Veri İhlali, 5 Milyondan Fazla Avustralyalının Kişisel Bilgilerini Açığa Çıkardı",
+   "ozetTr": "Australia Post, hem gönderen hem de alıcı bilgilerini içeren yaklaşık 5 milyon müşterinin kişisel bilgilerinin yanı sıra 335.000 mevcut ve eski çalışanın istihdam kayıtlarının ele geçirildiği bir siber saldırı bildirdi. Devlete ait posta hizmeti, yetkisiz bir kişinin..."
   },
   {
    "id": "c3fe628fed1f",
@@ -213,6 +261,30 @@
    "kategori": "Veri İhlali",
    "baslikTr": "DoorDash Veri İhlalinden 274 Milyon E-posta Potansiyel Olarak Etkilenmiş Olabilir",
    "ozetTr": "Bir siber saldırgan, DoorDash’ten çalındığı iddia edilen 6,9 milyon kayıttan oluşan bir örnek yayınladı. “DoorDash Veri İhlalinden Dolayı 274 Milyon E-posta Etkilenmiş Olabilir” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
+   "id": "bdf1b59d2a8e",
+   "tarih": "2026-12-08",
+   "kaynak": "GBHackers",
+   "baslik": "North Korean Hackers Use Fake PDF Documents to Take Over Computers in Japan",
+   "url": "https://gbhackers.com/fake-pdf-documents/",
+   "ozet": "North Korea-linked threat actors are using fake PDF documents as lures to compromise computers in Japan and the wider region. The tactic is a long-running part of Pyongyang&#8217;s espionage toolkit. Recent research shows it is growing more automated and more tailored to Japanese-speaking targets. R",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Kuzey Koreli Bilgisayar Korsanları, Japonya’daki Bilgisayarları Ele Geçirmek İçin Sahte PDF Belgeleri Kullanıyor",
+   "ozetTr": "Kuzey Kore ile bağlantılı siber tehdit aktörleri, Japonya ve daha geniş bölgedeki bilgisayarları ele geçirmek için sahte PDF belgelerini yem olarak kullanıyor. Bu taktik, Pyongyang’ın casusluk araç setinin uzun süredir bir parçasıdır. Son araştırmalar, bu taktiğin giderek daha otomatik hale geldiğini ve Japonca konuşan hedeflere daha özel olarak uyarlanmakta olduğunu gösteriyor. R"
+  },
+  {
+   "id": "b31430f5926e",
+   "tarih": "2026-12-08",
+   "kaynak": "SecurityWeek",
+   "baslik": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "ozet": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "HashiCorp, siber saldırının ardından yazılım sürümlerini kısıtladı",
+   "ozetTr": "Saldırganlar, sürümleri imzalamak ve yayınlamak için kullanılabilecek kimlik bilgileri de dahil olmak üzere gizli bilgileri çalmak amacıyla iki HashiCorp bot hesabını kötüye kullandılar. “HashiCorp, Siber Saldırı Sonrası Yazılım Sürümlerini Kısıtladı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
    "id": "b2fc4fa53f79",
@@ -239,18 +311,6 @@
    "ozetTr": "WhatsApp, Ağustos ayında duyurulan sınırlı beta sürümünün ardından “Dolandırıcılık Uyarısı” özelliğini kullanıma sunmaya başladı. Bu isteğe bağlı özellik, kullanıcının rehberinde bulunmayan kişilerden gelen mesajları kontrol eder ve bir mesaj bilinen bir dolandırıcılık örneğine benzediğinde alıcıyı uyarır. Uyarı, sohbeti geçici olarak durdurur ve alıcıya daha fazla bilgi sunar."
   },
   {
-   "id": "aedf063f5544",
-   "tarih": "2026-12-08",
-   "kaynak": "GBHackers",
-   "baslik": "Fortra Releases Cobalt Strike 4.13.1 and Announces License Reissuance Following Security Incident",
-   "url": "https://gbhackers.com/fortra-license-reissuance-following-security-incident/",
-   "ozet": "Fortra announced the release of Cobalt Strike version 4.13.1 and began reissuing licenses to all customers. This follows the company taking its download server offline and revoking existing keys. Fortra characterized the incident as an AI-driven cybersecurity event, although it did not provide detai",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Fortra, Cobalt Strike 4.13.1 sürümünü yayınladı ve güvenlik olayının ardından lisansların yeniden düzenlendiğini duyurdu",
-   "ozetTr": "Fortra, Cobalt Strike 4.13.1 sürümünün piyasaya sürüldüğünü duyurdu ve tüm müşterilere lisansları yeniden vermeye başladı. Bu gelişme, şirketin indirme sunucusunu devre dışı bırakması ve mevcut anahtarları iptal etmesinin ardından gerçekleşti. Fortra, bu olayı yapay zeka kaynaklı bir siber güvenlik olayı olarak nitelendirdi, ancak ayrıntılı bilgi vermedi."
-  },
-  {
    "id": "ae9cbd6db63c",
    "tarih": "2026-12-08",
    "kaynak": "Help Net Security",
@@ -261,6 +321,18 @@
    "kategori": "Genel",
    "baslikTr": "Arctic Wolf’un yeni incelemesi, güvenlik ekiplerinin kuantum riskini değerlendirmesine yardımcı oluyor",
    "ozetTr": "Arctic Wolf, kuruluşların kuantum sonrası kriptografiye (PQC) geçiş için pratik bir yol haritası oluşturmalarına yardımcı olmak üzere tasarlanmış yeni bir durum değerlendirme çözümü olan “Kuantum Bilişim Hazırlık Değerlendirmesi”ni duyurdu. Kuantum bilişim alanındaki gelişmeler devam ederken ve federal kurumlar bu teknolojinin benimsenmesinin hızlandırılmasını talep ederken"
+  },
+  {
+   "id": "ad8b2f93c1ec",
+   "tarih": "2026-12-08",
+   "kaynak": "Hackread",
+   "baslik": "Fraud Moves at Machine Speed Now. Compliance Is Learning to Match It.",
+   "url": "https://hackread.com/fraud-moves-machine-speed-compliance-learning-match/",
+   "ozet": "AI-powered crypto scams are accelerating fraud, forcing exchanges and financial institutions to adopt real-time detection, prevention and compliance tools.",
+   "grup": "Genel",
+   "kategori": "Regülasyon",
+   "baslikTr": "Dolandırıcılık Artık Makine Hızında İlerliyor. Mevzuata Uyum da Buna Ayak Uydurmayı Öğreniyor.",
+   "ozetTr": "Yapay zeka destekli kripto dolandırıcılıkları, dolandırıcılık vakalarını hızlandırmakta ve borsaları ile finans kurumlarını gerçek zamanlı tespit, önleme ve uyum araçlarını benimsemeye zorlamaktadır."
   },
   {
    "id": "a64ad851e654",
@@ -299,30 +371,6 @@
    "ozetTr": "Yapay zeka alanındaki öncü modellerden birinin kriptanalitik alanda bir atılım gerçekleştirdiğine dair söylentiler dolaşıyor. Bu arada, yeni kurulan Kriptografi Olayları İnceleme Grubu (CIRG), yapay zeka sistemleri tarafından ortaya çıkarılan tüm kriptanalitik sonuçları inceleyecek. İsim listesi, bu grubun ne tür sonuçlar beklediğini ima ediyor:"
   },
   {
-   "id": "93f9ff970177",
-   "tarih": "2026-12-08",
-   "kaynak": "GBHackers",
-   "baslik": "Nestlé Faces $80 Million Ransom Demand as Hackers Threaten to Leak 360,000 Files",
-   "url": "https://gbhackers.com/nestle-faces-80-million-ransom-demand/",
-   "ozet": "Nestlé is investigating a potential cybersecurity incident after a group calling itself Emperador claimed it stole 360,000 files from the Swiss food and beverage company. The group is demanding an $80 million ransom in Bitcoin or Monero and has threatened to publish the stolen data by December 26, 2",
-   "grup": "Genel",
-   "kategori": "Fidye Yazılımı",
-   "baslikTr": "Hackerlar 360.000 dosyayı sızdırmakla tehdit ederken Nestlé, 80 milyon dolarlık fidye talebiyle karşı karşıya",
-   "ozetTr": "Kendisini Emperador olarak adlandıran bir grubun, İsviçreli gıda ve içecek şirketinden 360.000 dosya çaldığını iddia etmesinin ardından Nestlé, olası bir siber güvenlik olayını araştırıyor. Grup, Bitcoin veya Monero cinsinden 80 milyon dolarlık fidye talep ediyor ve çalınan verileri 26 Aralık’a kadar yayınlamakla tehdit ediyor, 2"
-  },
-  {
-   "id": "90ddedb1d263",
-   "tarih": "2026-12-08",
-   "kaynak": "Help Net Security",
-   "baslik": "Most risky AI agent behavior needs no attacker",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/risky-ai-agent-permissions/",
-   "ozet": "Most of the trouble with AI agents at work starts without an attacker. Agents take shortcuts with permissions they were legitimately given, and Pluto Security&#8217;s data shows how common that is and how often the safety prompts are off. The same data leaves two questions open: whether non-develope",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "En riskli yapay zeka ajanı davranışlarının çoğu, bir saldırgana ihtiyaç duymaz",
-   "ozetTr": "İş ortamındaki yapay zeka ajanlarıyla ilgili sorunların çoğu, bir saldırganın müdahalesi olmadan başlıyor. Ajanlar, kendilerine meşru olarak verilen izinleri kullanarak kestirme yollara başvuruyor ve Pluto Security’nin verileri, bunun ne kadar yaygın olduğunu ve güvenlik uyarılarının ne sıklıkla devre dışı bırakıldığını ortaya koyuyor. Aynı veriler iki soruyu da gündeme getiriyor: geliştirici olmayanların"
-  },
-  {
    "id": "8ca80c056943",
    "tarih": "2026-12-08",
    "kaynak": "The Hacker News",
@@ -347,18 +395,6 @@
    "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Pazartesi günü devlet kurumlarına, aktif olarak istismar edilen bir Exchange Server güvenlik açığını gidermeleri talimatını verdi. [...]"
   },
   {
-   "id": "8405656b4e7b",
-   "tarih": "2026-12-08",
-   "kaynak": "Help Net Security",
-   "baslik": "iProov adds verified human approval for high-risk AI agent actions",
-   "url": "https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/",
-   "ozet": "iProov has announced the availability of a new capability in the iProov Workforce Solution Suite enabling a verified human to approve high-risk actions taken by AI agents. Each approval creates independently verifiable proof that a specific, authorized person approved a specific action, so enterpris",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "iProov, yüksek riskli yapay zeka ajanı eylemleri için doğrulanmış insan onayı ekliyor",
-   "ozetTr": "iProov, iProov Workforce Solution Suite’te, doğrulanmış bir kişinin yapay zeka ajanları tarafından gerçekleştirilen yüksek riskli eylemleri onaylamasına olanak tanıyan yeni bir özelliğin kullanıma sunulduğunu duyurdu. Her onay, belirli bir yetkili kişinin belirli bir eylemi onayladığına dair bağımsız olarak doğrulanabilir bir kanıt oluşturur; bu sayede işletmeler"
-  },
-  {
    "id": "7eb479489cad",
    "tarih": "2026-12-08",
    "kaynak": "Hackread",
@@ -381,6 +417,18 @@
    "kategori": "Genel",
    "baslikTr": "Güney Koreli pil üreticisi LG Energy Solution, siber saldırının ardından üretime yeniden başladı",
    "ozetTr": "Tesla ve General Motors gibi büyük otomobil üreticilerine tedarik sağlayan LG Energy Solution, bir “dış siber saldırı” tespit ettikten sonra sistemleri proaktif olarak devre dışı bıraktığını açıkladı. “Güney Koreli Pil Üreticisi LG Energy Solution, Siber Saldırı Sonrası Üretime Yeniden Başladı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
+   "id": "6e42c3d280e3",
+   "tarih": "2026-12-08",
+   "kaynak": "The Hacker News",
+   "baslik": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "ozet": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your we",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "2026’nın 5 Yapay Zeka Saldırısı: Web Sitenizde Şu An Neleri Test Etmelisiniz?",
+   "ozetTr": "Özet: 2026 yılında yapay zeka ajanları gerçek operasyonel faaliyetlerde bulundu. Başvuruları taradılar, güvenlik açıklarından yararlandılar ve veri hırsızlığına yardımcı oldular. Kampanyalar arasında insan katılımı değişiklik gösterdi. Bazı kampanyalarda, savunma amaçlı geliştirilmiş açık kaynaklı sızma testi araçları yeniden kullanıldı ve bu araçlar gerçek kuruluşlara yönlendirildi. Sizin..."
   },
   {
    "id": "6a72d12fd233",
@@ -419,28 +467,16 @@
    "ozetTr": "Australia Post, saldırganların 5 milyon müşterinin ve 335.000 mevcut ve eski çalışanın verilerini çalmasının ardından bir veri ihlalini açıkladı. [...]"
   },
   {
-   "id": "00a61c71635b",
+   "id": "053de5e9cbbe",
    "tarih": "2026-12-08",
    "kaynak": "The Hacker News",
-   "baslik": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-   "ozet": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat a",
-   "grup": "SAP",
-   "kategori": "Genel",
-   "baslikTr": "WhatsApp, Uçtan Uca Şifrelemeyi Koruyarak Cihaz Üzerinde Dolandırıcılık Tespit Özelliğini Hayata Geçiriyor",
-   "ozetTr": "Meta'ya ait WhatsApp, kullanıcıların dolandırıcılık olasılığı yüksek bir kişiden mesaj aldıklarında onları uyaran isteğe bağlı bir özellik olan “Dolandırıcılık Uyarısı”nı kullanıma sunmaya başladı. WhatsApp, bir blog gönderisinde “Dolandırıcılık Uyarısı, tanımadığınız birinden gelen bir mesajın dolandırıcılık olabileceği durumlarda sizi uyarır” dedi. \"Dolandırıcılık Uyarısı, sohbeti bir süreliğine askıya alacak ve"
-  },
-  {
-   "id": "00032581ffb5",
-   "tarih": "2026-12-08",
-   "kaynak": "SecurityWeek",
-   "baslik": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-   "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-   "ozet": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek.",
+   "baslik": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "ozet": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the ",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Hackerlar Veri Hırsızlığı İddia Ederken Nestlé Olası Bir Siber Saldırıyı Araştırıyor",
-   "ozetTr": "İki siber suç grubu, şirketten 987.000'den fazla çalışan ve iş ortağı kaydının çalındığını iddia etti. “Hackerlar Veri Hırsızlığını İddia Ederken Nestlé Olası Bir Siber Saldırıyı Soruşturuyor” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
+   "baslikTr": "Linux, 9 yıllık bir TCP bağlantı noktası ele geçirme açığı da dahil olmak üzere, 2 hafta içinde 2.300'den fazla CVE bildirimi yayınladı",
+   "ozetTr": "Linux çekirdeğinde dokuz yıldır var olan bir güvenlik açığı, ayrıcalıksız bir yerel kullanıcının başka bir kullanıcının hizmetinin dinleme durumunda olduğu bir TCP bağlantı noktasını ele geçirmesine olanak tanıyor; böylece o hizmete yönelik yeni bağlantılar saldırgana ulaşıyor. CVE-2026-143532 olarak takip edilen bu hata, çekirdeğin CVE listesinde "
   },
   {
    "id": "f8b0a0427ba3",
@@ -465,18 +501,6 @@
    "kategori": "Genel",
    "baslikTr": "Karar Ağacı: Herhangi Bir Algılama Kuralının Gerçekte Nasıl Çalıştığını Görün",
    "ozetTr": "Her SOC’nin, işe yarayan ancak kimsenin tam olarak açıklayamadığı algılama kuralları vardır. Artık başka bir yerde çalışan bir kişi tarafından yazılan bu kurallar, her yanlış pozitif sonucun ardından düzeltilmiş ve iç içe geçmiş mantık zincirlerinin onlarca satırına yayılmıştır. Bu tür kuralları satır satır okumak zaman alır ve gözden kaçan tek bir dal bile şu anlama gelebilir:"
-  },
-  {
-   "id": "ec95402e44e0",
-   "tarih": "2026-12-07",
-   "kaynak": "The Hacker News",
-   "baslik": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-   "ozet": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for yea",
-   "grup": "Genel",
-   "kategori": "Zararlı Yazılım",
-   "baslikTr": "Polonya Başbakanı, NSO Group’un Pegasus casus yazılımı aracılığıyla toplanan verilere tam erişim hakkına sahip olduğunu söyledi",
-   "ozetTr": "Polonya Başbakanı Donald Tusk geçen hafta, Pegasus casus yazılımının arkasındaki İsrailli şirket olan NSO Group’un, ülkenin eski iktidar partisinin kendisi ve ailesi de dahil olmak üzere siyasi muhalifleri gözetleyerek topladığı özel verilere tam erişim hakkına sahip olduğunu açıkladı. “Polonya yıllarca yönetildi…”"
   },
   {
    "id": "ec2a3338616e",
@@ -525,18 +549,6 @@
    "kategori": "Genel",
    "baslikTr": "Yapay zeka şifreleme araştırmaları, olası kısıtlamalar konusunda hükümet ile sektör arasında bir çatışmaya yol açıyor",
    "ozetTr": "Sektörün önde gelen isimleri ve bağımsız uzmanlar, araştırma denetimlerinin ulusal güvenliğe zarar vereceği konusunda ısrar ediyorlar."
-  },
-  {
-   "id": "d045c31613bf",
-   "tarih": "2026-12-07",
-   "kaynak": "The Hacker News",
-   "baslik": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "ozet": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\"",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Yapay Zeka Destekli Bir Hacker, Apereo CAS Sunucularına Sızdı ve Yaklaşık 9.000 MFA Gizli Bilgisini Çaldı",
-   "ozetTr": "Kimliği bilinmeyen bir siber tehdit aktörünün, büyük dil modeli (LLM) destekli bir iş akışından yararlanarak üç farklı kuruluşu hedef aldığı gözlemlenmiştir; her saldırı, bir öncekinden “daha hızlı ve teknik açıdan daha karmaşık” olmuştur. CrowdStrike Counter Adversary Operations (CAO) birimine göre, bu “insan yönlendirmeli ajan tabanlı saldırı”"
   },
   {
    "id": "ac8b0746c5c2",
@@ -597,18 +609,6 @@
    "kategori": "Genel",
    "baslikTr": "Büyük Dil Modellerinde Gizlilik İhlalleri",
    "ozetTr": "LLM’lerin gizlilik kurallarını düzenli olarak ihlal ettiği ortaya çıktı: Benzersiz ve izlenebilir gizli bilgiler içeren yaklaşık iki milyon yapay zeka komutunu yapay zeka sağlayıcılarına gönderdik, ardından bu gizli bilgilerin nerede ortaya çıktığını izledik. Bulgularımız, güvenlik ihlallerini, komut hırsızlığını ve müşteri verilerinin korunmasında yaygın başarısızlıkları ortaya çıkardı. Beş aylık bir süre boyunca"
-  },
-  {
-   "id": "4e84dd56b807",
-   "tarih": "2026-12-07",
-   "kaynak": "Hackread",
-   "baslik": "Phishing Emails Targeted 1Password Users Before Breach Disclosure",
-   "url": "https://hackread.com/phishing-emails-1password-users-breach-disclosure/",
-   "ozet": "KnowBe4 says 98% of the phishing emails it analysed arrived before 1Password disclosed its breach. Fake alerts sent users to fraudulent sign-in pages.",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Veri İhlalinin Açıklanmasından Önce 1Password Kullanıcılarını Hedef Alan Kimlik Avı E-postaları",
-   "ozetTr": "KnowBe4, analiz ettiği kimlik avı e-postalarının %98’inin, 1Password’ün veri ihlalini açıklamadan önce geldiğini belirtiyor. Sahte uyarılar, kullanıcıları dolandırıcı oturum açma sayfalarına yönlendirdi."
   },
   {
    "id": "167a8a0811fe",
