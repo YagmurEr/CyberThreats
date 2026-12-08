@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T14:19:28+00:00",
+ "guncelleme": "2026-12-08T21:25:11+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -71,6 +71,30 @@
    "ozetTr": "Bu, GIGABYTE’ın ilk üç modlu mini LED monitörünün piyasaya sürülmesinden yaklaşık altı ay sonra piyasaya çıkan ikinci üç modlu oyun monitörüdür. GIGABYTE, SuperSpeed IPS panelli G27Q26MT üç modlu monitörünü sessizce piyasaya sürdü; monitör, 720p çözünürlükte 400 Hz'e kadar yenileme hızı sunuyor. Popüler donanım ve çevre birimi üreticisi GIGA"
   },
   {
+   "id": "f41ac56b7102",
+   "tarih": "2026-12-08",
+   "kaynak": "Wccftech",
+   "baslik": "Fallout: New Vegas RTX Gets Improved Path Tracing Performance as Modder Sparkles Also Sneaks an Impressive Video Showcase of Fallout 4 RTX",
+   "url": "https://wccftech.com/fallout-new-vegas-rtx-path-tracing-performance-fallout-4-rtx/",
+   "ozet": "NVIDIA RTX Remix modder Sparkles (AKA Kim2091) has released a major update for Fallout: New Vegas RTX, the mod that brings path tracing to Obsidian Entertainment's RPG masterpiece. Fallout: New Vegas RTX launched publicly just one month and a half ago, and yet this update already brings it to versio",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Fallout: New Vegas RTX’te yol izleme performansı iyileştirildi; modder Sparkles ayrıca Fallout 4 RTX’in etkileyici bir tanıtım videosunu da paylaştı",
+   "ozetTr": "NVIDIA RTX Remix modcusu Sparkles (namı diğer Kim2091), Obsidian Entertainment’ın RPG şaheserine yol izleme özelliğini getiren Fallout: New Vegas RTX modu için önemli bir güncelleme yayınladı. Fallout: New Vegas RTX, sadece bir buçuk ay önce halka açık olarak piyasaya sürülmüştü; ancak bu güncellemeyle oyun şimdiden sürüm"
+  },
+  {
+   "id": "f23c3711b38b",
+   "tarih": "2026-12-08",
+   "kaynak": "Wccftech",
+   "baslik": "Guild Wars 3 Rewards Can Be Earned Starting Now in Guild Wars 2, and Some Hall of Monuments Achievements Even Count Retroactively",
+   "url": "https://wccftech.com/guild-wars-3-rewards-guild-wars-2-hall-of-monuments/",
+   "ozet": "ArenaNet has announced that the new Hall of Monuments is now available in Guild Wars 2, allowing players to unlock exclusive rewards and benefits for the upcoming Guild Wars 3, which is set to kick off its beta in Fall 2027 on PC and PlayStation 5. The new Hall of Monuments panel is available direct",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Guild Wars 3 ödülleri artık Guild Wars 2’de kazanılmaya başlandı ve bazı Anıtlar Salonu başarıları geriye dönük olarak da sayılıyor",
+   "ozetTr": "ArenaNet, Guild Wars 2’de yeni Anıtlar Salonu’nun artık kullanıma açıldığını duyurdu. Bu sayede oyuncular, 2027 sonbaharında PC ve PlayStation 5 platformlarında beta aşamasına geçmesi planlanan Guild Wars 3 için özel ödüller ve avantajlar kazanabilecekler. Yeni Anıtlar Salonu paneli doğrudan erişime açık"
+  },
+  {
    "id": "f003afd8453f",
    "tarih": "2026-12-08",
    "kaynak": "Wccftech",
@@ -107,16 +131,16 @@
    "ozetTr": "Google, Android’in bir sonraki büyük sürümünün önizlemesini yayınlayarak, temassız ödemelere yönelik değişiklikleri ve Skia 2D grafik kütüphanesinde Rust tabanlı bir PNG kodekini özetledi. Android 18’e gelecek en önemli güncellemelerden biri, yakın alan iletişimi (NFC) aktarımına karşı koruma önlemlerinin getirilmesidir."
   },
   {
-   "id": "edc56b341d85",
+   "id": "ed639c0bb888",
    "tarih": "2026-12-08",
-   "kaynak": "Wccftech",
-   "baslik": "Colorful Teases Its Next-Gen Z990 Motherboards in iGame Vulcan, Ultra & Battle-AX Flavors – Built for Intel Core Ultra 4 with Enhanced Power & Cooling",
-   "url": "https://wccftech.com/colorful-teases-next-gen-z990-motherboards-igame-vulcan-ultra-battle-ax/",
-   "ozet": "Colorful is the latest motherboard maker to unveil its next-gen Z990 motherboards designed for Intel's Nova Lake \"Core Ultra 4\" Desktop CPUs. Colorful Says Its Intel 900-Series Motherboards, Including Flagship Z990 Designs, For Nova Lake CPUs Arrive In Q1 2027 Motherboard makers are slowly revealing",
+   "kaynak": "SecurityWeek",
+   "baslik": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+   "ozet": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &amp; Agricultural Cybersecurity a",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Colorful, iGame Vulcan, Ultra ve Battle-AX serilerindeki yeni nesil Z990 anakartlarını tanıttı – Intel Core Ultra 4 için tasarlanmış, gelişmiş güç ve soğutma özelliklerine sahip",
-   "ozetTr": "Colorful, Intel’in Nova Lake “Core Ultra 4” masaüstü işlemcileri için tasarlanan yeni nesil Z990 anakartlarını tanıtan en son anakart üreticisi oldu. Colorful, Nova Lake işlemciler için amiral gemisi Z990 tasarımlarını da içeren Intel 900 Serisi anakartlarının 2027'nin ilk çeyreğinde piyasaya çıkacağını duyurdu. Anakart üreticileri yavaş yavaş ürünlerini tanıtmaya başlıyor"
+   "baslikTr": "Gıda Tedarik Zincirine Yönelik Siber Saldırılar: Soğutma Sistemlerine Yönelik Saldırılar, Yapay Zeka ve Tarımda Siber Güvenlik",
+   "ozetTr": "Tarım sektörü giderek daha bağlantılı ve otomatik hale geldikçe, siber güvenlik artık sadece bir BT sorunu olmaktan çıkmıştır. Bu konu, gıda güvenliği, operasyonel dayanıklılık ve ulusal güvenliğin kritik bir bileşenidir. “Gıda Tedarik Zincirine Yönelik Siber Saldırılar: Soğutma Sistemlerine Yönelik Saldırılar, Yapay Zeka ve Tarımsal Siber Güvenlik” başlıklı yazı..."
   },
   {
    "id": "ed1f8fe910b0",
@@ -167,6 +191,18 @@
    "ozetTr": "Microsoft araştırmacıları, Windows’u geliştiren ve test eden iş akışına bir yapay zeka ajanları ekibini dahil ettiler; bu ajanlar, artık CVE numaralarına sahip olan 225 adet daha önce bilinmeyen Windows güvenlik açığı tespit etti. Bunlardan biri olan CVE-2026-33827, tcpip.sys dosyasında, çekirdeğin IPv4 kaynak adreslerini işleme sürecinde ortaya çıkan bir \"use-after-free\" güvenlik açığıdır."
   },
   {
+   "id": "e6916d1668e2",
+   "tarih": "2026-12-08",
+   "kaynak": "SecurityWeek",
+   "baslik": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+   "ozet": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft&#8217;s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek.",
+   "grup": "Microsoft",
+   "kategori": "Zafiyet",
+   "baslikTr": "Microsoft’un Aralık ayı yamaları 1.300 güvenlik açığını giderdi, ancak Exchange’deki sıfır gün güvenlik açığını gidermedi",
+   "ozetTr": "En son “Patch Tuesday” güncellemeleriyle giderilen güvenlik açıklarından ikisi kamuoyuna açıklandı. “Microsoft’un Aralık Ayı Yamaları 1.300 Güvenlik Açığını Giderdi, Ancak Exchange Sıfır Günü Açığını Gideremedi” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
    "id": "e59b3ee98f8e",
    "tarih": "2026-12-08",
    "kaynak": "GBHackers",
@@ -177,18 +213,6 @@
    "kategori": "Zafiyet",
    "baslikTr": "Microsoft, Güncelliğini Yitirmiş Windows Cihazlarının 2027 Yılında Güvenlik Güncellemeleri Almayı Durduracağı Konusunda Uyardı",
    "ozetTr": "Microsoft, güncel olmayan Windows cihazlarının, yakında gerçekleşecek sertifika yenilemesi için gerekli güvenlik güncellemelerini yüklemedikleri takdirde 2027 yılında Windows Update’e erişimlerini kaybedecekleri konusunda uyarıda bulundu. Sertifikaların geçerlilik süreleri 17 Mayıs ve 19 Haziran 2027’de sona erecek. Sertifikaların geçerlilik süreleri dolduğunda, etkilenen cihazlar artık herhangi bir güncelleme almayacak"
-  },
-  {
-   "id": "e3eff0cbfaca",
-   "tarih": "2026-12-08",
-   "kaynak": "Wccftech",
-   "baslik": "A $1,000 CORSAIR VENGEANCE DDR5 RAM Kit Was Sent To Buyer Directly From Company In Crumpled Paper; Customer Sarcastically Calls It A “Premium Delivery Experience”",
-   "url": "https://wccftech.com/buyer-orders-64gb-corsair-ddr5-ram-receives-crumpled-paper-mailbox-delivery/",
-   "ozet": "Considering how ludicrously pricey DRAM has become, with a 64GB DDR5 CORSAIR VENGEANCE kit going for $999.99 on online retailers like Amazon, it’s pretty much mandatory for the manufacturer to package the product in a plethora of protective bubble wrap or some thoughtful packaging. Unfortunately, on",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "1.000 dolarlık bir CORSAIR VENGEANCE DDR5 RAM kiti, şirket tarafından alıcıya doğrudan buruşuk bir kağıt içinde gönderildi; müşteri bunu alaycı bir şekilde “birinci sınıf teslimat deneyimi” olarak nitelendirdi",
-   "ozetTr": "DRAM’ın ne kadar gülünç derecede pahalı hale geldiği düşünüldüğünde – örneğin Amazon gibi çevrimiçi perakendecilerde 64 GB’lık bir DDR5 CORSAIR VENGEANCE kiti 999,99 dolara satılıyor – üreticinin ürünü bol miktarda koruyucu kabarcık sargısı ya da özenle tasarlanmış bir ambalajla paketlemesi neredeyse zorunludur. Ne yazık ki,"
   },
   {
    "id": "df9f55e1ceb9",
@@ -213,6 +237,18 @@
    "kategori": "Veri İhlali",
    "baslikTr": "Woolworths, yeni bir güvenlik ihlali sonrasında web sitesini ve çevrimiçi alışveriş hizmetini kapattı",
    "ozetTr": "Avustralya'nın en büyük süpermarket zincirini işleten perakende devi Woolworths, yeni bir güvenlik ihlali sonrasında web sitesini ve çevrimiçi alışveriş hizmetini kapatmıştır. [...]"
+  },
+  {
+   "id": "d366bcc09059",
+   "tarih": "2026-12-08",
+   "kaynak": "SecurityWeek",
+   "baslik": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+   "ozet": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Kora Security, 20 milyon dolarlık fonla gizlilik modundan çıktı",
+   "ozetTr": "Bu siber güvenlik girişimi, sahada görev yapan mühendisleri, özel bir yapay zeka ajanı geliştirici ve değerlendirme altyapısıyla bir araya getiriyor. “Kora Security, 20 Milyon Dolarlık Fonla Gizlilik Modundan Çıktı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
   },
   {
    "id": "d17ec65392a2",
@@ -275,18 +311,6 @@
    "ozetTr": "Kuzey Kore ile bağlantılı siber tehdit aktörleri, Japonya ve daha geniş bölgedeki bilgisayarları ele geçirmek için sahte PDF belgelerini yem olarak kullanıyor. Bu taktik, Pyongyang’ın casusluk araç setinin uzun süredir bir parçasıdır. Son araştırmalar, bu taktiğin giderek daha otomatik hale geldiğini ve Japonca konuşan hedeflere daha özel olarak uyarlanmakta olduğunu gösteriyor. R"
   },
   {
-   "id": "b31430f5926e",
-   "tarih": "2026-12-08",
-   "kaynak": "SecurityWeek",
-   "baslik": "HashiCorp Restricts Software Releases Following Cyberattack",
-   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
-   "ozet": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "HashiCorp, siber saldırının ardından yazılım sürümlerini kısıtladı",
-   "ozetTr": "Saldırganlar, sürümleri imzalamak ve yayınlamak için kullanılabilecek kimlik bilgileri de dahil olmak üzere gizli bilgileri çalmak amacıyla iki HashiCorp bot hesabını kötüye kullandılar. “HashiCorp, Siber Saldırı Sonrası Yazılım Sürümlerini Kısıtladı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
    "id": "b2fc4fa53f79",
    "tarih": "2026-12-08",
    "kaynak": "BleepingComputer",
@@ -335,16 +359,28 @@
    "ozetTr": "Yapay zeka destekli kripto dolandırıcılıkları, dolandırıcılık vakalarını hızlandırmakta ve borsaları ile finans kurumlarını gerçek zamanlı tespit, önleme ve uyum araçlarını benimsemeye zorlamaktadır."
   },
   {
-   "id": "a64ad851e654",
+   "id": "a4adf45fc6d3",
    "tarih": "2026-12-08",
-   "kaynak": "SecurityWeek",
-   "baslik": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-   "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
-   "ozet": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&#038;A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek.",
+   "kaynak": "BleepingComputer",
+   "baslik": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "ozet": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Siber Güvenlik Sektöründe Birleşme ve Satın Almalar Özeti: Kasım 2026’da Açıklanan 31 Anlaşma",
-   "ozetTr": "CrowdStrike, Palo Alto Networks, IBM, Cogent ve Cohere, önemli siber güvenlik anlaşmaları yaptıklarını duyurdu. “Siber Güvenlik Birleşme ve Satın Alma Özeti: Kasım 2026’da Duyurulan 31 Anlaşma” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+   "baslikTr": "Nestlé, iki hacker grubunun üstlendiği siber saldırıyı araştırıyor",
+   "ozetTr": "İsviçreli gıda ve içecek devi Nestlé, iki siber suç grubunun şirketin sistemlerine sızdıklarını ve kurumsal verileri çaldıklarını iddia etmesinin ardından bir siber güvenlik olayını araştırıyor. [...]"
+  },
+  {
+   "id": "a4097a314387",
+   "tarih": "2026-12-08",
+   "kaynak": "The Hacker News",
+   "baslik": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "ozet": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspi",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Bulut Altyapı Sağlayıcısı Latitude, Güvenlik Olayının Ardından Sanal Makineleri Kapatıp Kimlik Bilgilerinin Düzenli Olarak Değiştirilmesini Önerdi",
+   "ozetTr": "Bulut altyapı sağlayıcısı Latitude.sh, bir güvenlik olayını soruştururken müşterilerin sanal makinelerine erişimini askıya aldı ve yönetim hizmetlerini devre dışı bıraktı. Şirket, tüm müşterilerine kök şifrelerini değiştirmelerini, SSH anahtarlarını kontrol etmelerini, saklanan gizli bilgileri yenilemelerini ve şüpheli durumlara karşı dikkatli olmalarını söyledi."
   },
   {
    "id": "9c9003637ea2",
@@ -371,6 +407,18 @@
    "ozetTr": "Yapay zeka alanındaki öncü modellerden birinin kriptanalitik alanda bir atılım gerçekleştirdiğine dair söylentiler dolaşıyor. Bu arada, yeni kurulan Kriptografi Olayları İnceleme Grubu (CIRG), yapay zeka sistemleri tarafından ortaya çıkarılan tüm kriptanalitik sonuçları inceleyecek. İsim listesi, bu grubun ne tür sonuçlar beklediğini ima ediyor:"
   },
   {
+   "id": "8eda00cb7d4d",
+   "tarih": "2026-12-08",
+   "kaynak": "BleepingComputer",
+   "baslik": "Texas Workforce Commission down for days amid account hijack reports",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "ozet": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA ",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Hesap ele geçirilme iddiaları üzerine Teksas İşgücü Komisyonu’nun sistemi günlerdir erişime kapalı",
+   "ozetTr": "Teksas İşgücü Komisyonu (TWC), “acil bakım” gerekçesiyle işsizlik yardımı portalını ve diğer çevrimiçi sistemlerini günlerdir kapalı tutuyor. Bu kesinti, Teksas sakinlerinin saldırganların gece boyunca hesaplarını ele geçirerek e-posta adreslerini, banka bilgilerini ve çok faktörlü kimlik doğrulama (MFA) ayarlarını değiştirdiğine dair bildirimlerinin ardından meydana geldi. "
+  },
+  {
    "id": "8ca80c056943",
    "tarih": "2026-12-08",
    "kaynak": "The Hacker News",
@@ -395,6 +443,18 @@
    "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Pazartesi günü devlet kurumlarına, aktif olarak istismar edilen bir Exchange Server güvenlik açığını gidermeleri talimatını verdi. [...]"
   },
   {
+   "id": "7f046b1ff834",
+   "tarih": "2026-12-08",
+   "kaynak": "Hackread",
+   "baslik": "South Africa’s Transnet Port Terminals Run at 70% Capacity After Cyberattack",
+   "url": "https://hackread.com/south-africa-transnet-port-terminals-cyberattack/",
+   "ozet": "South Africa’s Transnet resumed cargo handling at all five container terminals after a cyberattack, but operations remain at roughly 70% of capacity.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Güney Afrika’daki Transnet Liman Terminalleri, siber saldırının ardından %70 kapasiteyle çalışıyor",
+   "ozetTr": "Güney Afrika’nın Transnet şirketi, bir siber saldırının ardından beş konteyner terminalinin tamamında yük elleçleme faaliyetlerini yeniden başlattı; ancak operasyonlar hâlâ kapasitenin yaklaşık %70’inde devam ediyor."
+  },
+  {
    "id": "7eb479489cad",
    "tarih": "2026-12-08",
    "kaynak": "Hackread",
@@ -407,16 +467,16 @@
    "ozetTr": "Durabl’ın, dosya izleme, Claude Code Security ve WAF etkinliklerini kullanarak WordPress saldırılarını araştırmaya nasıl yardımcı olduğunu ve güvenlik açıklarını tespit edip giderdiğini öğrenin."
   },
   {
-   "id": "723b6ba42dcb",
+   "id": "7553aa309634",
    "tarih": "2026-12-08",
-   "kaynak": "SecurityWeek",
-   "baslik": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-   "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-   "ozet": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek.",
+   "kaynak": "The Hacker News",
+   "baslik": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+   "ozet": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike downloa",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Güney Koreli pil üreticisi LG Energy Solution, siber saldırının ardından üretime yeniden başladı",
-   "ozetTr": "Tesla ve General Motors gibi büyük otomobil üreticilerine tedarik sağlayan LG Energy Solution, bir “dış siber saldırı” tespit ettikten sonra sistemleri proaktif olarak devre dışı bıraktığını açıkladı. “Güney Koreli Pil Üreticisi LG Energy Solution, Siber Saldırı Sonrası Üretime Yeniden Başladı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
+   "baslikTr": "Fortra, Yapay Zeka Destekli Bir Siber Saldırı Bildiriminin Ardından Mevcut Tüm Cobalt Strike Lisans Anahtarlarını İptal Etti",
+   "ozetTr": "Fortra, yapay zeka (AI) kaynaklı bir “siber güvenlik olayı” olarak nitelendirdiği olayın ardından, mevcut tüm Cobalt Strike lisans anahtarlarını iptal etme kararı aldı. Olayla ilgili soruşturma halen devam etmekte olsa da, şirket, müşteri bilgilerinin veya Cobalt Strike indirmelerinin"
   },
   {
    "id": "6e42c3d280e3",
@@ -431,52 +491,52 @@
    "ozetTr": "Özet: 2026 yılında yapay zeka ajanları gerçek operasyonel faaliyetlerde bulundu. Başvuruları taradılar, güvenlik açıklarından yararlandılar ve veri hırsızlığına yardımcı oldular. Kampanyalar arasında insan katılımı değişiklik gösterdi. Bazı kampanyalarda, savunma amaçlı geliştirilmiş açık kaynaklı sızma testi araçları yeniden kullanıldı ve bu araçlar gerçek kuruluşlara yönlendirildi. Sizin..."
   },
   {
-   "id": "6a72d12fd233",
+   "id": "6db162d8f4f6",
    "tarih": "2026-12-08",
-   "kaynak": "BleepingComputer",
-   "baslik": "AARP takes systems offline over AI-related security concerns",
-   "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-   "ozet": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "AARP, yapay zeka ile ilgili güvenlik endişeleri nedeniyle sistemlerini çevrimdışı hale getirdi",
-   "ozetTr": "AARP, yapay zeka alanında yaşanan ve kendi ifadesiyle “hızlı” değişiklikler karşısında güvenlik önlemlerini güçlendirmek amacıyla bazı çevrimiçi sistemlerini devre dışı bıraktı; bu durum, üyelerin hesaplarına ve hizmetlere erişimini aksattı. [...]"
-  },
-  {
-   "id": "3da0b34c8060",
-   "tarih": "2026-12-08",
-   "kaynak": "The Hacker News",
-   "baslik": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has be",
+   "kaynak": "Dark Reading",
+   "baslik": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
+   "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+   "ozet": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
    "grup": "Microsoft",
-   "kategori": "Zafiyet",
-   "baslikTr": "CISA, hackerların e-posta hesaplarını hedef almak için istismar ettiği kritik bir Microsoft Exchange güvenlik açığına ilişkin uyarıda bulundu",
-   "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), Pazartesi günü, aktif olarak istismar edildiğine dair kanıtlara dayanarak, Microsoft Exchange’i etkileyen kritik bir güvenlik açığını “Bilinen İstismar Edilen Güvenlik Açıkları” (KEV) kataloğuna ekledi. CVE-2026-145693 (CVSS puanı: 9,3) olarak takip edilen bu güvenlik açığı,"
+   "kategori": "Genel",
+   "baslikTr": "Hazır, Başla, Düzelt! Outlook Kesintisinden ve Ötesinden Alınacak Dersler",
+   "ozetTr": "Artan kesintiler ve uzayan hizmet dışı kalma süreleri karşısında, siber güvenlik uzmanları, güvenlik operasyon ekiplerinin bu “yeni normal”in hızına nasıl ayak uydurabilecekleri konusunda görüşlerini paylaşıyor."
   },
   {
-   "id": "1163ce3ad3d7",
+   "id": "49266fdc9fd1",
    "tarih": "2026-12-08",
-   "kaynak": "BleepingComputer",
-   "baslik": "Australia Post discloses data breach affecting 5 million customers",
-   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "ozet": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "Australia Post, 5 milyon müşteriyi etkileyen veri ihlalini açıkladı",
-   "ozetTr": "Australia Post, saldırganların 5 milyon müşterinin ve 335.000 mevcut ve eski çalışanın verilerini çalmasının ardından bir veri ihlalini açıkladı. [...]"
-  },
-  {
-   "id": "053de5e9cbbe",
-   "tarih": "2026-12-08",
-   "kaynak": "The Hacker News",
-   "baslik": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-   "ozet": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the ",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "White House pushes regulators to boost voluntary cybersecurity information sharing",
+   "url": "https://www.cybersecuritydive.com/news/cybersecurity-information-sharing-white-house-memo-voluntary-regulators/876699/",
+   "ozet": "The government is worried it doesn&rsquo;t know enough about mounting threats &mdash; a problem that could worsen if a key law expires.",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Linux, 9 yıllık bir TCP bağlantı noktası ele geçirme açığı da dahil olmak üzere, 2 hafta içinde 2.300'den fazla CVE bildirimi yayınladı",
-   "ozetTr": "Linux çekirdeğinde dokuz yıldır var olan bir güvenlik açığı, ayrıcalıksız bir yerel kullanıcının başka bir kullanıcının hizmetinin dinleme durumunda olduğu bir TCP bağlantı noktasını ele geçirmesine olanak tanıyor; böylece o hizmete yönelik yeni bağlantılar saldırgana ulaşıyor. CVE-2026-143532 olarak takip edilen bu hata, çekirdeğin CVE listesinde "
+   "baslikTr": "Beyaz Saray, düzenleyici kurumları siber güvenlik konusunda gönüllü bilgi paylaşımını artırmaya teşvik ediyor",
+   "ozetTr": "Hükümet, giderek artan tehditler hakkında yeterince bilgi sahibi olmadığından endişe duyuyor — bu sorun, önemli bir yasanın süresi dolması halinde daha da kötüleşebilir."
+  },
+  {
+   "id": "42e11bb13dde",
+   "tarih": "2026-12-08",
+   "kaynak": "Dark Reading",
+   "baslik": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+   "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+   "ozet": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Mirai'nin IoT/OT Tehditlerindeki Hakimiyeti, Süregelen Güvenlik Açıklarını Ortaya Çıkarıyor",
+   "ozetTr": "On yıllık geçmişi olan bu botnet, son 12 aylık dönemde uç cihazlara yönelik benzersiz yüklerin %92,9’unu oluşturdu ve bu durum, ekosistemdeki temel zayıflıkları ortaya koydu."
+  },
+  {
+   "id": "2cdd4fe5510b",
+   "tarih": "2026-12-08",
+   "kaynak": "Hackread",
+   "baslik": "Researchers Flag 301 Accounts in Online Trade of Unauthorised Weight Loss Drugs",
+   "url": "https://hackread.com/researchers-flag-sellers-online-weight-loss-drug-market/",
+   "ozet": "Vetric identifies 301 social media accounts selling weight loss drugs and injections across 4 countries, using coded listings and private chats to reach buyers.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Araştırmacılar, izinsiz zayıflama ilaçlarının çevrimiçi ticaretinde 301 hesabı tespit etti",
+   "ozetTr": "Vetric, 4 ülkede kilo verme ilaçları ve enjeksiyonları satan 301 sosyal medya hesabını tespit etti; bu hesaplar, alıcılara ulaşmak için şifreli ilanlar ve özel sohbetler kullanıyordu."
   },
   {
    "id": "f8b0a0427ba3",
@@ -501,18 +561,6 @@
    "kategori": "Genel",
    "baslikTr": "Karar Ağacı: Herhangi Bir Algılama Kuralının Gerçekte Nasıl Çalıştığını Görün",
    "ozetTr": "Her SOC’nin, işe yarayan ancak kimsenin tam olarak açıklayamadığı algılama kuralları vardır. Artık başka bir yerde çalışan bir kişi tarafından yazılan bu kurallar, her yanlış pozitif sonucun ardından düzeltilmiş ve iç içe geçmiş mantık zincirlerinin onlarca satırına yayılmıştır. Bu tür kuralları satır satır okumak zaman alır ve gözden kaçan tek bir dal bile şu anlama gelebilir:"
-  },
-  {
-   "id": "ec2a3338616e",
-   "tarih": "2026-12-07",
-   "kaynak": "Hackread",
-   "baslik": "Public Wi-Fi Risks: What Attackers Can Actually Do and How to Stay Safe",
-   "url": "https://hackread.com/public-wi-fi-risks-what0attackers-do-how-to-stay-safe/",
-   "ozet": "Learn how to spot fake hotspots, what HTTPS protects and which settings reduce public Wi-Fi risks when you connect at airports, hotels or local cafés.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Halka Açık Wi-Fi Riskleri: Saldırganlar Gerçekte Neler Yapabilir ve Nasıl Güvende Kalınır?",
-   "ozetTr": "Havaalanlarında, otellerde veya yerel kafelerde bağlandığınızda sahte Wi-Fi ağlarını nasıl tespit edeceğinizi, HTTPS’nin neleri koruduğunu ve hangi ayarların halka açık Wi-Fi risklerini azalttığını öğrenin."
   },
   {
    "id": "ea24c16257a0",
@@ -544,11 +592,11 @@
    "kaynak": "Cybersecurity Dive",
    "baslik": "AI encryption research spurs government-industry clash over potential restrictions",
    "url": "https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/",
-   "ozet": "Industry titans and independent experts insist research controls would hurt national security.",
+   "ozet": "Industry heavyweights&nbsp;and independent experts insist research controls would hurt national security.",
    "grup": "Genel",
    "kategori": "Genel",
    "baslikTr": "Yapay zeka şifreleme araştırmaları, olası kısıtlamalar konusunda hükümet ile sektör arasında bir çatışmaya yol açıyor",
-   "ozetTr": "Sektörün önde gelen isimleri ve bağımsız uzmanlar, araştırma denetimlerinin ulusal güvenliğe zarar vereceği konusunda ısrar ediyorlar."
+   "ozetTr": "Sektörün önde gelen isimleri ve bağımsız uzmanlar, araştırma denetimlerinin ulusal güvenliğe zarar vereceği konusunda ısrarcı."
   },
   {
    "id": "ac8b0746c5c2",
@@ -580,23 +628,11 @@
    "kaynak": "Cybersecurity Dive",
    "baslik": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
    "url": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
-   "ozet": "Attackers say they stole nearly 3 million patient records spanning 169 gigabytes of data.",
+   "ozet": "Attackers said they stole nearly 3 million patient records spanning 169 gigabytes of data.",
    "grup": "Genel",
    "kategori": "Genel",
    "baslikTr": "Roche, ShinyHunters ile bağlantılı olduğu iddia edilen yeni ortaya çıkan bir grubun üstlendiği şüpheli siber saldırıyı araştırıyor",
-   "ozetTr": "Saldırganlar, 169 gigabaytlık veriyi içeren yaklaşık 3 milyon hasta kaydını çaldıklarını belirtiyorlar."
-  },
-  {
-   "id": "86e163fe928a",
-   "tarih": "2026-12-07",
-   "kaynak": "Hackread",
-   "baslik": "AI Calling and Consent: The Compliance Risks Businesses Miss",
-   "url": "https://hackread.com/ai-calling-consent-compliance-risks-businesses-miss/",
-   "ozet": "Learn how AI calling consent, TCPA compliance, written permissions and opt-out requirements help businesses avoid legal risks and regulatory violations.",
-   "grup": "Genel",
-   "kategori": "Regülasyon",
-   "baslikTr": "Yapay Zeka Destekli Arama ve Onay: İşletmelerin Gözden Kaçırdığı Uyum Riskleri",
-   "ozetTr": "Yapay zeka destekli arama izni, TCPA uyumu, yazılı izinler ve abonelikten çıkma gerekliliklerinin, işletmelerin yasal risklerden ve mevzuat ihlallerinden kaçınmasına nasıl yardımcı olduğunu öğrenin."
+   "ozetTr": "Saldırganlar, 169 gigabaytlık veriyi içeren yaklaşık 3 milyon hasta kaydını çaldıklarını söylediler."
   },
   {
    "id": "6200219baf10",
@@ -609,18 +645,6 @@
    "kategori": "Genel",
    "baslikTr": "Büyük Dil Modellerinde Gizlilik İhlalleri",
    "ozetTr": "LLM’lerin gizlilik kurallarını düzenli olarak ihlal ettiği ortaya çıktı: Benzersiz ve izlenebilir gizli bilgiler içeren yaklaşık iki milyon yapay zeka komutunu yapay zeka sağlayıcılarına gönderdik, ardından bu gizli bilgilerin nerede ortaya çıktığını izledik. Bulgularımız, güvenlik ihlallerini, komut hırsızlığını ve müşteri verilerinin korunmasında yaygın başarısızlıkları ortaya çıkardı. Beş aylık bir süre boyunca"
-  },
-  {
-   "id": "167a8a0811fe",
-   "tarih": "2026-12-07",
-   "kaynak": "Dark Reading",
-   "baslik": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-   "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-   "ozet": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "FBI: Artex, insan hızında alınacak kontrol önlemlerini beklemeyecek",
-   "ozetTr": "Artex istismarına ilişkin yeni bir FBI uyarısında, makine hızındaki saldırılara ayak uydurmanın tek yolunun, kimlik bilgilerinin otomatik olarak iptal edilmesi ve sistemin izole edilmesi olabileceği belirtiliyor."
   },
   {
    "id": "0a52aba2ecdb",
@@ -645,32 +669,12 @@
    "kategori": "Genel"
   },
   {
-   "id": "b74f09ff421f",
-   "tarih": "2026-12-04",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "DoorDash uncovered cyberattack that employed automated AI tools",
-   "url": "https://www.cybersecuritydive.com/news/doordash-november-cyberattack-automated-ai-tools/876429/",
-   "ozet": "The food delivery platform said passwords and payment card data remains secure, but additional measures are being taken to harden company systems.",
-   "grup": "Genel",
-   "kategori": "Genel"
-  },
-  {
    "id": "b15295eb6df2",
    "tarih": "2026-12-04",
    "kaynak": "Schneier on Security",
    "baslik": "Detecting Police Cars Using Wi-Fi and Bluetooth",
    "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
    "ozet": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: &#8220;SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals w",
-   "grup": "Genel",
-   "kategori": "Genel"
-  },
-  {
-   "id": "a6a8896269f9",
-   "tarih": "2026-12-04",
-   "kaynak": "Dark Reading",
-   "baslik": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
-   "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-   "ozet": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
    "grup": "Genel",
    "kategori": "Genel"
   },
