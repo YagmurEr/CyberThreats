@@ -23,9 +23,8 @@ Giriş dosyaları (repo kökünden):
 """
 
 import json
-import os
 import sys
-from datetime import datetime, timezone, timedelta
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 # Repo kökünü bul (scripts/ içinden çalıştırıldığında)
@@ -46,28 +45,81 @@ def yukle(dosya, varsayilan=None):
     return []
 
 
+def iso_tarih(deger):
+    if not isinstance(deger, str):
+        return None
+    try:
+        tarih = date.fromisoformat(deger)
+    except ValueError:
+        return None
+    return deger if tarih.isoformat() == deger else None
+
+
+def zorunlu_kayitlar(dosya, anahtarlar, metin_alanlari):
+    """Eksik veya bozuk kaynakların sessizce boş paket üretmesini engelle."""
+    if not (DATA / dosya).is_file():
+        raise ValueError(f"{dosya}: zorunlu kaynak dosyası bulunamadı")
+
+    veri = yukle(dosya)
+    if isinstance(veri, dict):
+        for anahtar in anahtarlar:
+            if anahtar in veri:
+                veri = veri[anahtar]
+                break
+    if not isinstance(veri, list):
+        raise ValueError(f"{dosya}: beklenen kayıt dizisi yok ({', '.join(anahtarlar)})")
+
+    for i, kayit in enumerate(veri, 1):
+        etiket = f"{dosya}: kayıt {i}"
+        if not isinstance(kayit, dict):
+            raise ValueError(f"{etiket}: JSON nesnesi bekleniyor")
+        for alan in metin_alanlari:
+            deger = kayit.get(alan)
+            if not isinstance(deger, str) or not deger.strip():
+                raise ValueError(f"{etiket}: {alan} boş veya geçersiz")
+        if dosya == "aktif_istismar.json":
+            if kayit["kevDurumu"] not in {"var", "yok"}:
+                raise ValueError(f"{etiket}: kevDurumu var/yok olmalı")
+            if "kevBosluk" not in kayit or (
+                kayit["kevBosluk"] is not None and type(kayit["kevBosluk"]) is not int
+            ):
+                raise ValueError(f"{etiket}: kevBosluk tam sayı veya null olmalı")
+            if not isinstance(kayit.get("kaynaklar", []), list):
+                raise ValueError(f"{etiket}: kaynaklar bir dizi olmalı")
+        if dosya == "kvkk_bildirim.json":
+            if not iso_tarih(kayit["tarih"]):
+                raise ValueError(f"{etiket}: tarih YYYY-MM-DD biçiminde olmalı")
+            etkilenen = kayit.get("etkilenen")
+            if etkilenen is not None and (type(etkilenen) is not int or etkilenen < 0):
+                raise ValueError(f"{etiket}: etkilenen sıfır veya pozitif tam sayı ya da null olmalı")
+    return veri
+
+
 def main():
     # ── Temel veriler ────────────────────────────────────────────
     kev_veri = yukle("kev.json")
 
-    # kev.json iki formattan birinde olabilir:
-    # Format A: {"meta": {...}, "kayitlar": [...]} (pipeline çıkışı)
-    # Format B: [...] (düz liste)
+    # fetch_kev.py, EPSS skor dosyasının tarihini kökte yazar.
+    # Eski paketler meta nesnesini veya düz kayıt dizisini kullanabilir.
     if isinstance(kev_veri, dict):
-        meta = kev_veri.get("meta", {})
+        kaynak_meta = kev_veri.get("meta")
+        meta = dict(kaynak_meta) if isinstance(kaynak_meta, dict) else {}
         kayitlar = kev_veri.get("kayitlar", [])
+        epss_tarih = iso_tarih(kev_veri.get("epssTarih")) or iso_tarih(meta.get("epssTarih"))
     else:
         kayitlar = kev_veri
         meta = {}
+        epss_tarih = None
 
-    aktif = yukle("aktif_istismar.json", [])
-    kvkk_veri = yukle("kvkk_bildirim.json")
+    # Gerçek skor tarihi yoksa paket üretim tarihini tarihmiş gibi göstermeyin.
+    meta["epssTarih"] = epss_tarih or "tarih belirtilmedi"
 
-    # kvkk_bildirim.json de dict olabilir
-    if isinstance(kvkk_veri, dict):
-        kvkk = kvkk_veri.get("bildirimler", kvkk_veri.get("kayitlar", []))
-    else:
-        kvkk = kvkk_veri
+    aktif = zorunlu_kayitlar("aktif_istismar.json", ("kayitlar",), ("cveID", "kevDurumu"))
+    kvkk = zorunlu_kayitlar(
+        "kvkk_bildirim.json",
+        ("bildirimler", "kayitlar"),
+        ("id", "tarih", "veriSorumlusu", "sektor", "tur"),
+    )
 
     haberler_ham = yukle("haberler_otomatik.json", [])
     if isinstance(haberler_ham, dict):
@@ -199,7 +251,7 @@ def main():
         "gruplar": [{"ad": g["ad"], "renk": g["renk"], "altBaslik": g.get("altBaslik", ""), "tip": g.get("tip", "")} for g in gruplar],
         "aylik": aylik_liste,
         "kayitlar": kayitlar,
-        "aktif": aktif if isinstance(aktif, list) else aktif.get("kayitlar", []),
+        "aktif": aktif,
         "kvkk": kvkk,
         "kvkkAylik": kvkk_aylik_liste,
         "haberler": haberler if isinstance(haberler, list) else haberler.get("haberler", []),
