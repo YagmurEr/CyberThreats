@@ -1,10 +1,10 @@
-# SiberGündem — Open Threat Intelligence Portal
+# EcliptaGündem — Open Threat Intelligence Portal
 
-**SiberGündem** is an open-source, daily-updated cyber threat intelligence dashboard built for organizations in Turkey. It consolidates vulnerability data from CISA KEV, FIRST EPSS, and endoflife.date with KVKK (Turkish GDPR) breach notifications and curated cybersecurity news — all in a single, filterable page.
+**EcliptaGündem** is an open-source, daily-updated cyber threat intelligence dashboard built for organizations in Turkey. It consolidates vulnerability data from CISA KEV, FIRST EPSS, and endoflife.date with KVKK (Turkish GDPR) breach notifications and curated cybersecurity news — all in a single, filterable page.
 
-🔗 **Live:** [sibergundem.eclipta.tr](https://sibergundem.eclipta.tr)
+🔗 **Live:** [eclipta.tr/gundem](https://eclipta.tr/gundem)
 
-![SiberGündem Dashboard](screenshot.png)
+![EcliptaGundem Dashboard](screenshot.png)
 
 ---
 
@@ -49,7 +49,7 @@
 └────────────────────┬────────────────────────────┘
                      │ fetch()
 ┌────────────────────▼────────────────────────────┐
-│         sibergundem.eclipta.tr (Plesk)          │
+│         eclipta.tr/gundem (Plesk)               │
 │                                                 │
 │  Single-page dashboard (index.html)             │
 │  Fetches sibergundem-data.json from GH Pages    │
