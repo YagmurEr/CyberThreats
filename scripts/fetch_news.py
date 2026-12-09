@@ -13,6 +13,7 @@ import pathlib
 import re
 import sys
 import urllib.request
+from zoneinfo import ZoneInfo
 
 if __package__:
     from .ai_radar import haber_etiketle
@@ -32,16 +33,18 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 MAX_BOYUT = 5 * 1024 * 1024
 
 
-def tarih_coz(s):
+def tarih_coz(s, varsayilan_dilim=dt.timezone.utc):
     if not s:
         return None
     s = s.strip()
     try:
-        return email.utils.parsedate_to_datetime(s).astimezone(dt.timezone.utc)
+        t = email.utils.parsedate_to_datetime(s)
+        return (t if t.tzinfo else t.replace(tzinfo=varsayilan_dilim)).astimezone(dt.timezone.utc)
     except Exception:
         pass
     try:
-        return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(dt.timezone.utc)
+        t = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        return (t if t.tzinfo else t.replace(tzinfo=varsayilan_dilim)).astimezone(dt.timezone.utc)
     except Exception:
         return None
 
@@ -69,10 +72,12 @@ def akis_oku(kaynak):
             if l.get("rel", "alternate") == "alternate":
                 link = l.get("href")
         ogeler.append((it.findtext(ATOM + "title"), link, it.findtext(ATOM + "updated") or it.findtext(ATOM + "published"), it.findtext(ATOM + "summary")))
+    desen = re.compile(kaynak["baslikDeseni"], re.IGNORECASE) if kaynak.get("baslikDeseni") else None
+    dilim = ZoneInfo(kaynak["saatDilimi"]) if kaynak.get("saatDilimi") else dt.timezone.utc
     sonuc = []
     for baslik, link, tarih, ozet in ogeler:
-        baslik, link, t = temiz(baslik), (link or "").strip(), tarih_coz(tarih)
-        if not baslik or not link.startswith("https://") or not t:
+        baslik, link, t = temiz(baslik), (link or "").strip(), tarih_coz(tarih, dilim)
+        if not baslik or not link.startswith("https://") or not t or (desen and not desen.search(baslik)):
             continue
         kayit = {
             "id": hashlib.sha1(link.encode("utf-8"), usedforsecurity=False).hexdigest()[:12],

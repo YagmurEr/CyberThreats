@@ -58,6 +58,23 @@
       "ad": "Wccftech",
       "url": "https://wccftech.com/feed/",
       "aktif": true
+    },
+    {
+      "ad": "Microsoft Security Update Guide",
+      "url": "https://api.msrc.microsoft.com/update-guide/rss",
+      "aktif": true,
+      "baslikDeseni": "(?<!\\w)(?:Exchange (?:Server|Online)|Active Directory|IIS|Internet Information Services|ASP\\.NET|HTTP\\.sys|\\.NET Framework)\\b"
+    },
+    {
+      "ad": "CERT-EU",
+      "url": "https://cert.europa.eu/publications/security-advisories-rss",
+      "aktif": true,
+      "saatDilimi": "Europe/Brussels"
+    },
+    {
+      "ad": "SANS Internet Storm Center",
+      "url": "https://isc.sans.edu/rssfeed.xml",
+      "aktif": true
     }
   ]
 }

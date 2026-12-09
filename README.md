@@ -16,7 +16,7 @@
 | **Product status board** | 43 curated vendor groups (Fortinet, Cisco, Microsoft, Palo Alto Networks, etc.) with per-product vulnerability counts, severity breakdown, and version/EOL tracking |
 | **Pre-KEV exploit tracking** | Vulnerabilities actively exploited in the wild *before* entering the KEV catalog, with measured detection-gap windows |
 | **KVKK breach notifications** | Turkish data breach disclosures classified by sector and attack type |
-| **Cybersecurity news** | Headlines from 11 configured RSS/Atom sources, translated into Turkish when available; includes the **AI & Agentic** filter |
+| **Cybersecurity news** | Headlines from 14 configured RSS/Atom sources, translated into Turkish when available; includes the **AI & Agentic** filter |
 | **AI & Agent Security Radar (v1)** | LangChain, Ollama, selected MCP components, vLLM, and n8n, ranked by confirmed exploitation records |
 | **EPSS top-10** | Highest exploitation-probability CVEs surfaced daily |
 | **Version & EOL tracking** | Current release and end-of-life dates for tracked products via endoflife.date |
@@ -52,7 +52,7 @@ The RSS collector currently retains up to five items per source across the retai
 │              GitHub Actions (4×/day)             │
 │                                                 │
 │  fetch_kev.py ─→ CISA KEV + EPSS + CVSS        │
-│  fetch_news.py ─→ 11 RSS/Atom sources           │
+│  fetch_news.py ─→ 14 RSS/Atom sources           │
 │  ceviri.py ────→ EN→TR translation (DeepL)      │
 │  fetch_surum.py → endoflife.date versions       │
 │  build_rss.py ─→ RSS feed                       │
@@ -81,7 +81,7 @@ The RSS collector currently retains up to five items per source across the retai
 | [NVD / CVSS](https://nvd.nist.gov/) | Vulnerability severity scores | Daily |
 | [endoflife.date](https://endoflife.date/) | Product version & EOL information | Daily |
 | [KVKK](https://kvkk.gov.tr/) | Turkish data breach notifications | As published |
-| RSS/Atom feeds | See [`config/kaynaklar.json`](config/kaynaklar.json) for the active sources and retention settings | 4×/day |
+| RSS/Atom feeds | Includes Microsoft Security Update Guide (selected Microsoft products), CERT-EU advisories, and SANS ISC. See [`config/kaynaklar.json`](config/kaynaklar.json) for the active sources and retention settings | 4×/day |
 
 ---
 
