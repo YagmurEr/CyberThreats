@@ -27,6 +27,11 @@ import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
 
+if __package__:
+    from .ai_radar import haber_etiketle, radar_ozeti
+else:
+    from ai_radar import haber_etiketle, radar_ozeti
+
 # Repo kökünü bul (scripts/ içinden çalıştırıldığında)
 REPO = Path(__file__).resolve().parent.parent
 DATA = REPO / "docs" / "data"
@@ -244,9 +249,17 @@ def main():
         "adet": len(surum_katalog)
     }
 
+    # Kategoriye dokunmadan AI etiketini eski ve yeni haberlerde tamamla.
+    haberler = [haber_etiketle(h) for h in haberler]
+    haberler_manuel = [haber_etiketle(h) for h in haberler_manuel] if isinstance(haberler_manuel, list) else []
+    ai_radar = radar_ozeti(
+        yukle("config/ai_radar.json"), kayitlar, aktif, haberler, bugun, epss_tarih
+    )
+
     # ── Paket oluştur ────────────────────────────────────────────
     paket = {
         "uretim": bugun,
+        "ai_radar": ai_radar,
         "meta": meta,
         "gruplar": [{"ad": g["ad"], "renk": g["renk"], "altBaslik": g.get("altBaslik", ""), "tip": g.get("tip", "")} for g in gruplar],
         "aylik": aylik_liste,

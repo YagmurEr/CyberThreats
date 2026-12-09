@@ -13,6 +13,11 @@ import pathlib
 import re
 import sys
 import urllib.request
+
+if __package__:
+    from .ai_radar import haber_etiketle
+else:
+    from ai_radar import haber_etiketle
 try:
     import defusedxml.ElementTree as ET  # XXE koruması
 except ImportError:
@@ -135,7 +140,7 @@ def main():
             for h in yeni:
                 h["grup"] = grupla(h["baslik"])
                 h["kategori"] = kategorize(h["baslik"])
-                hepsi[h["id"]] = h
+                hepsi[h["id"]] = haber_etiketle(h)
             durum.append({"kaynak": k["ad"], "durum": "ok", "adet": len(yeni)})
         except Exception as e:
             print(f"UYARI: {k['ad']} okunamadı: {e}", file=sys.stderr)

@@ -1,0 +1,10 @@
+{
+  "kategori": "ai_llm",
+  "urunler": [
+    {"id":"langchain","ad":"LangChain","rol":"Ajan orkestrasyonu","eslesmeler":["langchain","langchain-core","langchain-community","langchain-experimental","langchainjs"]},
+    {"id":"ollama","ad":"Ollama","rol":"Yerel model sunucusu","eslesmeler":["ollama","ollama server"]},
+    {"id":"mcp","ad":"MCP bileşenleri","rol":"Belirli SDK ve sunucular","eslesmeler":["model context protocol python sdk","model context protocol typescript sdk","mcp python sdk","mcp typescript sdk","@modelcontextprotocol/sdk","modelcontextprotocol/python-sdk","modelcontextprotocol/typescript-sdk","model context protocol filesystem server","@modelcontextprotocol/server-filesystem"]},
+    {"id":"vllm","ad":"vLLM","rol":"Model sunum motoru","eslesmeler":["vllm","vllm server"]},
+    {"id":"n8n","ad":"n8n","rol":"İş akışı otomasyonu","eslesmeler":["n8n","n8n automation platform","n8n workflow automation"]}
+  ]
+}

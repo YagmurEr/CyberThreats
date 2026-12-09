@@ -526,6 +526,32 @@ button.prod::after{content:'›';float:right;color:var(--ink-3);font-size:.875re
   .seg{width:100%}
   .seg button{flex:1;padding:.3125rem .25rem}
 }
+
+/* AI & Ajan Güvenlik Radarı: yalnızca bu bölümün düzeni. */
+.ai-radar{scroll-margin-top:175px}
+.ai-radar .ai-summary{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:.8rem}
+.ai-radar .ai-stat{border:1px solid var(--rule);background:var(--card);border-radius:var(--r);padding:.35rem .55rem;font-size:.78rem;color:var(--ink-2)}
+.ai-radar .ai-stat strong{color:var(--ink);font-variant-numeric:tabular-nums}
+.ai-radar .ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:.65rem}
+.ai-radar .ai-card{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:.8rem;min-width:0}
+.ai-radar .ai-card h3{font-size:1rem;line-height:1.25;margin:0 0 .15rem;color:var(--ink)}
+.ai-radar .ai-role{font-size:.75rem;color:var(--ink-2);margin:0 0 .55rem}
+.ai-radar .ai-card dl{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:.24rem .4rem;margin:0;font-size:.76rem}
+.ai-radar .ai-card dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.ai-radar .ai-card dt{color:var(--ink-2)}
+.ai-radar .ai-latest{border-top:1px solid var(--rule);padding-top:.5rem;margin:.6rem 0 0;font-size:.72rem;min-height:3.2em;color:var(--ink-2)}
+.ai-radar .ai-latest strong{color:var(--ink);overflow-wrap:anywhere}
+.ai-radar .ai-scope{font-size:.78rem;color:var(--ink-2);margin:.65rem 0}
+.ai-radar details{margin-top:.85rem;padding:.65rem .85rem;background:var(--card);border:1px solid var(--rule);border-radius:var(--r)}
+.ai-radar summary{font-weight:600;cursor:pointer}
+.ai-radar details ul{padding-inline-start:1.2rem;margin:.6rem 0;color:var(--ink-2);font-size:.85rem}
+.ai-radar details li + li{margin-top:.35rem}
+.ai-radar a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.ai-radar a:hover{color:var(--ink-2)}
+.ai-radar a:focus-visible,.ai-radar summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#secHaber{scroll-margin-top:175px}
+@media(max-width:760px){.ai-radar,#secHaber{scroll-margin-top:125px}}
+
 </style>
 
 <div class="wrap">
@@ -825,10 +851,29 @@ function build(D){
     </div>
   </div>
 
-  <div class="sec">
+
+  <section class="sec ai-radar" id="secAi" aria-labelledby="aiRadarTitle">
+    <div class="sec-h">
+      <h2 class="sec-t" id="aiRadarTitle">AI &amp; Ajan Güvenlik Radarı</h2>
+      <div class="sec-note">İzlenen AI altyapıları · CISA KEV ve doğrulanmış istismar</div>
+    </div>
+    <div id="aiRadarCards"></div>
+    <details>
+      <summary>OWASP ASI · Uygulanabilir 4 savunma kontrolü</summary>
+      <ul>
+        <li><strong>ASI01 · Dolaylı komut enjeksiyonu:</strong> Web sayfaları ve belgelerden gelen içeriği veri olarak işle; araç çağrısı için yetki kaynağı olarak kullanma.</li>
+        <li><strong>ASI04 / ASI02 · MCP ve araç zehirlenmesi:</strong> Yalnızca onaylı MCP sunucularını kullan; araç tanımı değişikliklerini incelemeden kabul etme.</li>
+        <li><strong>ASI06 · Bellek ve bağlam zehirlenmesi:</strong> Kalıcı belleğe yazmadan önce kaynağı ve içeriği doğrula; güvenilmeyen veriyi ayrı tut.</li>
+        <li><strong>ASI03 · Ajan yetki istismarı:</strong> Araç izinlerini görevle sınırla; hassas yazma ve paylaşma işlemlerinde insan onayı iste.</li>
+      </ul>
+      <a href="https://genai.owasp.org/top-10-for-agentic-applications-2026/" target="_blank" rel="noopener noreferrer">OWASP Agentic Applications 2026</a>
+    </details>
+  </section>
+
+  <div class="sec" id="secHaber">
     <div class="sec-h">
       <div class="sec-t">Gelişmeler <em id="habN"></em></div>
-      <div class="sec-note">Son 2 gün · ${D.haberKaynakSayi} kaynak · kaynak başına en fazla ${D.haberKota} haber</div>
+      <div class="sec-note">RSS · ${num(D.haberKaynakSayi)} kaynak</div>
     </div>
     <div class="chips" id="katChips"></div>
     <div class="ncards" id="news"></div>
@@ -1332,6 +1377,33 @@ function build(D){
     }
   })();
 
+
+  /* AI radar özeti: eski paketler için güvenli boş durum. */
+  const AR=D.ai_radar&&D.ai_radar.surum===1&&Array.isArray(D.ai_radar.urunler)?D.ai_radar:null;
+  const AI_FILTER='__ai_agentic';
+  const aiHaber=h=>Array.isArray(h.etiketler)&&h.etiketler.includes('AI & Agentic');
+  const aiBox=document.getElementById('aiRadarCards');
+  if(aiBox){
+    const total=AR?.toplam||{};
+    const pct=new Intl.NumberFormat('tr-TR',{maximumFractionDigits:1});
+    const metric=(n,label)=>'<span class="ai-stat"><strong>'+num(n)+'</strong> '+label+'</span>';
+    const aiCard=p=>{
+      const c=p.sonKayit;
+      const latest=c?'<strong>'+esc(c.cve)+'</strong><br>'+esc(c.tur)+' · '+esc(c.tarih):'Kapsamda tarihli kayıt yok';
+      const score=typeof p.epssMaks==='number'&&Number.isFinite(p.epssMaks)?'%'+pct.format(p.epssMaks):'Veri yok';
+      return '<article class="ai-card"><h3>'+esc(p.ad)+'</h3><p class="ai-role">'+esc(p.rol)+'</p>'+
+        '<dl><dt>CISA KEV</dt><dd>'+num(p.kev)+'</dd><dt>KEV dışı doğrulanmış</dt><dd>'+num(p.aktifKevDisi)+'</dd>'+
+        '<dt>En yüksek EPSS</dt><dd>'+esc(score)+'</dd></dl><p class="ai-latest">'+latest+'</p></article>';
+    };
+    aiBox.innerHTML=!AR?'<p class="bos">Bu veri paketinde AI radarı özeti yok.</p>':
+      '<div class="ai-summary">'+metric(total.kev,'KEV kaydı')+
+      metric(total.aktifKevDisi,'KEV dışı aktif istismar')+metric(total.haber,'AI güvenlik haberi (son 2 takvim günü)')+'</div>'+
+      '<div class="ai-grid">'+[...AR.urunler].sort((a,b)=>(b.kev+b.aktifKevDisi)-(a.kev+a.aktifKevDisi)).map(aiCard).join('')+'</div>'+
+      '<p class="ai-scope">Bu radar yalnızca izlenen kaynakları kapsar. Kayıt olmaması, ürünün güvenli olduğu anlamına gelmez. '+
+      'EPSS, sonraki 30 günde istismar olasılığıdır; ölçüm tarihi: '+esc(AR.epssTarih||'mevcut değil')+'.</p>'+
+      '<p class="ai-scope"><a href="#secHaber" id="aiOpenNews">AI &amp; Agentic haberlerini göster</a></p>';
+  }
+
   /* ═══ Haberler — kart görünümü ═══ */
   (function(){
     const SV={'Kritik':'acil','Yüksek':'izle'};
@@ -1349,6 +1421,7 @@ function build(D){
         <div class="ncard-o">${esc(oz)}</div>
         <div class="ncard-f">
           <span class="ncard-k">${esc(h.kategori)}</span>
+          ${aiHaber(h)?'<span class="ncard-k">AI &amp; Agentic</span>':''}
           <span class="ncard-src">${esc(h.kaynak)}</span>
           <span class="mono">${dd}.${mo}</span>
           ${h.grup&&h.grup!=='Genel'?(hc?`<span style="color:${hc};font-weight:600">${esc(h.grup)}</span>`:`<span>${esc(h.grup)}</span>`):''}
@@ -1363,11 +1436,12 @@ function build(D){
     const kSay={}; D.haberler.forEach(h=>kSay[h.kategori]=(kSay[h.kategori]||0)+1);
     document.getElementById('katChips').innerHTML=
       `<button class="chip" data-k="" aria-pressed="true">Tümü<b>${D.haberler.length}</b></button>`+
+      (AR?'<button class="chip" data-k="'+AI_FILTER+'" aria-pressed="false">AI &amp; Agentic<b>'+num(D.haberler.filter(aiHaber).length)+'</b></button>':'')+
       Object.entries(kSay).sort((a,b)=>b[1]-a[1])
         .map(([k,n])=>`<button class="chip" data-k="${esc(k)}" aria-pressed="false">${esc(k)}<b>${n}</b></button>`).join('');
 
     function haberCiz(){
-      const list=aktifKat?D.haberler.filter(h=>h.kategori===aktifKat):D.haberler;
+      const list=aktifKat===AI_FILTER?D.haberler.filter(aiHaber):aktifKat?D.haberler.filter(h=>h.kategori===aktifKat):D.haberler;
       const kesit=list.slice(0,goster), kalan=list.length-kesit.length;
       document.getElementById('habN').textContent=kesit.length+' / '+list.length+' haber';
       document.getElementById('news').innerHTML=kesit.map(kart).join('')
@@ -1380,6 +1454,9 @@ function build(D){
       aktifKat=b.dataset.k||null; goster=ADIM;
       document.querySelectorAll('#katChips .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));
       haberCiz();
+    });
+    document.getElementById('aiOpenNews')?.addEventListener('click',()=>{
+      document.querySelector('#katChips [data-k="'+AI_FILTER+'"]')?.click();
     });
     document.getElementById('daha').addEventListener('click',e=>{
       if(!e.target.closest('button'))return;
