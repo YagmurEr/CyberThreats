@@ -16,9 +16,22 @@
 | **Product status board** | 43 curated vendor groups (Fortinet, Cisco, Microsoft, Palo Alto Networks, etc.) with per-product vulnerability counts, severity breakdown, and version/EOL tracking |
 | **Pre-KEV exploit tracking** | Vulnerabilities actively exploited in the wild *before* entering the KEV catalog, with measured detection-gap windows |
 | **KVKK breach notifications** | Turkish data breach disclosures classified by sector and attack type |
-| **Cybersecurity news** | Auto-aggregated, Turkish-translated headlines from 10 RSS sources (The Hacker News, BleepingComputer, SecurityWeek, Dark Reading, and more) |
+| **Cybersecurity news** | Headlines from 11 configured RSS/Atom sources, translated into Turkish when available; includes the **AI & Agentic** filter |
+| **AI & Agent Security Radar (v1)** | LangChain, Ollama, selected MCP components, vLLM, and n8n, ranked by confirmed exploitation records |
 | **EPSS top-10** | Highest exploitation-probability CVEs surfaced daily |
 | **Version & EOL tracking** | Current release and end-of-life dates for tracked products via endoflife.date |
+
+---
+
+## AI & Agent Security Radar (v1)
+
+[Open the live radar](https://eclipta.tr/gundem#secAi).
+
+- Product cards show CISA KEV counts, confirmed exploitation outside KEV, the highest available EPSS score in those records, and the latest dated entry. Cards are sorted by the sum of KEV and confirmed non-KEV records, without double-counting a CVE. No record is not proof of safety; missing scores are shown as unavailable.
+- The **AI & Agentic** tag is applied to relevant security news without replacing its category. The filter shows all tagged items retained in the feed; the radar summary counts only the last two calendar days.
+- An OWASP ASI quick reference covers four defensive controls. The radar uses existing data sources and does not scan systems.
+
+The RSS collector currently retains up to five items per source across the retained feed, not per day. The proposed priority-based daily news quota is not part of v1.
 
 ---
 
@@ -39,7 +52,7 @@
 │              GitHub Actions (4×/day)             │
 │                                                 │
 │  fetch_kev.py ─→ CISA KEV + EPSS + CVSS        │
-│  fetch_news.py ─→ 10 RSS sources                │
+│  fetch_news.py ─→ 11 RSS/Atom sources           │
 │  ceviri.py ────→ EN→TR translation (DeepL)      │
 │  fetch_surum.py → endoflife.date versions       │
 │  build_rss.py ─→ RSS feed                       │
@@ -49,9 +62,9 @@
 └────────────────────┬────────────────────────────┘
                      │ fetch()
 ┌────────────────────▼────────────────────────────┐
-│         eclipta.tr/gundem (Plesk)               │
+│         eclipta.tr/gundem (Sites)               │
 │                                                 │
-│  Single-page dashboard (index.html)             │
+│  Single-page dashboard (HTML/JS)                │
 │  Fetches sibergundem-data.json from GH Pages    │
 │  Client-side rendering, no backend              │
 └─────────────────────────────────────────────────┘
@@ -68,7 +81,7 @@
 | [NVD / CVSS](https://nvd.nist.gov/) | Vulnerability severity scores | Daily |
 | [endoflife.date](https://endoflife.date/) | Product version & EOL information | Daily |
 | [KVKK](https://kvkk.gov.tr/) | Turkish data breach notifications | As published |
-| RSS feeds | BleepingComputer, The Hacker News, SecurityWeek, Dark Reading, The Record, Krebs on Security, Graham Cluley, Help Net Security, Cisco Talos, SANS ISC | 4×/day |
+| RSS/Atom feeds | See [`config/kaynaklar.json`](config/kaynaklar.json) for the active sources and retention settings | 4×/day |
 
 ---
 
@@ -80,10 +93,10 @@
 | **Translation** | DeepL API (EN → TR) with persistent cache |
 | **Data format** | Single bundled JSON (`sibergundem-data.json`) |
 | **Frontend** | Vanilla HTML/CSS/JS — no framework, no build step |
-| **Hosting** | Static page on Plesk (FTP deploy), data on GitHub Pages |
+| **Hosting** | Public dashboard on Sites; data and repository dashboard on GitHub Pages |
 | **Charts** | Inline SVG, CSS-driven visualizations |
 | **SEO** | JSON-LD structured data, OpenGraph, sitemap, robots.txt, llms.txt |
-| **Privacy** | No cookies, no tracking scripts, KVKK-compliant privacy notice |
+| **Privacy** | The AI radar adds no cookies or tracking scripts |
 
 ---
 
@@ -93,15 +106,18 @@
 ├── scripts/
 │   ├── fetch_kev.py         # CISA KEV + EPSS + CVSS aggregator
 │   ├── fetch_news.py        # RSS feed aggregator (per-source limits)
+│   ├── ai_radar.py          # AI news tagging and radar aggregation
 │   ├── ceviri.py            # DeepL translation with caching
 │   ├── fetch_surum.py       # endoflife.date version fetcher
 │   ├── build_rss.py         # RSS feed generator
 │   └── build_bundle.py      # Merges all JSON into one data bundle
 ├── config/
 │   ├── kaynaklar.json       # RSS source definitions & retention config
-│   └── izleme.json          # Tracked vendor/product group definitions
+│   ├── izleme.json          # Tracked vendor/product group definitions
+│   └── ai_radar.json        # Radar products and exact-match aliases
 ├── docs/data/               # Published JSON (served via GitHub Pages)
-├── index.html               # Dashboard (single-page, client-rendered)
+├── docs/index.html           # Repository dashboard (client-rendered)
+├── tests/                    # Data bundle and radar unit tests
 ├── robots.txt
 ├── sitemap.xml
 ├── ai.txt                   # AI crawling policy
@@ -133,7 +149,9 @@
    python scripts/build_bundle.py
    ```
 
-4. **Open `index.html`** in a browser — it fetches data from GitHub Pages by default.
+4. **Run the unit tests:** `python -m unittest discover -s tests -v`.
+
+5. **Preview the repository dashboard:** run `python -m http.server 8000 --bind 127.0.0.1 --directory docs`, then open [localhost:8000](http://localhost:8000/) and check the radar and news filter.
 
 ---
 
@@ -156,7 +174,7 @@ https://yagmurer.github.io/CyberThreats/rss.xml
 
 Code, configuration, and documentation written by Eclipta are licensed under the [MIT License](https://github.com/YagmurEr/EcliptaCyberThreats/blob/main/LICENSE).
 
-Output files under `docs/data/` are derived from third-party sources such as CISA KEV, FIRST EPSS, and the CVE Program. Each source's own license and terms of use apply; this repository does not grant any additional license over them. News feeds store only the title, link, and date of each article.
+Output files under `docs/data/` are derived from third-party sources such as CISA KEV, FIRST EPSS, and the CVE Program. Each source's own license and terms of use apply; this repository does not grant any additional license over them. News records contain the title, link, date, source, classification, and a short excerpt when available.
 
 ---
 
