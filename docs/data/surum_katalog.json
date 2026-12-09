@@ -1413,7 +1413,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "26.04",
   "surum": "26.04.1",
-  "tarih": "2026-08-27",
+  "tarih": "2026-08-31",
   "destek": true,
   "eol": "2031-05-29",
   "grup": "Linux Kernel"
@@ -1457,7 +1457,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "24.04",
   "surum": "24.04.5",
-  "tarih": "2026-09-10",
+  "tarih": "2026-09-30",
   "destek": true,
   "eol": "2029-05-31",
   "grup": "Linux Kernel"
@@ -3645,8 +3645,8 @@
   "ad": "python",
   "kategori": "Programlama Dili",
   "dal": "3.15",
-  "surum": "3.15.2",
-  "tarih": "2026-10-25",
+  "surum": "3.15.3",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2031-10-31",
   "grup": null
@@ -3656,8 +3656,8 @@
   "ad": "python",
   "kategori": "Programlama Dili",
   "dal": "3.14",
-  "surum": "3.14.10",
-  "tarih": "2026-10-25",
+  "surum": "3.14.11",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2030-10-31",
   "grup": null
@@ -3749,6 +3749,17 @@
   "destek": true,
   "eol": "2021-12-23",
   "grup": null
+ },
+ {
+  "etiket": "WordPress 7.2",
+  "ad": "wordpress",
+  "kategori": "CMS",
+  "dal": "7.2",
+  "surum": "",
+  "tarih": "2026-12-08",
+  "destek": true,
+  "eol": null,
+  "grup": "WordPress"
  },
  {
   "etiket": "WordPress 7.1",
@@ -7414,6 +7425,17 @@
   "grup": "Apple"
  },
  {
+  "etiket": "Firefox 162",
+  "ad": "firefox",
+  "kategori": "Tarayici",
+  "dal": "162",
+  "surum": "162.0",
+  "tarih": "2026-12-08",
+  "destek": true,
+  "eol": "2027-01-12",
+  "grup": "Mozilla"
+ },
+ {
   "etiket": "Firefox 161",
   "ad": "firefox",
   "kategori": "Tarayici",
@@ -7506,8 +7528,8 @@
   "ad": "firefox",
   "kategori": "Tarayici",
   "dal": "153",
-  "surum": "153.8.0",
-  "tarih": "2026-11-24",
+  "surum": "153.9.0",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": null,
   "grup": "Mozilla"
@@ -7924,8 +7946,8 @@
   "ad": "firefox",
   "kategori": "Tarayici",
   "dal": "115",
-  "surum": "115.46.0",
-  "tarih": "2026-11-24",
+  "surum": "115.47.0",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2027-03-31",
   "grup": "Mozilla"
