@@ -851,8 +851,8 @@
   "ad": "dotnet",
   "kategori": "Calisma Zamani",
   "dal": "11",
-  "surum": "11.0.0",
-  "tarih": "2026-11-10",
+  "surum": "11.0.1",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2028-11-14",
   "grup": "Microsoft"
@@ -862,8 +862,8 @@
   "ad": "dotnet",
   "kategori": "Calisma Zamani",
   "dal": "10",
-  "surum": "10.0.15",
-  "tarih": "2026-11-10",
+  "surum": "10.0.16",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2028-11-14",
   "grup": "Microsoft"
@@ -1005,8 +1005,8 @@
   "ad": "mssqlserver",
   "kategori": "Veritabani",
   "dal": "17.0",
-  "surum": "17.0.5065.9 CU11",
-  "tarih": "2026-11-12",
+  "surum": "17.0.5075.4 CU11+GDR",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2036-01-06",
   "grup": "Microsoft"
@@ -1016,8 +1016,8 @@
   "ad": "mssqlserver",
   "kategori": "Veritabani",
   "dal": "16.0",
-  "surum": "16.0.4325.4 CU28",
-  "tarih": "2026-11-12",
+  "surum": "16.0.4335.5 CU28+GDR",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2033-01-11",
   "grup": "Microsoft"
@@ -1049,8 +1049,8 @@
   "ad": "mssqlserver",
   "kategori": "Veritabani",
   "dal": "15.0",
-  "surum": "15.0.4510.2 CU32+GDR",
-  "tarih": "2026-11-10",
+  "surum": "15.0.4520.7 CU32+GDR",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2030-01-08",
   "grup": "Microsoft"
@@ -1093,8 +1093,8 @@
   "ad": "mssqlserver",
   "kategori": "Veritabani",
   "dal": "14.0",
-  "surum": "14.0.3570.2 CU31+GDR",
-  "tarih": "2026-11-10",
+  "surum": "14.0.3580.5 CU31+GDR",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2027-10-12",
   "grup": "Microsoft"
@@ -1413,7 +1413,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "26.04",
   "surum": "26.04.1",
-  "tarih": "2026-08-31",
+  "tarih": "2026-08-27",
   "destek": true,
   "eol": "2031-05-29",
   "grup": "Linux Kernel"
@@ -1457,7 +1457,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "24.04",
   "surum": "24.04.5",
-  "tarih": "2026-09-30",
+  "tarih": "2026-09-10",
   "destek": true,
   "eol": "2029-05-31",
   "grup": "Linux Kernel"
@@ -2622,8 +2622,8 @@
   "ad": "nginx",
   "kategori": "Web Sunucusu",
   "dal": "1.31",
-  "surum": "1.31.10",
-  "tarih": "2026-11-23",
+  "surum": "1.31.11",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": null,
   "grup": "NGINX"
@@ -2633,8 +2633,8 @@
   "ad": "nginx",
   "kategori": "Web Sunucusu",
   "dal": "1.30",
-  "surum": "1.30.8",
-  "tarih": "2026-11-23",
+  "surum": "1.30.9",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": null,
   "grup": "NGINX"
@@ -3392,8 +3392,8 @@
   "ad": "nodejs",
   "kategori": "Calisma Zamani",
   "dal": "26",
-  "surum": "26.14.0",
-  "tarih": "2026-11-30",
+  "surum": "26.15.0",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": "2029-04-30",
   "grup": null
@@ -3414,8 +3414,8 @@
   "ad": "nodejs",
   "kategori": "Calisma Zamani",
   "dal": "24",
-  "surum": "24.23.0",
-  "tarih": "2026-11-30",
+  "surum": "24.24.0",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": "2028-04-30",
   "grup": null
@@ -3436,8 +3436,8 @@
   "ad": "nodejs",
   "kategori": "Calisma Zamani",
   "dal": "22",
-  "surum": "22.23.5",
-  "tarih": "2026-11-11",
+  "surum": "22.24.0",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": "2027-04-30",
   "grup": null
@@ -5570,8 +5570,8 @@
   "ad": "mongodb",
   "kategori": "Veritabani",
   "dal": "9.0",
-  "surum": "9.0.8",
-  "tarih": "2026-11-11",
+  "surum": "9.0.9",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": "2031-10-31",
   "grup": null
@@ -5581,8 +5581,8 @@
   "ad": "mongodb",
   "kategori": "Veritabani",
   "dal": "8.3",
-  "surum": "8.3.17",
-  "tarih": "2026-11-11",
+  "surum": "8.3.18",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": "2029-10-31",
   "grup": null
@@ -5614,8 +5614,8 @@
   "ad": "mongodb",
   "kategori": "Veritabani",
   "dal": "8.0",
-  "surum": "8.0.38",
-  "tarih": "2026-11-10",
+  "surum": "8.0.40",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": "2029-10-31",
   "grup": null
@@ -5658,8 +5658,8 @@
   "ad": "mongodb",
   "kategori": "Veritabani",
   "dal": "7.0",
-  "surum": "7.0.48",
-  "tarih": "2026-11-10",
+  "surum": "7.0.50",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": "2027-08-31",
   "grup": null
@@ -5933,8 +5933,8 @@
   "ad": "gitlab",
   "kategori": "DevOps",
   "dal": "19.6",
-  "surum": "19.6.2",
-  "tarih": "2026-11-24",
+  "surum": "19.6.3",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2027-02-18",
   "grup": "GitLab"
@@ -5944,8 +5944,8 @@
   "ad": "gitlab",
   "kategori": "DevOps",
   "dal": "19.5",
-  "surum": "19.5.9",
-  "tarih": "2026-11-24",
+  "surum": "19.5.10",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2027-01-21",
   "grup": "GitLab"
@@ -5955,8 +5955,8 @@
   "ad": "gitlab",
   "kategori": "DevOps",
   "dal": "19.4",
-  "surum": "19.4.11",
-  "tarih": "2026-11-24",
+  "surum": "19.4.12",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2026-12-17",
   "grup": "GitLab"
@@ -8221,8 +8221,8 @@
   "ad": "pan-os",
   "kategori": "Guvenlik Duvari",
   "dal": "12.2",
-  "surum": "12.2.4-h3",
-  "tarih": "2026-11-20",
+  "surum": "12.2.4-h5",
+  "tarih": "2026-12-07",
   "destek": true,
   "eol": "2029-07-30",
   "grup": "Palo Alto Networks"
@@ -8232,8 +8232,8 @@
   "ad": "pan-os",
   "kategori": "Guvenlik Duvari",
   "dal": "12.1",
-  "surum": "12.1.11",
-  "tarih": "2026-11-23",
+  "surum": "12.1.11-h1",
+  "tarih": "2026-12-07",
   "destek": true,
   "eol": "2028-08-28",
   "grup": "Palo Alto Networks"
@@ -8243,8 +8243,8 @@
   "ad": "pan-os",
   "kategori": "Guvenlik Duvari",
   "dal": "11.2",
-  "surum": "11.2.16-h3",
-  "tarih": "2026-11-20",
+  "surum": "11.2.16-h4",
+  "tarih": "2026-12-07",
   "destek": true,
   "eol": "2027-05-02",
   "grup": "Palo Alto Networks"
@@ -8254,8 +8254,8 @@
   "ad": "pan-os",
   "kategori": "Guvenlik Duvari",
   "dal": "11.1",
-  "surum": "11.1.16-h6",
-  "tarih": "2026-11-20",
+  "surum": "11.1.16-h8",
+  "tarih": "2026-12-07",
   "destek": true,
   "eol": "2027-05-03",
   "grup": "Palo Alto Networks"
@@ -8276,8 +8276,8 @@
   "ad": "pan-os",
   "kategori": "Guvenlik Duvari",
   "dal": "10.2",
-  "surum": "10.2.18-h15",
-  "tarih": "2026-11-20",
+  "surum": "10.2.18-h16",
+  "tarih": "2026-12-07",
   "destek": true,
   "eol": "2025-08-27",
   "grup": "Palo Alto Networks"
@@ -8521,7 +8521,7 @@
   "surum": "10.2.23",
   "tarih": "2026-12-01",
   "destek": true,
-  "eol": "2027-12-02",
+  "eol": "2028-03-31",
   "grup": "Atlassian"
  },
  {
@@ -8587,7 +8587,7 @@
   "surum": "9.2.31",
   "tarih": "2026-12-01",
   "destek": true,
-  "eol": "2026-12-10",
+  "eol": "2027-03-31",
   "grup": "Atlassian"
  },
  {
@@ -9511,7 +9511,7 @@
   "surum": "11.3.15",
   "tarih": "2026-12-02",
   "destek": true,
-  "eol": "2027-12-03",
+  "eol": "2028-03-31",
   "grup": "Atlassian"
  },
  {
@@ -9599,7 +9599,7 @@
   "surum": "10.3.29",
   "tarih": "2026-12-01",
   "destek": true,
-  "eol": "2026-12-05",
+  "eol": "2027-03-31",
   "grup": "Atlassian"
  },
  {
@@ -10663,8 +10663,8 @@
   "ad": "coldfusion",
   "kategori": "Uygulama Sunucusu",
   "dal": "2025",
-  "surum": "2025.0.14.332029",
-  "tarih": "2026-10-13",
+  "surum": "2025.0.15.332116",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2030-04-08",
   "grup": "Adobe"
@@ -10674,8 +10674,8 @@
   "ad": "coldfusion",
   "kategori": "Uygulama Sunucusu",
   "dal": "2023",
-  "surum": "2023.0.26.331018",
-  "tarih": "2026-10-13",
+  "surum": "2023.0.27.331060",
+  "tarih": "2026-12-08",
   "destek": true,
   "eol": "2028-05-16",
   "grup": "Adobe"
