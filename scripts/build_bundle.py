@@ -4,7 +4,7 @@ build_bundle.py — EcliptaGündem birleşik veri paketi oluşturucusu
 
 Pipeline'ın docs/data/ altında ürettiği parçalı JSON dosyalarını ve
 config/izleme.json grup tanımlarını birleştirip tek bir
-docs/data/sibergundem-data.json dosyası oluşturur.
+docs/data/ecliptagundem-data.json dosyası oluşturur.
 
 Kullanım:
     python scripts/build_bundle.py
@@ -19,7 +19,8 @@ Giriş dosyaları (repo kökünden):
     config/izleme.json              — Grup tanımları
 
 Çıkış:
-    docs/data/sibergundem-data.json
+    docs/data/ecliptagundem-data.json
+    config/yayin.json içindeki uyumluluk adreslerinde aynı paket
 """
 
 import json
@@ -36,6 +37,7 @@ else:
 REPO = Path(__file__).resolve().parent.parent
 DATA = REPO / "docs" / "data"
 CONFIG = REPO / "config"
+YAYIN = json.loads((CONFIG / "yayin.json").read_text(encoding="utf-8"))
 
 
 def yukle(dosya, varsayilan=None):
@@ -280,12 +282,14 @@ def main():
     }
 
     # ── Yaz ──────────────────────────────────────────────────────
-    cikis = DATA / "sibergundem-data.json"
-    with open(cikis, "w", encoding="utf-8") as f:
-        json.dump(paket, f, ensure_ascii=False, separators=(",", ":"))
+    cikis = DATA / YAYIN["veriPaketi"]
+    icerik = json.dumps(paket, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    cikis.write_bytes(icerik)
+    for dosya in YAYIN.get("uyumlulukPaketleri", []):
+        (DATA / dosya).write_bytes(icerik)
 
-    boyut = cikis.stat().st_size
-    print(f"✓ sibergundem-data.json üretildi: {boyut:,} bayt, "
+    boyut = len(icerik)
+    print(f"✓ {cikis.name} üretildi: {boyut:,} bayt, "
           f"{len(kayitlar)} KEV, {len(kvkk)} KVKK, "
           f"{len(paket['haberler'])} haber, {len(gruplar)} grup")
 

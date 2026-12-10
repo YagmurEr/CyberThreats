@@ -1,0 +1,6 @@
+{
+  "ad": "EcliptaGündem",
+  "siteUrl": "https://eclipta.tr/gundem",
+  "veriPaketi": "ecliptagundem-data.json",
+  "uyumlulukPaketleri": ["sibergundem-data.json"]
+}

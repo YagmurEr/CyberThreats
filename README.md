@@ -16,22 +16,11 @@
 | **Product status board** | 43 curated vendor groups (Fortinet, Cisco, Microsoft, Palo Alto Networks, etc.) with per-product vulnerability counts, severity breakdown, and version/EOL tracking |
 | **Pre-KEV exploit tracking** | Vulnerabilities actively exploited in the wild *before* entering the KEV catalog, with measured detection-gap windows |
 | **KVKK breach notifications** | Turkish data breach disclosures classified by sector and attack type |
+| **GDPR Enforcement Decisions** | 2026 sanctions, country map and searchable decision table ([live view](https://eclipta.tr/gundem#secGdpr)) |
 | **Cybersecurity news** | Headlines from 14 configured RSS/Atom sources, translated into Turkish when available; includes the **AI & Agentic** filter |
-| **AI & Agent Security Radar (v1)** | LangChain, Ollama, selected MCP components, vLLM, and n8n, ranked by confirmed exploitation records |
+| **AI Radar (AI & Agent Security)** | LangChain, Ollama, selected MCP components, vLLM and n8n, ranked by confirmed exploitation records ([live view](https://eclipta.tr/gundem#secAi)) |
 | **EPSS top-10** | Highest exploitation-probability CVEs surfaced daily |
 | **Version & EOL tracking** | Current release and end-of-life dates for tracked products via endoflife.date |
-
----
-
-## AI & Agent Security Radar (v1)
-
-[Open the live radar](https://eclipta.tr/gundem#secAi).
-
-- Product cards show CISA KEV counts, confirmed exploitation outside KEV, the highest available EPSS score in those records, and the latest dated entry. Cards are sorted by the sum of KEV and confirmed non-KEV records, without double-counting a CVE. No record is not proof of safety; missing scores are shown as unavailable.
-- The **AI & Agentic** tag is applied to relevant security news without replacing its category. The filter shows all tagged items retained in the feed; the radar summary counts only the last two calendar days.
-- An OWASP ASI quick reference covers four defensive controls. The radar uses existing data sources and does not scan systems.
-
-The RSS collector currently retains up to five items per source across the retained feed, not per day. The proposed priority-based daily news quota is not part of v1.
 
 ---
 
@@ -56,7 +45,7 @@ The RSS collector currently retains up to five items per source across the retai
 │  ceviri.py ────→ EN→TR translation (DeepL)      │
 │  fetch_surum.py → endoflife.date versions       │
 │  build_rss.py ─→ RSS feed                       │
-│  build_bundle.py → sibergundem-data.json        │
+│  build_bundle.py → ecliptagundem-data.json        │
 │                                                 │
 │  Commit to docs/data/ → GitHub Pages            │
 └────────────────────┬────────────────────────────┘
@@ -65,7 +54,7 @@ The RSS collector currently retains up to five items per source across the retai
 │         eclipta.tr/gundem (Sites)               │
 │                                                 │
 │  Single-page dashboard (HTML/JS)                │
-│  Fetches sibergundem-data.json from GH Pages    │
+│  Fetches ecliptagundem-data.json from GH Pages    │
 │  Client-side rendering, no backend              │
 └─────────────────────────────────────────────────┘
 ```
@@ -91,7 +80,7 @@ The RSS collector currently retains up to five items per source across the retai
 |-------|-----------|
 | **Data pipeline** | Python 3.12, GitHub Actions |
 | **Translation** | DeepL API (EN → TR) with persistent cache |
-| **Data format** | Single bundled JSON (`sibergundem-data.json`) |
+| **Data format** | Single bundled JSON (`ecliptagundem-data.json`) |
 | **Frontend** | Vanilla HTML/CSS/JS — no framework, no build step |
 | **Hosting** | Public dashboard on Sites; data and repository dashboard on GitHub Pages |
 | **Charts** | Inline SVG, CSS-driven visualizations |
@@ -107,6 +96,7 @@ The RSS collector currently retains up to five items per source across the retai
 │   ├── fetch_kev.py         # CISA KEV + EPSS + CVSS aggregator
 │   ├── fetch_news.py        # RSS feed aggregator (per-source limits)
 │   ├── ai_radar.py          # AI news tagging and radar aggregation
+│   ├── news_priority.py     # Editorial priority and news selection
 │   ├── ceviri.py            # DeepL translation with caching
 │   ├── fetch_surum.py       # endoflife.date version fetcher
 │   ├── build_rss.py         # RSS feed generator
@@ -114,7 +104,8 @@ The RSS collector currently retains up to five items per source across the retai
 ├── config/
 │   ├── kaynaklar.json       # RSS source definitions & retention config
 │   ├── izleme.json          # Tracked vendor/product group definitions
-│   └── ai_radar.json        # Radar products and exact-match aliases
+│   ├── ai_radar.json        # Radar products and exact-match aliases
+│   └── yayin.json           # Canonical publication URL and bundle names
 ├── docs/data/               # Published JSON (served via GitHub Pages)
 ├── docs/index.html           # Repository dashboard (client-rendered)
 ├── tests/                    # Data bundle and radar unit tests
@@ -157,10 +148,10 @@ The RSS collector currently retains up to five items per source across the retai
 
 ## Data Endpoints
 
-All data is publicly available via GitHub Pages:
+Data is publicly available via GitHub Pages. Use the EcliptaGündem bundle address below for new integrations. The old data address remains available as a compatibility alias so existing dashboards keep working.
 
 ```
-https://yagmurer.github.io/CyberThreats/data/sibergundem-data.json
+https://yagmurer.github.io/CyberThreats/data/ecliptagundem-data.json
 https://yagmurer.github.io/CyberThreats/data/kev.json
 https://yagmurer.github.io/CyberThreats/data/aktif_istismar.json
 https://yagmurer.github.io/CyberThreats/data/kvkk_bildirim.json
@@ -184,3 +175,21 @@ Output files under `docs/data/` are derived from third-party sources such as CIS
 
 *"Gölgede kalan riskleri birlikte aydınlatalım"*
 *— Let's illuminate the risks that remain in the shadows, together.*
+
+---
+
+## GDPR Enforcement Decisions
+
+[Open GDPR Yaptırım Kararları](https://eclipta.tr/gundem#secGdpr).
+
+- The live dashboard shows **2026 GDPR enforcement decisions**, with a European country map and a searchable decision table.
+- Filter by country and search by company, country or supervisory authority. Entries link to their source where available.
+- Source: [CMS Law Enforcement Tracker](https://www.enforcementtracker.com/). These are published enforcement decisions, not a GDPR breach notification feed. The live dashboard supplies this view; the repository's combined JSON does not currently export these decisions.
+
+## AI Radar (AI & Agent Security)
+
+[Open the live AI Radarı](https://eclipta.tr/gundem#secAi).
+
+- Tracks LangChain, Ollama, selected MCP components, vLLM and n8n. Cards show CISA KEV entries, separately confirmed exploitation outside KEV, the highest available EPSS score, and the latest dated entry. Ranking uses the combined count without double-counting CVEs. Missing data does not indicate safety.
+- The **AI & Agentic** filter shows tagged security stories without replacing their original category. The radar's headline count covers the last two calendar days.
+- Includes an [OWASP Agentic Applications](https://genai.owasp.org/top-10-for-agentic-applications-2026/) quick reference. The radar uses existing data sources and does not scan systems.

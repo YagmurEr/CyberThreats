@@ -578,7 +578,7 @@ const num=n=>Number(n||0).toLocaleString('tr-TR');
 
 /* Canlı: https://eclipta.tr/gundem — veri GitHub Pages'ten çekilir,
    GitHub Actions ile günde 4 kez güncellenir. */
-fetch('https://yagmurer.github.io/CyberThreats/data/sibergundem-data.json?v='+Date.now())
+fetch('https://yagmurer.github.io/CyberThreats/data/ecliptagundem-data.json?v='+Date.now())
   .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
   .then(build)
   .catch(e=>{document.getElementById('app').innerHTML=

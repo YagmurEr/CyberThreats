@@ -9,7 +9,8 @@ from xml.etree import ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
-SITE = "https://eclipta.tr/gundem"
+YAYIN = json.loads((ROOT / "config" / "yayin.json").read_text(encoding="utf-8"))
+SITE = YAYIN["siteUrl"]
 FEED = "https://yagmurer.github.io/CyberThreats/rss.xml"
 MAX_ITEMS = 60
 
@@ -48,7 +49,7 @@ def build():
     rss = ET.Element("rss", {"version": "2.0"})
     channel = ET.SubElement(rss, "channel")
     for key, value in [
-        ("title", "EcliptaGündem"),
+        ("title", YAYIN["ad"]),
         ("link", SITE),
         ("description", "Siber güvenlik gelişmeleri ve zafiyet haberleri; kaynak bağlantılarıyla."),
         ("language", "tr-TR"),

@@ -59,10 +59,12 @@ jobs:
         run: python scripts/build_rss.py
 
       # ── Birleşik veri paketi ───────────────────────────────────
-      # Parçalı JSON dosyalarını tek sibergundem-data.json'a birleştirir.
+      # Parçalı JSON dosyalarını tek ecliptagundem-data.json'a birleştirir.
       # Sayfa (https://eclipta.tr/gundem) bu dosyayı GitHub Pages'ten çeker.
       - name: Birlesik veri paketi
-        run: python scripts/build_bundle.py
+        run: |
+          python scripts/build_bundle.py
+          test -s docs/data/ecliptagundem-data.json
       # ───────────────────────────────────────────────────────────
 
       - name: Degisiklikleri isle
