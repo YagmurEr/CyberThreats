@@ -17,8 +17,10 @@ from zoneinfo import ZoneInfo
 
 if __package__:
     from .ai_radar import haber_etiketle
+    from .news_priority import selection
 else:
     from ai_radar import haber_etiketle
+    from news_priority import selection
 try:
     import defusedxml.ElementTree as ET  # XXE koruması
 except ImportError:
@@ -81,7 +83,7 @@ def akis_oku(kaynak):
             continue
         kayit = {
             "id": hashlib.sha1(link.encode("utf-8"), usedforsecurity=False).hexdigest()[:12],
-            "tarih": t.date().isoformat(), "kaynak": kaynak["ad"], "baslik": baslik, "url": link,
+            "tarih": t.date().isoformat(), "yayinZamani": t.isoformat(), "kaynak": kaynak["ad"], "baslik": baslik, "url": link,
         }
         oz = temiz(ozet)
         if oz and oz != baslik:
@@ -151,28 +153,15 @@ def main():
             print(f"UYARI: {k['ad']} okunamadı: {e}", file=sys.stderr)
             durum.append({"kaynak": k["ad"], "durum": "hata"})
 
-    esik = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=KAYNAK.get("saklamaGunu", 15))).date().isoformat()
-    liste = sorted((h for h in hepsi.values() if h["tarih"] >= esik), key=lambda h: (h["tarih"], h["id"]), reverse=True)
-
-    # Kaynak başına limit (en yeni N haber)
-    kaynak_limiti = KAYNAK.get("kaynakBasinaLimit", 0)
-    if kaynak_limiti > 0:
-        kaynak_sayac = {}
-        limitli = []
-        for h in liste:
-            k = h.get("kaynak", "")
-            kaynak_sayac[k] = kaynak_sayac.get(k, 0) + 1
-            if kaynak_sayac[k] <= kaynak_limiti:
-                limitli.append(h)
-        liste = limitli
-
-    genel, sonuc = 0, []
-    for h in liste:
-        if h["grup"] == "Genel":
-            genel += 1
-            if genel > KAYNAK.get("genelHaberLimiti", 40):
-                continue
-        sonuc.append(h)
+    bugun = dt.datetime.now(dt.timezone.utc).date()
+    saklama = max(1, int(KAYNAK.get("saklamaGunu", 15)))
+    pencere = max(1, min(saklama, int(KAYNAK.get("haberPencereGunu", saklama))))
+    esik = (bugun - dt.timedelta(days=pencere - 1)).isoformat()
+    sonuc = selection(
+        (h for h in hepsi.values() if esik <= h["tarih"] <= bugun.isoformat()),
+        per_source=KAYNAK.get("kaynakBasinaLimit", 0),
+        general_budget=KAYNAK.get("genelHaberLimiti", 40),
+    )
 
     yol.write_text(json.dumps({
         "guncelleme": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),

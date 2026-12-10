@@ -2,6 +2,7 @@
   "aciklama": "Otomatik haber akışı kaynakları (RSS/Atom). Yeni kaynak eklemek için bu listeye satır ekleyin; 'aktif': false ile geçici olarak kapatabilirsiniz. Erişilemeyen kaynak iş akışını durdurmaz, yalnızca günlüğe yazılır.",
   "genelHaberLimiti": 60,
   "saklamaGunu": 15,
+  "haberPencereGunu": 2,
   "kaynakBasinaLimit": 5,
   "kaynaklar": [
     {
@@ -63,7 +64,7 @@
       "ad": "Microsoft Security Update Guide",
       "url": "https://api.msrc.microsoft.com/update-guide/rss",
       "aktif": true,
-      "baslikDeseni": "(?<!\\w)(?:Exchange (?:Server|Online)|Active Directory|IIS|Internet Information Services|ASP\\.NET|HTTP\\.sys|\\.NET Framework)\\b"
+      "baslikDeseni": "(?<!\\w)(?:Exchange (?:Server|Online)|OWA|Outlook (?:Web Access|Web App|on the [Ww]eb)|Active Directory|IIS|Internet Information Services|ASP\\.NET|HTTP\\.sys|\\.NET Framework)\\b"
     },
     {
       "ad": "CERT-EU",
