@@ -15,7 +15,7 @@ from datetime import datetime, timezone, timedelta
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
 CFG = json.loads((ROOT / "config" / "izleme.json").read_text(encoding="utf-8"))
-HEADERS = {"User-Agent": "eclipta-tehdit-veri/1.0 (+https://eclipta.tr/sibergundem)"}
+HEADERS = {"User-Agent": "eclipta-tehdit-veri/1.0 (+https://eclipta.tr/gundem)"}
 
 URUNLER = [
     ("fortigate", "FortiGate", "Guvenlik Duvari", "Fortinet"),

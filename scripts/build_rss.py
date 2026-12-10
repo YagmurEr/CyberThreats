@@ -9,8 +9,8 @@ from xml.etree import ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
-SITE = "https://eclipta.tr/sibergundem"
-FEED = "https://YagmurEr.github.io/EcliptaCyberThreats/rss.xml"
+SITE = "https://eclipta.tr/gundem"
+FEED = "https://yagmurer.github.io/CyberThreats/rss.xml"
 MAX_ITEMS = 60
 
 
@@ -48,11 +48,11 @@ def build():
     rss = ET.Element("rss", {"version": "2.0"})
     channel = ET.SubElement(rss, "channel")
     for key, value in [
-        ("title", "Eclipta SiberGündem"),
+        ("title", "EcliptaGündem"),
         ("link", SITE),
         ("description", "Siber güvenlik gelişmeleri ve zafiyet haberleri; kaynak bağlantılarıyla."),
         ("language", "tr-TR"),
-        ("generator", "EcliptaCyberThreats scripts/build_rss.py"),
+        ("generator", "EcliptaGündem scripts/build_rss.py"),
         ("atom:link", None),
     ]:
         if value is not None:

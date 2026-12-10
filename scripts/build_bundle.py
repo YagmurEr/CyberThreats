@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_bundle.py — SiberGündem birleşik veri paketi oluşturucusu
+build_bundle.py — EcliptaGündem birleşik veri paketi oluşturucusu
 
 Pipeline'ın docs/data/ altında ürettiği parçalı JSON dosyalarını ve
 config/izleme.json grup tanımlarını birleştirip tek bir

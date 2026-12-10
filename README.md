@@ -4,7 +4,7 @@
 
 🔗 **Live:** [eclipta.tr/gundem](https://eclipta.tr/gundem)
 
-![EcliptaGundem Dashboard](screenshot.png)
+![EcliptaGündem Dashboard](screenshot.png)
 
 ---
 
