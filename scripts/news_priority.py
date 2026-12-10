@@ -25,7 +25,7 @@ ENTERTAINMENT = pattern(r'\b(?:game awards|steamdb|path of exile|gameplay traile
 CLICKBAIT = pattern(r'best .{0,70}(?:antivirus|vpn)|\btop 10 .{0,70}(?:antivirus|vpn)|en iyi .{0,70}(?:antivirus|vpn)')
 OFFICIAL = {'Microsoft Security Update Guide', 'CERT-EU'}
 SECURITY_PUBLISHERS = {'SecurityWeek', 'The Hacker News', 'BleepingComputer', 'Help Net Security',
-                       'Dark Reading', 'GBHackers', 'Cybersecurity Dive', 'Hackread', 'SOC Prime',
+                       'Dark Reading', 'GBHackers', 'Cyber Security News', 'Cybersecurity Dive', 'Hackread', 'SOC Prime',
                        'Schneier on Security', 'SANS Internet Storm Center'}
 PIN_URL = 'https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/'
 

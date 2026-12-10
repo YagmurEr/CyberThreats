@@ -17,7 +17,7 @@
 | **Pre-KEV exploit tracking** | Vulnerabilities actively exploited in the wild *before* entering the KEV catalog, with measured detection-gap windows |
 | **KVKK breach notifications** | Turkish data breach disclosures classified by sector and attack type |
 | **GDPR Enforcement Decisions** | 2026 sanctions, country map and searchable decision table ([live view](https://eclipta.tr/gundem#secGdpr)) |
-| **Cybersecurity news** | Headlines from 14 configured RSS/Atom sources, translated into Turkish when available; includes the **AI & Agentic** filter |
+| **Cybersecurity news** | Headlines from 15 configured RSS/Atom sources, translated into Turkish when available; includes the **AI & Agentic** filter |
 | **AI Radar (AI & Agent Security)** | LangChain, Ollama, selected MCP components, vLLM and n8n, ranked by confirmed exploitation records ([live view](https://eclipta.tr/gundem#secAi)) |
 | **EPSS top-10** | Highest exploitation-probability CVEs surfaced daily |
 | **Version & EOL tracking** | Current release and end-of-life dates for tracked products via endoflife.date |
@@ -41,7 +41,7 @@
 │              GitHub Actions (4×/day)             │
 │                                                 │
 │  fetch_kev.py ─→ CISA KEV + EPSS + CVSS        │
-│  fetch_news.py ─→ 14 RSS/Atom sources           │
+│  fetch_news.py ─→ 15 RSS/Atom sources           │
 │  ceviri.py ────→ EN→TR translation (DeepL)      │
 │  fetch_surum.py → endoflife.date versions       │
 │  build_rss.py ─→ RSS feed                       │

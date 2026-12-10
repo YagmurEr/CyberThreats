@@ -34,6 +34,13 @@ class TestPriority(unittest.TestCase):
         self.assertEqual(label_news(item('A vulnerability in application X',5,cvss=5.5))['oncelik'],50)
         self.assertEqual(label_news(item('Another vulnerability CVE-2026-10001',6,ozet='CVSS score: 8.4'))['oncelik'],105)
 
+    def test_cyber_security_news_uses_standard_security_priority_and_quotas(self):
+        row = item('NGINX Vulnerability Could Expose Web Server Memory',1,'Zafiyet','Cyber Security News',cvss=6.9)
+        got = label_news(row)
+        self.assertEqual((got['akis'],got['oncelik']),('siber',50))
+        self.assertEqual(selection([row],per_source=5,general_budget=60)[0]['id'],'1')
+        self.assertEqual(selection([row],per_source=5,general_budget=0),[])
+
     def test_canonical_nemesiis_pin_and_url_dedup(self):
         pinned={**item('NemesIIS vulnerability exploited',1,publisher='SecurityWeek'),'url':PIN_URL}
         copy=item('Critical NemesIIS vulnerability gets security update',2,'Zafiyet','Second source')
