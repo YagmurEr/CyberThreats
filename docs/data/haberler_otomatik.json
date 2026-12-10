@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-09T16:33:21+00:00",
+ "guncelleme": "2026-12-10T00:08:48+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -55,6 +55,21 @@
    "kaynak": "Wccftech",
    "durum": "ok",
    "adet": 20
+  },
+  {
+   "kaynak": "Microsoft Security Update Guide",
+   "durum": "ok",
+   "adet": 187
+  },
+  {
+   "kaynak": "CERT-EU",
+   "durum": "ok",
+   "adet": 10
+  },
+  {
+   "kaynak": "SANS Internet Storm Center",
+   "durum": "ok",
+   "adet": 10
   }
  ],
  "haberler": [
@@ -69,6 +84,30 @@
    "kategori": "Genel",
    "baslikTr": "AMD, Satışları Daha Düşük Olmasına Rağmen Gelir Açısından NVIDIA’yı Geride Bıraktı; RX 9070 XT ise Amazon ABD’de En Popüler Kart Olmaya Devam Ediyor",
    "ozetTr": "Amazon ABD’nin en son satış verileri, AMD’nin uzun bir aradan sonra hem GPU ortalama satış fiyatı (ASP) hem de gelir açısından NVIDIA’yı geride bıraktığını ortaya koyuyor; RDNA 4 ise hâlâ en popüler GPU mimarisi olmaya devam ediyor. Amazon ABD’nin Kasım ayı verileri, AMD’yi hem GPU pazar payı hem de ASP açısından NVIDIA’nın önüne yerleştiriyor; RDNA 4 ise hâlâ en popüler GPU mimarisi olmaya devam ediyor."
+  },
+  {
+   "id": "f968ecd8c70f",
+   "tarih": "2026-12-09",
+   "kaynak": "SANS Internet Storm Center",
+   "baslik": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+   "url": "https://isc.sans.edu/diary/rss/33592",
+   "ozet": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.&#xd;",
+   "grup": "Microsoft",
+   "kategori": "Zafiyet",
+   "baslikTr": "NemesIIS - Microsoft IIS sunucularınızı derhal güncelleyin (9 Aralık Çarşamba)",
+   "ozetTr": "DÜZENLEME: RCE istismarının tam sürümü yayınlandığından ve bunun kolayca solucan haline getirilebileceğinden, Infocon seviyesini SARI’ya yükseltiyoruz.&#xd;"
+  },
+  {
+   "id": "f4bc3793deee",
+   "tarih": "2026-12-09",
+   "kaynak": "Wccftech",
+   "baslik": "CD Projekt RED Will Build AI Tools to Speed Up Development, but Its CFO Says Storyline, Graphics, Animations and Music Are “Created by People for People”",
+   "url": "https://wccftech.com/cd-projekt-red-ai-tools-development-created-by-people-for-people/",
+   "ozet": "In an interview with Reuters, CD Projekt RED Chief Financial Officer Piotr Nielubowicz revealed the Polish studio's intention to develop AI-based tools to increase development efficiency, while ensuring none of them are player-facing. In short, assets are made by humans, but AI tools can still speed",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "CD Projekt RED, geliştirme sürecini hızlandırmak için yapay zeka araçları geliştirecek, ancak şirketin CFO’su hikâye, grafikler, animasyonlar ve müziğin “insanlar tarafından insanlar için yaratıldığını” belirtiyor",
+   "ozetTr": "Reuters’a verdiği röportajda, CD Projekt RED Finans Direktörü Piotr Nielubowicz, Polonyalı stüdyonun geliştirme verimliliğini artırmak amacıyla yapay zeka tabanlı araçlar geliştirmeyi planladığını, ancak bunların hiçbirinin oyunculara açık olmayacağını açıkladı. Kısacası, varlıklar insanlar tarafından oluşturuluyor, ancak yapay zeka araçları yine de süreci hızlandırabilir"
   },
   {
    "id": "f4b69977e7ff",
@@ -95,6 +134,18 @@
    "ozetTr": "Microsoft, 2026 yılını özellikle kapsamlı bir Windows 11 güncellemesiyle kapatıyor. Şirketin yılın son “Patch Tuesday” etkinliği kapsamında 8 Aralık’ta yayınlanan KB5135566 numaralı kümülatif güncelleme, işletim sistemine uzun zamandır beklenen birçok iyileştirmenin yanı sıra önemli hata düzeltmeleri ve bir ast"
   },
   {
+   "id": "f3923ece83c8",
+   "tarih": "2026-12-09",
+   "kaynak": "SANS Internet Storm Center",
+   "baslik": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+   "url": "https://isc.sans.edu/diary/rss/33594",
+   "ozet": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)&#x3f; &#xd;",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Cloudflare’in GraphQL Analytics API’siyle Tehdit Avcılığı, (9 Aralık Çarşamba)",
+   "ozetTr": "CloudFlare Web Uygulaması Güvenlik Duvarı (WAF) kullanıyorsanız, NemesIIS gibi saldırıların hedefi olup olmadığınızı nasıl anlayabilirsiniz?&#x3f; &#xd;"
+  },
+  {
    "id": "ee4180b5a24e",
    "tarih": "2026-12-09",
    "kaynak": "SecurityWeek",
@@ -105,6 +156,21 @@
    "kategori": "Zafiyet",
    "baslikTr": "Kurumsal Yama Salısı: Adobe, Fortra, Ivanti ve Nvidia Güvenlik Açıklarını Giderdi",
    "ozetTr": "Adobe, Arista, Fortra, Ivanti, Nvidia ve WatchGuard, “Patch Tuesday” güvenlik bildirimlerini yayınladı. “Kurumsal Patch Tuesday: Adobe, Fortra, Ivanti ve Nvidia Güvenlik Açıklarını Giderdi” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
+   "id": "ec4d3306f132",
+   "tarih": "2026-12-09",
+   "kaynak": "BleepingComputer",
+   "baslik": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "ozet": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "etiketler": [
+    "AI & Agentic"
+   ],
+   "baslikTr": "ClickFix saldırıları, kurbanın verilerini çalmak için OpenCode AI ajanı yükler",
+   "ozetTr": "Kripto para kullanıcılarını hedef alan bir ClickFix kampanyası, meşru OpenCode uygulamasını kötüye kullanarak, ele geçirilmiş Windows sistemlerine yüklenen komut dosyaları aracılığıyla yapay zeka ajanlarına zararlı talimatlar iletiyor. [...]"
   },
   {
    "id": "e96e3c81bf3a",
@@ -155,16 +221,16 @@
    "ozetTr": "2026’da piyasaya çıkacak tek büyük oyun Path of Exile 2’dir. İki yıllık ücretli erken erişim döneminin ardından, popüler izometrik aksiyon RPG’sinin devam oyunu, sadece iki gün sonra, 11 Kasım Cuma günü 1.0 sürümüne geçecek ve kalıcı olarak ücretsiz oynanabilir modele geçecek. 1.0 sürümü öncesinde yapılan bir röportajda"
   },
   {
-   "id": "e2c15fb52856",
+   "id": "e21152bc5a03",
    "tarih": "2026-12-09",
-   "kaynak": "Wccftech",
-   "baslik": "The Game Awards 2026 Announcements From Square Enix, CAPCOM, Rockstar Games and Kojima Productions May Have Leaked, As TestApps Surface on SteamDB",
-   "url": "https://wccftech.com/the-game-awards-2026-square-enix-capcom-rockstar-games-kojima-productions-leaked/",
-   "ozet": "The Game Awards 2026 is right around the corner, and between Geoff Keighley's team's own teases and rumors, it definitely feels like it will be a show to remember for PC, PlayStation 5, Xbox Series X&#124;S, and Nintendo Switch 2 users. Adding to the excitement for Thursday's show is another involun",
+   "kaynak": "SecurityWeek",
+   "baslik": "The Hidden Cost of Bias in Cybersecurity",
+   "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+   "ozet": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek.",
    "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "baslikTr": "SteamDB’de TestApps’in ortaya çıkmasıyla birlikte, Square Enix, CAPCOM, Rockstar Games ve Kojima Productions’ın The Game Awards 2026’daki duyuruları sızmış olabilir",
-   "ozetTr": "The Game Awards 2026 artık çok yakında ve Geoff Keighley’in ekibinin kendi ipuçları ile dolaşan söylentiler arasında, bu etkinliğin PC, PlayStation 5, Xbox Series X&S ve Nintendo Switch 2 kullanıcıları için kesinlikle unutulmaz bir gösteri olacağına dair bir his var. Perşembe günkü şova olan heyecanı daha da artıran bir başka gelişme ise..."
+   "kategori": "Genel",
+   "baslikTr": "Siber Güvenlikte Önyargının Gizli Maliyeti",
+   "ozetTr": "Eksik telemetri verileri, test edilmemiş kontrol mekanizmaları ve manşetlere dayalı öncelikler, güvenlik ekiplerine yanlış bir güven hissi verebilir ve kaynakları kuruluşlarının gerçekte karşı karşıya olduğu risklerden uzaklaştırabilir. “Siber Güvenlikte Önyargının Gizli Maliyeti” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
    "id": "e1edf236ba72",
@@ -239,6 +305,45 @@
    "ozetTr": "Microsoft’un Aralık 2026 tarihli “Patch Tuesday” güncellemesi, CVE-2026-145705 olarak takip edilen ve IIS2Bleed olarak adlandırılan Windows HTTP.sys sürücüsündeki yüksek önem derecesine sahip bir güvenlik açığı da dahil olmak üzere, rekor sayıda güvenlik açığını gidermektedir. Microsoft, bu güvenlik açığını CVSS puanı ile bir bilgi sızıntısı açığı olarak sınıflandırmaktadır."
   },
   {
+   "id": "c8f003c65075",
+   "tarih": "2026-12-09",
+   "kaynak": "Hackread",
+   "baslik": "Beyond Digital Cash: The Cryptocurrencies With Practical Uses in the Real World",
+   "url": "https://hackread.com/beyond-digital-cash-cryptocurrencies-real-world/",
+   "ozet": "Compare real-world cryptocurrency uses, from Ethereum smart contracts and Render’s GPU network to BNB fees, XRP payments, and tips sent with Dogecoin.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Dijital Paranın Ötesinde: Gerçek Dünyada Pratik Kullanım Alanları Olan Kripto Para Birimleri",
+   "ozetTr": "Ethereum akıllı sözleşmelerinden ve Render’ın GPU ağına, BNB ücretlerinden, XRP ödemelerine ve Dogecoin ile gönderilen bahşişlere kadar kripto para birimlerinin gerçek hayattaki kullanımlarını karşılaştırın."
+  },
+  {
+   "id": "c85185f57036",
+   "tarih": "2026-12-09",
+   "kaynak": "BleepingComputer",
+   "baslik": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "ozet": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "baslikTr": "Latitude.sh adlı bare metal barındırma hizmetinde meydana gelen güvenlik ihlali, müşteri sunucularının ele geçirilmesine yol açtı",
+   "ozetTr": "Bulut altyapı sağlayıcısı Latitude.sh, yönetim platformunda ve sanal makinelerde hizmet kesintisine yol açan bir siber saldırıya maruz kaldı. [...]"
+  },
+  {
+   "id": "c80671ee59ea",
+   "tarih": "2026-12-09",
+   "kaynak": "Dark Reading",
+   "baslik": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+   "ozet": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "etiketler": [
+    "AI & Agentic"
+   ],
+   "baslikTr": "'Dolos' Yapay Zeka Saldırısı, Görüntülerin İçine Kötü Amaçlı Komutlar Gizliyor",
+   "ozetTr": "Steganografik tehdit vektörü, yapay zeka ajanlarının işleyişini bozabilecek “komut satırı enjeksiyonu” tarzı saldırıların bir sonraki, gizlenmiş aşamasını temsil etmektedir."
+  },
+  {
    "id": "c6523dc6177f",
    "tarih": "2026-12-09",
    "kaynak": "GBHackers",
@@ -287,18 +392,6 @@
    "ozetTr": "CVE-2026-142748 olarak kaydedilen bu güvenlik açığı, kimlik doğrulaması yapılmamış saldırganların uzaktan kod çalıştırmasına olanak tanıyabilir. “Microsoft ‘NemesIIS’ Güvenlik Açığı, Açıklanmasından Birkaç Saat Sonra İstismar Edildi” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
-   "id": "abac472325ba",
-   "tarih": "2026-12-09",
-   "kaynak": "SecurityWeek",
-   "baslik": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
-   "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/",
-   "ozet": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared first on SecurityWeek.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Gizemli Fortra Güvenlik Olayının Ardından Cobalt Strike Lisansları İptal Edildi",
-   "ozetTr": "Fortra’nın yapay zeka kaynaklı olarak tanımladığı bu olay, şirketin e-posta güvenliği ve marka koruma hizmetlerini de askıya almasına neden oldu. “Gizemli Fortra Güvenlik Olayının Ardından Cobalt Strike Lisansları İptal Edildi” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
    "id": "aad7b52fecd4",
    "tarih": "2026-12-09",
    "kaynak": "Hackread",
@@ -311,6 +404,18 @@
    "ozetTr": "CloudSEK, Çin ile bağlantılı bir siber suç hizmetinin 1.000 adet bot kontrolü atlatma yöntemini sadece 1 dolara sattığını ortaya çıkardı. Bu hizmet, 94 şirketi listeliyor ve 17 önde gelen güvenlik sistemini hedef alıyor."
   },
   {
+   "id": "a9ac033d35a6",
+   "tarih": "2026-12-09",
+   "kaynak": "Hackread",
+   "baslik": "PHP2Shell Exposure Persists Across Thousands of Vendors, Panorays Data Shows",
+   "url": "https://hackread.com/php2shell-exposure-persists-vendors-panorays-data/",
+   "ozet": "New research reveals a persistent gap in third-party remediation despite a 58% decline in exposed vendors across enterprise supply chains.",
+   "grup": "PHP",
+   "kategori": "Genel",
+   "baslikTr": "Panorays verilerine göre, PHP2Shell güvenlik açığı binlerce satıcıda hâlâ devam ediyor",
+   "ozetTr": "Yeni bir araştırma, kurumsal tedarik zincirlerinde risk altındaki tedarikçi sayısında %58’lik bir düşüşe rağmen, üçüncü taraf düzeltme süreçlerinde devam eden bir eksiklik olduğunu ortaya koyuyor."
+  },
+  {
    "id": "a91b4ee49c6a",
    "tarih": "2026-12-09",
    "kaynak": "Help Net Security",
@@ -319,6 +424,9 @@
    "ozet": "Transmit Security has announced Agent Identity Firewall, the second module of its Agentic Trust solution. Deployed inline via leading CDNs like Cloudflare, Akamai and Fastly, it adds continuous runtime authorization to any CIAM stack without platform migrations or code changes. Sitting in front of e",
    "grup": "Genel",
    "kategori": "Genel",
+   "etiketler": [
+    "AI & Agentic"
+   ],
    "baslikTr": "Transmit Security, mevcut CIAM yığınlarına gerçek zamanlı yapay zeka tabanlı kullanıcı yetkilendirme özelliği getiriyor",
    "ozetTr": "Transmit Security, Agentic Trust çözümünün ikinci modülü olan Agent Identity Firewall’u duyurdu. Cloudflare, Akamai ve Fastly gibi önde gelen CDN’ler aracılığıyla sıralı olarak devreye alınan bu modül, platform geçişleri veya kod değişiklikleri gerektirmeden herhangi bir CIAM yığınına sürekli çalışma zamanı yetkilendirme özelliği ekler. E-"
   },
@@ -333,6 +441,18 @@
    "kategori": "Zafiyet",
    "baslikTr": "CVE-2026-125690: TeamViewer’da bulunan kritik güvenlik açığı zinciri, kimlik doğrulaması yapılmadan uzaktan kod çalıştırılmasına olanak tanıyor",
    "ozetTr": "Uzaktan erişim ve Uzaktan İzleme ve Yönetim (RMM) çözümleri, kurumsal altyapıya ilk erişim sağlamaya çalışan saldırganlar için hâlâ cazip bir saldırı yüzeyi oluşturmaya devam ediyor. TeamViewer, kısa süre önce CVE-2026-125690 olarak izlenen ve saldırganların..."
+  },
+  {
+   "id": "9bb4bb039a5d",
+   "tarih": "2026-12-09",
+   "kaynak": "The Hacker News",
+   "baslik": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "ozet": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian stat",
+   "grup": "Genel",
+   "kategori": "APT / Tehdit Aktörü",
+   "baslikTr": "Rusya ile bağlantılı “Caspian Raven” hacker grubu, siber casusluk kampanyasında 36 kuruluşu hedef aldı",
+   "ozetTr": "Siber güvenlik araştırmacıları, Orta Asya ve Kafkasya’daki enerji, savunma, kamu ve havacılık kuruluşlarını hedef alan bir siber casusluk kampanyasının ayrıntılarını ortaya çıkardı. Check Point Research (CPR) tarafından “Caspian Raven” adı altında izlenen bu faaliyetin, Rusya devletine ait olduğu değerlendiriliyor."
   },
   {
    "id": "9a4713342588",
@@ -443,18 +563,6 @@
    "ozetTr": "Microsoft Windows’ta IIS2Bleed (CVE-2026-145705) olarak adlandırılan yeni bir güvenlik açığı, kimlik doğrulaması yapılmamış uzaktaki saldırganların sunucu belleğini okumasına ve hassas verileri çalmasına olanak tanıyor; bu durum, belirli IIS/ASP.NET yapılandırmaları altında uzaktan kod yürütme (RCE) riskine yol açabilir. [...]"
   },
   {
-   "id": "80f8fe46f525",
-   "tarih": "2026-12-09",
-   "kaynak": "BleepingComputer",
-   "baslik": "Microsoft fixes boot issues caused by recent Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "ozet": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-   "grup": "Microsoft",
-   "kategori": "Genel",
-   "baslikTr": "Microsoft, son Windows güncellemelerinin yol açtığı önyükleme sorunlarını giderdi",
-   "ozetTr": "Microsoft, Ekim 2026’dan bu yana yayınlanan Windows 11 güncellemeleri yüklendikten sonra, PxHlpa64.sys sürücülerinin güncel olmadığı sistemlerde önyükleme sorunlarına yol açan bilinen bir sorunu gidermiştir. [...]"
-  },
-  {
    "id": "738d16ee7a81",
    "tarih": "2026-12-09",
    "kaynak": "The Hacker News",
@@ -479,28 +587,40 @@
    "ozetTr": "Pomeroy Technologies, kurumsal güvenlik hizmetlerinin sunumuna ajan tabanlı yapay zekayı doğrudan entegre eden, yapay zeka tabanlı bir yönetilen güvenlik çözümü olan SmartCyber’ın piyasaya sürüldüğünü duyurdu. Pomeroy’un uyarlanabilir yapay zeka platformu BanzAI ile desteklenen SmartCyber, içgörü ve öneriler üretmenin ötesine geçerek"
   },
   {
-   "id": "694b664bacc6",
+   "id": "6cddcbc04f6c",
    "tarih": "2026-12-09",
-   "kaynak": "The Hacker News",
-   "baslik": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "ozet": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78",
-   "grup": "Microsoft",
-   "kategori": "Zafiyet",
-   "baslikTr": "Microsoft, 1.329 güvenlik açığını rekor bir sayıyla düzeltti; hackerlar ise bunlardan ikisini aktif olarak istismar ediyor",
-   "ozetTr": "Microsoft, 2026 yılını ürünlerinde rekor sayıda olan 1.329 güvenlik açığına yönelik düzeltmelerle kapattı; bunlara, sürümün yayınlandığı tarihte kamuoyunca bilinen olarak işaretlenmiş iki güvenlik açığı da dahildi. Bu güvenlik açıklarından 811'i Windows'ta, 220'si Office'te, 104'ü SQL Server'da ve 78'i"
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "Trump’s national cyber director nominee awaits tough questions",
+   "url": "https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-trump-nominee-hearing/876906/",
+   "ozet": "Kirsten Davies will face major challenges if she&rsquo;s confirmed, including developing a coherent AI strategy and repairing relationships with critical infrastructure operators.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Trump’ın ulusal siber güvenlik direktörü adayı zorlu sorularla karşı karşıya kalacak",
+   "ozetTr": "Kirsten Davies, göreve atanması halinde, tutarlı bir yapay zeka stratejisi geliştirmek ve kritik altyapı işletmecileriyle ilişkileri düzeltmek gibi önemli zorluklarla karşı karşıya kalacak."
   },
   {
-   "id": "5f31af369b4c",
+   "id": "61876bd5362c",
    "tarih": "2026-12-09",
-   "kaynak": "BleepingComputer",
-   "baslik": "Microsoft resolves SQL Server issues caused by Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "ozet": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "Attackers pounce on critical Microsoft vulnerability within hours of disclosure",
+   "url": "https://www.cybersecuritydive.com/news/attackers-critical-microsoft-vulnerability-hours-disclosure/876837/",
+   "ozet": "Hundreds of organizations are already impacted and researchers warn that secrets have been targeted for theft.",
+   "grup": "Microsoft",
+   "kategori": "Zafiyet",
+   "baslikTr": "Saldırganlar, Microsoft’un kritik güvenlik açığını, açıklanmasından birkaç saat sonra hemen istismar etmeye başladı",
+   "ozetTr": "Yüzlerce kuruluş şimdiden bu durumdan etkilenmiş durumda ve araştırmacılar, gizli bilgilerin çalınmak üzere hedef alındığı konusunda uyarıyor."
+  },
+  {
+   "id": "5940eded0761",
+   "tarih": "2026-12-09",
+   "kaynak": "CERT-EU",
+   "baslik": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+   "ozet": "On 8 December 2026, Microsoft released security updates addressing two critical vulnerabilities affecting web servers running Microsoft Internet Information Services (IIS): - CVE-2026-142748 (dubbed NemesIIS), a critical remote code execution vulnerability in ASP.NET on .NET Framework - CVE-2026-145",
    "grup": "Microsoft",
    "kategori": "Genel",
-   "baslikTr": "Microsoft, Windows güncellemelerinin yol açtığı SQL Server sorunlarını giderdi",
-   "ozetTr": "Microsoft, Ekim 2026’daki “Patch Tuesday” gününden bu yana yayınlanan Windows güncellemeleri yüklendikten sonra SQL Server’da performans ve kararlılık sorunlarına yol açan bilinen bir sorunu gidermiştir. [...]"
+   "baslikTr": "2026-024: Microsoft IIS, .NET Framework ve HTTP.sys’teki Kritik Güvenlik Açıkları",
+   "ozetTr": "8 Aralık 2026 tarihinde Microsoft, Microsoft Internet Information Services (IIS) çalıştıran web sunucularını etkileyen iki kritik güvenlik açığını gideren güvenlik güncellemelerini yayınladı: - CVE-2026-142748 (NemesIIS olarak adlandırılan), .NET Framework üzerindeki ASP.NET'te bulunan kritik bir uzaktan kod yürütme güvenlik açığı - CVE-2026-145"
   },
   {
    "id": "53605713aecd",
@@ -523,8 +643,33 @@
    "ozet": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
    "grup": "Genel",
    "kategori": "Genel",
+   "etiketler": [
+    "AI & Agentic"
+   ],
    "baslikTr": "Linux'taki bir hata, Claude Cowork'ta sanal alan kaçışına olanak tanıyor",
    "ozetTr": "Yapay zeka asistanınız, sizin için olduğu kadar bir saldırgan için de yararlı olabilir; bu sayede, siz farkında olmadan saldırgan, makinenizde gizlice kod çalıştırabilir."
+  },
+  {
+   "id": "34063eab3c22",
+   "tarih": "2026-12-09",
+   "kaynak": "SANS Internet Storm Center",
+   "baslik": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+   "url": "https://isc.sans.edu/diary/rss/33590",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "9 Aralık 2026 Çarşamba Günü için ISC Stormcast https://isc.sans.edu/podcastdetail/10210, (9 Aralık Çarşamba)"
+  },
+  {
+   "id": "1e7d384e3454",
+   "tarih": "2026-12-09",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "Munich Re slowly recovers from cyberattack that disrupted global systems",
+   "url": "https://www.cybersecuritydive.com/news/munich-re-recovers-cyberattack-disrupted-global-systems/876831/",
+   "ozet": "German prosecutors opened a criminal inquiry into the incident at the reinsurance giant.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "Munich Re, küresel sistemleri aksatan siber saldırının etkisinden yavaş yavaş toparlanıyor",
+   "ozetTr": "Alman savcılar, bu reasürans devinde meydana gelen olayla ilgili olarak bir ceza soruşturması başlattı."
   },
   {
    "id": "112bb1fbe61e",
@@ -539,28 +684,98 @@
    "ozetTr": "Microsoft’un Aralık 2026 tarihli “Patch Tuesday” güncellemesi, ürün ekosistemindeki yüzlerce güvenlik açığını gidermektedir. Bunlar arasında, CVE-2026-142748 olarak izlenen ve NemesIIS olarak adlandırılan .NET Framework’teki kritik bir uzaktan kod yürütme (RCE) açığı da bulunmaktadır. Bu güvenlik açığı, kimlik doğrulaması yapılmamış uzaktaki saldırganların e"
   },
   {
-   "id": "fe5433e1a1e5",
-   "tarih": "2026-12-08",
+   "id": "06df7ce7ac79",
+   "tarih": "2026-12-09",
    "kaynak": "Dark Reading",
-   "baslik": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-   "ozet": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+   "baslik": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "ozet": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Güvenlik Açığı Olan, Vibe Kodlu MCP Sunucuları Yapay Zeka Ekosistemini Tehlikeye Atıyor",
-   "ozetTr": "Araştırmacılar, yaygın olarak kullanılan MCP sunucularında 100’den fazla güvenlik açığı tespit etti; bu açıklar, kötü niyetli aktörlere yapay zeka sistemlerini manipüle etme ve kurumsal ağlara sızma imkânı verebilir."
+   "baslikTr": "Fortra, Cobalt Strike’ta yaşanan kesintinin bir siber saldırı olduğunu doğruladı",
+   "ozetTr": "Şirket, tüm Cobalt Strike lisanslarını iptal ettiği ve indirme sunucusunu çevrimdışı hale getirdiği, ayrıntıları açıklanmayan bir olayın, yapay zeka destekli bir bileşeni olan bir siber saldırı olduğunu belirtti."
   },
   {
-   "id": "fd2e93ce955a",
-   "tarih": "2026-12-08",
+   "id": "050ac2fef7a3",
+   "tarih": "2026-12-09",
    "kaynak": "Dark Reading",
-   "baslik": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-   "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-   "ozet": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+   "baslik": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "ozet": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+   "grup": "Microsoft",
+   "kategori": "Zafiyet",
+   "baslikTr": "Microsoft’un ‘NemesIIS’ adlı kritik güvenlik açığı aktif olarak istismar ediliyor",
+   "ozetTr": "Microsoft’un İnternet Bilgi Hizmetleri’ni (IIS) etkileyen uzaktan kod yürütme açığı olan CVE-2026-142748, teknoloji ekosisteminde geniş bir etki yaratabilir."
+  },
+  {
+   "id": "f90ae1d15748",
+   "tarih": "2026-12-08",
+   "kaynak": "Microsoft Security Update Guide",
+   "baslik": "CVE-2026-122507 HTTP.sys Denial of Service Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122507",
+   "ozet": "Memory allocation with excessive size value in Windows HTTP.sys allows an unauthorized attacker to deny service over a network.",
    "grup": "Genel",
-   "kategori": "Zararlı Yazılım",
-   "baslikTr": "Aylarca Meşru Görünüm Sürdüren Devasa Bir GitHub Bilgi Çalma Kampanyası",
-   "ozetTr": "Geniş çaplı bir Mops Stealer kampanyası, bir günden az bir sürede 3.500’den fazla kötü amaçlı depoyu yaymaya başlamadan önce aylarca sahte GitHub faaliyetleri oluşturdu."
+   "kategori": "Zafiyet",
+   "baslikTr": "CVE-2026-122507 HTTP.sys Hizmet Reddi Güvenlik Açığı",
+   "ozetTr": "Windows HTTP.sys dosyasında aşırı büyük boyutlu bellek tahsisi, yetkisiz bir saldırganın ağ üzerinden hizmet reddi saldırısı gerçekleştirmesine olanak tanır."
+  },
+  {
+   "id": "f849f25593a2",
+   "tarih": "2026-12-08",
+   "kaynak": "SANS Internet Storm Center",
+   "baslik": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+   "url": "https://isc.sans.edu/diary/rss/33586",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "baslikTr": "8 Aralık 2026 Salı Günü için ISC Stormcast https://isc.sans.edu/podcastdetail/10208, (8 Aralık Salı)"
+  },
+  {
+   "id": "f80bb5da3cdf",
+   "tarih": "2026-12-08",
+   "kaynak": "Microsoft Security Update Guide",
+   "baslik": "CVE-2026-122658 HTTP.sys Information Disclosure Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122658",
+   "ozet": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows HTTP.sys allows an authorized attacker to disclose information locally.",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "CVE-2026-122658 HTTP.sys Bilgi Sızıntısı Güvenlik Açığı",
+   "ozetTr": "Windows HTTP.sys'de, uygun olmayan senkronizasyona sahip paylaşılan kaynakların kullanıldığı eşzamanlı yürütme, yetkili bir saldırganın yerel olarak bilgi sızdırmasına olanak tanır."
+  },
+  {
+   "id": "f53f5d1d8b02",
+   "tarih": "2026-12-08",
+   "kaynak": "Microsoft Security Update Guide",
+   "baslik": "CVE-2026-128173 Microsoft Exchange Online Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128173",
+   "ozet": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
+   "grup": "Microsoft",
+   "kategori": "Zafiyet",
+   "baslikTr": "CVE-2026-128173 Microsoft Exchange Online Uzaktan Kod Yürütme Güvenlik Açığı",
+   "ozetTr": "Microsoft Exchange Online’daki yığın tabanlı tampon taşması, yetkisiz bir saldırganın ağ üzerinden kod çalıştırmasına olanak tanır."
+  },
+  {
+   "id": "f075378b2d89",
+   "tarih": "2026-12-08",
+   "kaynak": "Microsoft Security Update Guide",
+   "baslik": "CVE-2026-133292 ASP.NET Core Denial of Service Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133292",
+   "ozet": "Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "CVE-2026-133292 ASP.NET Core Hizmet Engelleme Güvenlik Açığı",
+   "ozetTr": "ASP.NET Core’daki yetersiz algoritmik karmaşıklık, yetkisiz bir saldırganın ağ üzerinden hizmet reddi saldırısı gerçekleştirmesine olanak tanır."
+  },
+  {
+   "id": "efb7be234f2b",
+   "tarih": "2026-12-08",
+   "kaynak": "Microsoft Security Update Guide",
+   "baslik": "CVE-2026-128008 Windows Internet Information Services Remote Code Execution Vulnerability",
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128008",
+   "ozet": "Out-of-bounds read in Windows Internet Information Services allows an unauthorized attacker to execute code over a network.",
+   "grup": "Microsoft",
+   "kategori": "Zafiyet",
+   "baslikTr": "CVE-2026-128008 Windows Internet Information Services Uzaktan Kod Yürütme Güvenlik Açığı",
+   "ozetTr": "Windows Internet Information Services’teki sınır dışı okuma açığı, yetkisiz bir saldırganın ağ üzerinden kod çalıştırmasına olanak tanır."
   },
   {
    "id": "ecb5439fd5d3",
@@ -575,42 +790,6 @@
    "ozetTr": "İlginç: Ya size, her Mac’te, tek amacı sizin ve çevrenizdeki kişiler hakkında bir grafik oluşturmak olan bir çift arka plan programı bulunduğunu söylesek: kim olduğunuz, kimleri tanıdığınız, bu kişilerin sizinle ve birbirleriyle nasıl ilişkili olduğu, onlarla nasıl iletişim kurduğunuz, nereye gittiğiniz, kiminle gittiğiniz, ne yaptığınız... "
   },
   {
-   "id": "e686b7676261",
-   "tarih": "2026-12-08",
-   "kaynak": "Dark Reading",
-   "baslik": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-   "ozet": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed &quot;NemesIIS.&quot;",
-   "grup": "Microsoft",
-   "kategori": "Zafiyet",
-   "baslikTr": "Microsoft, 2026 Yılını 1.300'den Fazla “Patch Tuesday” Düzeltmesiyle Kapatıyor",
-   "ozetTr": "Aralık ayında yayınlanan güncelleme, aktif olarak istismar edilen iki sıfır gün güvenlik açığına yönelik yamaların yanı sıra, “NemesIIS” olarak adlandırılan kritik bir .NET güvenlik açığına yönelik yamaları da içeriyordu."
-  },
-  {
-   "id": "ad8b2f93c1ec",
-   "tarih": "2026-12-08",
-   "kaynak": "Hackread",
-   "baslik": "Fraud Moves at Machine Speed Now. Compliance Is Learning to Match It.",
-   "url": "https://hackread.com/fraud-moves-machine-speed-compliance-learning-match/",
-   "ozet": "AI-powered crypto scams are accelerating fraud, forcing exchanges and financial institutions to adopt real-time detection, prevention and compliance tools.",
-   "grup": "Genel",
-   "kategori": "Regülasyon",
-   "baslikTr": "Dolandırıcılık Artık Makine Hızında İlerliyor. Mevzuata Uyum da Buna Ayak Uydurmayı Öğreniyor.",
-   "ozetTr": "Yapay zeka destekli kripto dolandırıcılıkları, dolandırıcılık vakalarını hızlandırmakta ve borsaları ile finans kurumlarını gerçek zamanlı tespit, önleme ve uyum araçlarını benimsemeye zorlamaktadır."
-  },
-  {
-   "id": "a4712ac0af57",
-   "tarih": "2026-12-08",
-   "kaynak": "Hackread",
-   "baslik": "Microsoft’s December 2026 Patch Tuesday Addresses 100+ Critical Vulnerabilities",
-   "url": "https://hackread.com/microsoft-december-2026-patch-tuesday-critical-flaws/",
-   "ozet": "Microsoft’s December 2026 Patch Tuesday delivers 1,300+ fixes for products like Exchange, SharePoint and Defender, addressing over 100 critical flaws.",
-   "grup": "Microsoft",
-   "kategori": "Zafiyet",
-   "baslikTr": "Microsoft’un Aralık 2026 tarihli “Patch Tuesday” güncellemesi, 100’den fazla kritik güvenlik açığını gideriyor",
-   "ozetTr": "Microsoft’un Aralık 2026 tarihli “Patch Tuesday” güncellemesi, Exchange, SharePoint ve Defender gibi ürünler için 1.300’den fazla düzeltme sunarak 100’ün üzerinde kritik güvenlik açığını gideriyor."
-  },
-  {
    "id": "979b01f6c50a",
    "tarih": "2026-12-08",
    "kaynak": "Schneier on Security",
@@ -621,6 +800,30 @@
    "kategori": "Genel",
    "baslikTr": "Yapay Zeka Bu Hafta Kriptografiyi Çözecek mi?",
    "ozetTr": "Yapay zeka alanındaki öncü modellerden birinin kriptanalitik alanda bir atılım gerçekleştirdiğine dair söylentiler dolaşıyor. Bu arada, yeni kurulan Kriptografi Olayları İnceleme Grubu (CIRG), yapay zeka sistemleri tarafından ortaya çıkarılan tüm kriptanalitik sonuçları inceleyecek. İsim listesi, bu grubun ne tür sonuçlar beklediğini ima ediyor:"
+  },
+  {
+   "id": "9406081d50b8",
+   "tarih": "2026-12-08",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "Hacker exploits zero-day in Apereo single sign-on service in AI-assisted blitz",
+   "url": "https://www.cybersecuritydive.com/news/hacker-exploits-zero-day-apereo-single-sign-on-ai-assisted/876689/",
+   "ozet": "Victims include a U.S.-based logistics company, a multinational insurance firm and a U.S.-based insurance company.",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "baslikTr": "Bir hacker, yapay zeka destekli ani saldırıda Apereo tek oturum açma hizmetindeki sıfır gün güvenlik açığını istismar etti",
+   "ozetTr": "Mağdurlar arasında ABD merkezli bir lojistik şirketi, çok uluslu bir sigorta şirketi ve ABD merkezli bir sigorta şirketi yer alıyor."
+  },
+  {
+   "id": "7b2ff2109bf2",
+   "tarih": "2026-12-08",
+   "kaynak": "SANS Internet Storm Center",
+   "baslik": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+   "url": "https://isc.sans.edu/diary/rss/33588",
+   "ozet": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday releases exceeding 1,000 vuln",
+   "grup": "Microsoft",
+   "kategori": "Zafiyet",
+   "baslikTr": "Microsoft Yama Salısı: Aralık 2026, (8 Aralık Salı)",
+   "ozetTr": "Microsoft bugün 1.329 güvenlik açığına yönelik yamalar yayınladı. Bu güvenlik açıklarından ikisi halihazırda istismar ediliyor ve diğer ikisi de kamuoyuna duyurulmuş durumda. Güvenlik açıklarının 107’si “kritik” olarak işaretlenmiştir. Bu durum, 1.000’i aşan güvenlik açığını içeren büyük çaplı “Patch Tuesday” yayınlarının son dönemdeki eğilimini sürdürüyor."
   },
   {
    "id": "49266fdc9fd1",
@@ -635,18 +838,6 @@
    "ozetTr": "Hükümet, giderek artan tehditler hakkında yeterince bilgi sahibi olmadığından endişe duyuyor — bu sorun, önemli bir yasanın süresi dolması halinde daha da kötüleşebilir."
   },
   {
-   "id": "f8b0a0427ba3",
-   "tarih": "2026-12-07",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "3 ways to rearchitect identity for the agentic era",
-   "url": "https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213/",
-   "ozet": "AI agents broke traditional identity. Time to shift to continuous visibility and control.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Eylemci çağda kimlik yapısını yeniden tasarlamanın 3 yolu",
-   "ozetTr": "Yapay zeka ajanları geleneksel kimlik kavramını alt üst etti. Artık sürekli görünürlük ve denetime geçme zamanı geldi."
-  },
-  {
    "id": "f0dfbe18b955",
    "tarih": "2026-12-07",
    "kaynak": "SOC Prime",
@@ -654,45 +845,17 @@
    "url": "https://socprime.com/blog/decision-tree-see-how-any-detection-rule-really-works/",
    "ozet": "Every SOC has detection rules that work, but that nobody can fully explain. Written by someone who has since moved on, they&#8217;ve been patched after every false positive and sprawl across dozens of lines of nested logic. Reading rules like that line by line is slow, and one missed branch can mean",
    "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Karar Ağacı: Herhangi Bir Algılama Kuralının Gerçekte Nasıl Çalıştığını Görün",
-   "ozetTr": "Her SOC’nin, işe yarayan ancak kimsenin tam olarak açıklayamadığı algılama kuralları vardır. Artık başka bir yerde çalışan bir kişi tarafından yazılan bu kurallar, her yanlış pozitif sonucun ardından düzeltilmiş ve iç içe geçmiş mantık zincirlerinin onlarca satırına yayılmıştır. Bu tür kuralları satır satır okumak zaman alır ve gözden kaçan tek bir dal bile şu anlama gelebilir:"
+   "kategori": "Genel"
   },
   {
-   "id": "db0b3122fbc0",
+   "id": "ad2550513709",
    "tarih": "2026-12-07",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "AI encryption research spurs government-industry clash over potential restrictions",
-   "url": "https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/",
-   "ozet": "Industry heavyweights&nbsp;and independent experts insist research controls would hurt national security.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Yapay zeka şifreleme araştırmaları, olası kısıtlamalar konusunda hükümet ile sektör arasında bir çatışmaya yol açıyor",
-   "ozetTr": "Sektörün önde gelen isimleri ve bağımsız uzmanlar, araştırma denetimlerinin ulusal güvenliğe zarar vereceği konusunda ısrarcı."
-  },
-  {
-   "id": "a0ee07d5e3e5",
-   "tarih": "2026-12-07",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "Rearchitecting the security data layer: “Feeding the AI machine”",
-   "url": "https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044/",
-   "ozet": "Agentic AI is outpacing legacy SIEMs, pushing security teams to rebuild their data layer from the ground up. Here&#39;s what that migration actually takes.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Güvenlik veri katmanının yeniden yapılandırılması: “Yapay zeka sistemini beslemek”",
-   "ozetTr": "Ajan tabanlı yapay zeka, geleneksel SIEM sistemlerini geride bırakarak güvenlik ekiplerini veri katmanlarını sıfırdan yeniden oluşturmaya zorluyor. İşte bu geçiş sürecinin gerçekte neleri gerektirdiği."
-  },
-  {
-   "id": "897fabb270ac",
-   "tarih": "2026-12-07",
-   "kaynak": "Cybersecurity Dive",
-   "baslik": "Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters",
-   "url": "https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/",
-   "ozet": "Attackers said they stole nearly 3 million patient records spanning 169 gigabytes of data.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "baslikTr": "Roche, ShinyHunters ile bağlantılı olduğu iddia edilen yeni ortaya çıkan bir grubun üstlendiği şüpheli siber saldırıyı araştırıyor",
-   "ozetTr": "Saldırganlar, 169 gigabaytlık veriyi içeren yaklaşık 3 milyon hasta kaydını çaldıklarını söylediler."
+   "kaynak": "CERT-EU",
+   "baslik": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+   "ozet": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Mi",
+   "grup": "Microsoft",
+   "kategori": "Zafiyet"
   },
   {
    "id": "6200219baf10",
@@ -703,8 +866,9 @@
    "ozet": "Turns out LLMs regularly violate privacy: We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data. Over a five-month",
    "grup": "Genel",
    "kategori": "Genel",
-   "baslikTr": "Büyük Dil Modellerinde Gizlilik İhlalleri",
-   "ozetTr": "LLM’lerin gizlilik kurallarını düzenli olarak ihlal ettiği ortaya çıktı: Benzersiz ve izlenebilir gizli bilgiler içeren yaklaşık iki milyon yapay zeka komutunu yapay zeka sağlayıcılarına gönderdik, ardından bu gizli bilgilerin nerede ortaya çıktığını izledik. Bulgularımız, güvenlik ihlallerini, komut hırsızlığını ve müşteri verilerinin korunmasında yaygın başarısızlıkları ortaya çıkardı. Beş aylık bir süre boyunca"
+   "etiketler": [
+    "AI & Agentic"
+   ]
   },
   {
    "id": "d341a5302e6e",
