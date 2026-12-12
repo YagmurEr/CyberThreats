@@ -9504,6 +9504,17 @@
   "grup": "Atlassian"
  },
  {
+  "etiket": "Jira Software 12.0",
+  "ad": "jira-software",
+  "kategori": "Proje Yonetimi",
+  "dal": "12.0",
+  "surum": "12.0.0",
+  "tarih": "2026-12-09",
+  "destek": true,
+  "eol": null,
+  "grup": "Atlassian"
+ },
+ {
   "etiket": "Jira Software 11.3",
   "ad": "jira-software",
   "kategori": "Proje Yonetimi",
