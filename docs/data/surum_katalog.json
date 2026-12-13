@@ -1426,7 +1426,7 @@
   "surum": "",
   "tarih": "2025-10-09",
   "destek": true,
-  "eol": "2026-07-01",
+  "eol": "2026-07-09",
   "grup": "Linux Kernel"
  },
  {
@@ -1437,7 +1437,7 @@
   "surum": "",
   "tarih": "2025-04-17",
   "destek": true,
-  "eol": "2026-01-17",
+  "eol": "2026-01-15",
   "grup": "Linux Kernel"
  },
  {
@@ -2974,8 +2974,8 @@
   "ad": "apache-http-server",
   "kategori": "Web Sunucusu",
   "dal": "2.4",
-  "surum": "2.4.71",
-  "tarih": "2026-11-11",
+  "surum": "2.4.72",
+  "tarih": "2026-12-09",
   "destek": true,
   "eol": null,
   "grup": "Apache"
@@ -8501,6 +8501,17 @@
   "destek": true,
   "eol": "2008-11-20",
   "grup": "Palo Alto Networks"
+ },
+ {
+  "etiket": "Confluence 11.1",
+  "ad": "confluence",
+  "kategori": "Wiki",
+  "dal": "11.1",
+  "surum": "11.1.0",
+  "tarih": "2026-12-01",
+  "destek": true,
+  "eol": null,
+  "grup": "Atlassian"
  },
  {
   "etiket": "Confluence 11.0",
