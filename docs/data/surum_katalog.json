@@ -4378,6 +4378,28 @@
   "grup": "WordPress"
  },
  {
+  "etiket": "Drupal 12.0",
+  "ad": "drupal",
+  "kategori": "CMS",
+  "dal": "12.0",
+  "surum": "12.0.0",
+  "tarih": "2026-12-11",
+  "destek": true,
+  "eol": "2027-08-18",
+  "grup": "Drupal"
+ },
+ {
+  "etiket": "Drupal 11.5",
+  "ad": "drupal",
+  "kategori": "CMS",
+  "dal": "11.5",
+  "surum": "11.5.0",
+  "tarih": "2026-12-11",
+  "destek": true,
+  "eol": "2027-08-18",
+  "grup": "Drupal"
+ },
+ {
   "etiket": "Drupal 11.4",
   "ad": "drupal",
   "kategori": "CMS",
@@ -4396,7 +4418,7 @@
   "surum": "11.3.23",
   "tarih": "2026-11-25",
   "destek": true,
-  "eol": "2026-12-09",
+  "eol": "2026-12-11",
   "grup": "Drupal"
  },
  {
@@ -4407,7 +4429,7 @@
   "surum": "10.6.23",
   "tarih": "2026-11-25",
   "destek": true,
-  "eol": "2026-12-09",
+  "eol": "2026-12-11",
   "grup": "Drupal"
  },
  {
@@ -8243,8 +8265,8 @@
   "ad": "pan-os",
   "kategori": "Guvenlik Duvari",
   "dal": "11.2",
-  "surum": "11.2.16-h4",
-  "tarih": "2026-12-07",
+  "surum": "11.2.16-h5",
+  "tarih": "2026-12-13",
   "destek": true,
   "eol": "2027-05-02",
   "grup": "Palo Alto Networks"
