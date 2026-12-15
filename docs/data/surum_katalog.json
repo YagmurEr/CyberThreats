@@ -1413,7 +1413,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "26.04",
   "surum": "26.04.1",
-  "tarih": "2026-08-27",
+  "tarih": "2026-08-31",
   "destek": true,
   "eol": "2031-05-29",
   "grup": "Linux Kernel"
@@ -1457,7 +1457,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "24.04",
   "surum": "24.04.5",
-  "tarih": "2026-09-10",
+  "tarih": "2026-09-30",
   "destek": true,
   "eol": "2029-05-31",
   "grup": "Linux Kernel"
@@ -2204,8 +2204,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "7.3",
-  "surum": "7.3.8",
-  "tarih": "2026-12-06",
+  "surum": "7.3.9",
+  "tarih": "2026-12-14",
   "destek": true,
   "eol": null,
   "grup": "Linux Kernel"
@@ -2259,8 +2259,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.18",
-  "surum": "6.18.67",
-  "tarih": "2026-12-06",
+  "surum": "6.18.68",
+  "tarih": "2026-12-14",
   "destek": true,
   "eol": "2028-12-31",
   "grup": "Linux Kernel"
@@ -2325,8 +2325,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.12",
-  "surum": "6.12.121",
-  "tarih": "2026-12-06",
+  "surum": "6.12.122",
+  "tarih": "2026-12-14",
   "destek": true,
   "eol": "2028-12-31",
   "grup": "Linux Kernel"
@@ -2391,8 +2391,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.6",
-  "surum": "6.6.164",
-  "tarih": "2026-12-06",
+  "surum": "6.6.165",
+  "tarih": "2026-12-14",
   "destek": true,
   "eol": "2027-12-31",
   "grup": "Linux Kernel"
@@ -2446,8 +2446,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.1",
-  "surum": "6.1.194",
-  "tarih": "2026-12-06",
+  "surum": "6.1.195",
+  "tarih": "2026-12-14",
   "destek": true,
   "eol": "2027-12-31",
   "grup": "Linux Kernel"
@@ -5951,12 +5951,23 @@
   "grup": null
  },
  {
+  "etiket": "GitLab 19.7",
+  "ad": "gitlab",
+  "kategori": "DevOps",
+  "dal": "19.7",
+  "surum": "19.7.0",
+  "tarih": "2026-12-17",
+  "destek": true,
+  "eol": "2027-03-18",
+  "grup": "GitLab"
+ },
+ {
   "etiket": "GitLab 19.6",
   "ad": "gitlab",
   "kategori": "DevOps",
   "dal": "19.6",
-  "surum": "19.6.3",
-  "tarih": "2026-12-08",
+  "surum": "19.6.4",
+  "tarih": "2026-12-14",
   "destek": true,
   "eol": "2027-02-18",
   "grup": "GitLab"
@@ -5966,8 +5977,8 @@
   "ad": "gitlab",
   "kategori": "DevOps",
   "dal": "19.5",
-  "surum": "19.5.10",
-  "tarih": "2026-12-08",
+  "surum": "19.5.11",
+  "tarih": "2026-12-14",
   "destek": true,
   "eol": "2027-01-21",
   "grup": "GitLab"
@@ -5977,8 +5988,8 @@
   "ad": "gitlab",
   "kategori": "DevOps",
   "dal": "19.4",
-  "surum": "19.4.12",
-  "tarih": "2026-12-08",
+  "surum": "19.4.13",
+  "tarih": "2026-12-14",
   "destek": true,
   "eol": "2026-12-17",
   "grup": "GitLab"
