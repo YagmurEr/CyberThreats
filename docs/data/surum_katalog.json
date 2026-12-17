@@ -1413,7 +1413,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "26.04",
   "surum": "26.04.1",
-  "tarih": "2026-08-31",
+  "tarih": "2026-08-27",
   "destek": true,
   "eol": "2031-05-29",
   "grup": "Linux Kernel"
@@ -1457,7 +1457,7 @@
   "kategori": "Isletim Sistemi",
   "dal": "24.04",
   "surum": "24.04.5",
-  "tarih": "2026-09-30",
+  "tarih": "2026-09-10",
   "destek": true,
   "eol": "2029-05-31",
   "grup": "Linux Kernel"
@@ -4382,8 +4382,8 @@
   "ad": "drupal",
   "kategori": "CMS",
   "dal": "12.0",
-  "surum": "12.0.0",
-  "tarih": "2026-12-11",
+  "surum": "12.0.1",
+  "tarih": "2026-12-16",
   "destek": true,
   "eol": "2027-08-18",
   "grup": "Drupal"
@@ -4393,8 +4393,8 @@
   "ad": "drupal",
   "kategori": "CMS",
   "dal": "11.5",
-  "surum": "11.5.0",
-  "tarih": "2026-12-11",
+  "surum": "11.5.1",
+  "tarih": "2026-12-16",
   "destek": true,
   "eol": "2027-08-18",
   "grup": "Drupal"
@@ -4404,8 +4404,8 @@
   "ad": "drupal",
   "kategori": "CMS",
   "dal": "11.4",
-  "surum": "11.4.14",
-  "tarih": "2026-11-25",
+  "surum": "11.4.15",
+  "tarih": "2026-12-16",
   "destek": true,
   "eol": "2027-04-21",
   "grup": "Drupal"
@@ -4426,8 +4426,8 @@
   "ad": "drupal",
   "kategori": "CMS",
   "dal": "10.6",
-  "surum": "10.6.23",
-  "tarih": "2026-11-25",
+  "surum": "10.6.24",
+  "tarih": "2026-12-16",
   "destek": true,
   "eol": "2026-12-11",
   "grup": "Drupal"
