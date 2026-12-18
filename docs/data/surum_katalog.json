@@ -3392,8 +3392,8 @@
   "ad": "nodejs",
   "kategori": "Calisma Zamani",
   "dal": "26",
-  "surum": "26.15.0",
-  "tarih": "2026-12-09",
+  "surum": "26.15.1",
+  "tarih": "2026-12-17",
   "destek": true,
   "eol": "2029-04-30",
   "grup": null
@@ -8254,8 +8254,8 @@
   "ad": "pan-os",
   "kategori": "Guvenlik Duvari",
   "dal": "12.2",
-  "surum": "12.2.4-h5",
-  "tarih": "2026-12-07",
+  "surum": "12.2.5",
+  "tarih": "2026-12-16",
   "destek": true,
   "eol": "2029-07-30",
   "grup": "Palo Alto Networks"
