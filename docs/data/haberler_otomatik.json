@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T00:33:29+00:00",
+ "guncelleme": "2026-12-19T09:08:03+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -33,8 +33,7 @@
   },
   {
    "kaynak": "Cyber Security News",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "GBHackers",
@@ -48,8 +47,7 @@
   },
   {
    "kaynak": "Hackread",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "SOC Prime",
@@ -157,6 +155,22 @@
    "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
    "baslikTr": "Deloitte’taki veri sızıntısı, yaklaşık 390.000 çalışanın bilgilerini açığa çıkardı",
    "ozetTr": "Dünyanın en büyük muhasebe firmalarından biri olan Deloitte, bu hafta başında, Eylül ayında gerçekleşen bir siber saldırı sonucunda saldırganların yaklaşık 390.000 çalışanın maaş verilerini çaldığını açıkladı. [...]"
+  },
+  {
+   "id": "12d761d6ac4d",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T06:15:25+00:00",
+   "kaynak": "GBHackers",
+   "baslik": "Critical LiteLLM Proxy Vulnerability Lets Hackers Steal AI API Keys and Cloud Credentials",
+   "url": "https://gbhackers.com/critical-litellm-proxy-vulnerability/",
+   "ozet": "A critical interpretation-conflict defect in the LiteLLM proxy, tracked as GHSA-6g5v-v6mm-qqfv, lets any holder of a valid virtual key bypass request body checks and extract provider API keys and cloud credentials. The root cause is a CWE-436 interpretation conflict in how the proxy parses the Conte",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "akis": "siber",
+   "oncelik": 105,
+   "oncelikNedeni": "Önemli zafiyet veya resmî güvenlik duyurusu",
+   "baslikTr": "LiteLLM Proxy’deki Kritik Güvenlik Açığı, Bilgisayar Korsanlarının AI API Anahtarlarını ve Bulut Kimlik Bilgilerini Çalmasına Olanak Sağlıyor",
+   "ozetTr": "LiteLLM proxy’sinde GHSA-6g5v-v6mm-qqfv olarak izlenen kritik bir yorum çakışması kusuru, geçerli bir sanal anahtara sahip herhangi bir kişinin istek gövdesi kontrollerini atlamasına ve sağlayıcı API anahtarlarını ile bulut kimlik bilgilerini ele geçirmesine olanak tanır. Sorunun temel nedeni, proxy’nin Conte’yi ayrıştırma biçimindeki bir CWE-436 yorum çakışmasıdır."
   },
   {
    "id": "bd6111bf381e",
@@ -479,6 +493,36 @@
    "ozetTr": "1Password, sahte bir iş görüşmesinin, ABD’deki üretim ortamından özel kaynak kodunun ve müşteri hesap kayıtlarının çalınmasına yol açtığını açıkladı. Bir saldırgan, bir geliştiricinin GitHub erişim bilgilerini çaldı ve bunları kullanarak şirketin sürüm yayınlama sürecinin devreye aldığı kötü amaçlı kodu sisteme yükledi. 1Password, i"
   },
   {
+   "id": "a325a7c33da2",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T07:23:54+00:00",
+   "kaynak": "The Hacker News",
+   "baslik": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "ozet": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel",
+   "grup": "Linux Kernel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Google, Multipath TCP Kullanmadan Linux Çekirdeğindeki Kritik Güvenlik Açığını Tetiklemenin Yeni Bir Yolunu Buldu",
+   "ozetTr": "Google Project Zero araştırmacısı Jann Horn’un dün yayınladığı bir laboratuvar testinde, Linux çekirdeğinin TCP kodundaki kritik bir güvenlik açığı, tek bir sıradan TCP bağlantısı üzerinden tetiklendi. Sonuçlar, Multipath TCP’nin devre dışı bırakılmış olması nedeniyle bir sunucunun bu güvenlik açığından tamamen korunmuş sayılmayacağını gösteriyor. Bir çekirdek"
+  },
+  {
+   "id": "2bccd7938749",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T06:57:04+00:00",
+   "kaynak": "The Hacker News",
+   "baslik": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "ozet": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads an",
+   "grup": "Apple",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Apple’ın App Store’unda Bulunan Beş Sahte Meta Muse Uygulaması, 2FA’ya Rağmen Facebook Hesaplarını Ele Geçiriyor",
+   "ozetTr": "Meta, Muse yapay zeka (AI) asistanına, kullanıcıların ilgi alanlarını ve alışveriş tercihlerini Facebook ve Instagram ile paylaşmasını sağlayan “Interests” adlı yeni bir isteğe bağlı özellik getiriyor. “Bu, deneyiminizi kişiselleştirmeye ve size daha alakalı reklamlar da dahil olmak üzere daha iyi içerikler sunmaya yardımcı olacak ve"
+  },
+  {
    "id": "f2bf7c7ca86f",
    "tarih": "2026-12-18",
    "yayinZamani": "2026-12-18T22:41:27+00:00",
@@ -552,36 +596,6 @@
    "oncelik": 50,
    "baslikTr": "En Yüksek Ciddiyet Derecesine Sahip Cisco ve Barracuda Kenar Cihazlarındaki Güvenlik Açıkları Hedef Alınıyor",
    "ozetTr": "Kuruluşlar, artık CISA’nın “Bilinen Sömürülen Güvenlik Açıkları” kataloğunda yer alan bu hataların istismar edilmesine karşı korunmak için uç cihazlarına hızla yama uygulamalı veya bu cihazları değiştirmelidir."
-  },
-  {
-   "id": "3f7cfb7c7d37",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T17:45:31+00:00",
-   "kaynak": "The Hacker News",
-   "baslik": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "ozet": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps",
-   "grup": "Genel",
-   "kategori": "Zararlı Yazılım",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "ClickFix Saldırıları Yoluyla Yayılan, Solucan Özelliğine Sahip Yeni Rust Tabanlı SUOMIRAT Arka Kapısı",
-   "ozetTr": "KongTuke trafik dağıtım sistemi (TDS) aracılığıyla, güvenliği ihlal edilmiş WordPress sitelerinde sunulan ClickFix sosyal mühendislik tuzakları, SUOMIRAT adlı yeni bir Rust tabanlı arka kapıyı yerleştirmek için kullanılıyor. \"SUOMIRAT, şifresini çözen, sıkıştırmasını açan ve manuel olarak eşleyen kötü amaçlı bir yükleyici DLL olarak dağıtılıyor"
-  },
-  {
-   "id": "76687b0fff96",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T17:44:35+00:00",
-   "kaynak": "The Hacker News",
-   "baslik": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "ozet": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CV",
-   "grup": "Mitel",
-   "kategori": "Zafiyet",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Bilgisayar korsanları, kritik RCE açıkları da dahil olmak üzere sekiz Mitel MiCollab ve MiVoice güvenlik açığını istismar ediyor",
-   "ozetTr": "Mitel, Perşembe günü, müşterilerin maruz kalma riskini azaltmalarına yardımcı olmak amacıyla güncellenmiş bir güvenlik güçlendirme komut dosyası yayınlamasından birkaç gün sonra, kötü niyetli aktörlerin MiCollab ve MiVoice Business Solution Virtual Instance (MiVB SVI) ürünlerinde bulunan sekiz güvenlik açığını istismar ettiğini doğruladı. İstismar edilen güvenlik açıklarının listesi aşağıdadır - CV"
   },
   {
    "id": "fe65a8be8d56",
