@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T15:00:22+00:00",
+ "guncelleme": "2026-12-19T19:08:21+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -48,8 +48,7 @@
   },
   {
    "kaynak": "Hackread",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "SOC Prime",
@@ -68,8 +67,7 @@
   },
   {
    "kaynak": "CERT-EU",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "SANS Internet Storm Center",
@@ -399,6 +397,22 @@
    "ozetTr": "Node.js Projesi, kimlik doğrulaması yapılmamış saldırganların uygulamaları çökertmesine veya sunucularda rastgele kod çalıştırmasına olanak verebilecek, JSON.parse() işlevindeki kritik bir bellek bozulması güvenlik açığını gidermiştir. CVE-2026-143945 olarak kaydedilen bu güvenlik açığı, 26.15.0 sürümüne kadar tüm Node.js 26 sürümlerini etkilemektedir. Bu sürümü çalıştıran yöneticiler"
   },
   {
+   "id": "f595eb2636fc",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T15:26:32+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "ozet": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+   "grup": "Genel",
+   "kategori": "Zararlı Yazılım",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "OpenAI Codex ve Claude Code’daki sahte düzeltmeler, GitHub Issues üzerinden kötü amaçlı yazılım yayıyor",
+   "ozetTr": "Siber suçlular, GitHub hata raporlarına, kullanıcıları kötü amaçlı yazılım yükleyen bir PowerShell komutunu çalıştırmaya yönlendiren, kişiye özel sahte düzeltmelerle yanıt veriyor. Bu yorumlar, OpenAI’nin Codex ve Anthropic’in Claude Code depolarındaki sorunların yanı sıra düzinelerce başka projede de görülmüştür. [...]"
+  },
+  {
    "id": "ed5014fcc41e",
    "tarih": "2026-12-19",
    "yayinZamani": "2026-12-19T02:40:45+00:00",
@@ -511,6 +525,21 @@
    "ozetTr": "1Password, sahte bir iş görüşmesinin, ABD’deki üretim ortamından özel kaynak kodunun ve müşteri hesap kayıtlarının çalınmasına yol açtığını açıkladı. Bir saldırgan, bir geliştiricinin GitHub erişim bilgilerini çaldı ve bunları kullanarak şirketin sürüm yayınlama sürecinin devreye aldığı kötü amaçlı kodu sisteme yükledi. 1Password, i"
   },
   {
+   "id": "dd53c142f6d7",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T15:17:34+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "ozet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Konami’deki veri ihlali, 2003 yılına kadar uzanan 2,24 milyon hesaba kadar etki ediyor",
+   "ozetTr": "Japon oyun devi Konami, hackerların şirketin çevrimiçi mağazası Konami Style’da 2000 yılına kadar uzanan hesap verilerinin depolandığı sistemlere erişim sağladığını açıkladı. [...]"
+  },
+  {
    "id": "bfbb9f36e580",
    "tarih": "2026-12-19",
    "yayinZamani": "2026-12-19T12:58:06+00:00",
@@ -586,21 +615,6 @@
    "ozetTr": "13 ve 14 Aralık 2026 tarihlerinde, Microsoft tarafından yetkilendirilmiş bir güvenlik taraması, Azure Depolama'da bir kesintiye yol açarak birçok genel Azure bölgesinde sanal makineleri, veritabanlarını ve diğer bulut hizmetlerini aksattı. Microsoft, olay sonrası yaptığı ön değerlendirmede, bu taramanın bir yazılım hatasını ortaya çıkardığını belirtti;"
   },
   {
-   "id": "f2bf7c7ca86f",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T22:41:27+00:00",
-   "kaynak": "BleepingComputer",
-   "baslik": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "ozet": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Quest Diagnostics’teki veri sızıntısı, 2,45 milyon hastanın sağlık verilerini açığa çıkardı",
-   "ozetTr": "Klinik laboratuvar devi Quest Diagnostics, Ekim ayında ortaya çıkan bir veri sızıntısı sonucunda yaklaşık 2,45 milyon kişinin kişisel ve tıbbi bilgilerinin ifşa olduğunu doğruladı. [...]"
-  },
-  {
    "id": "488f7b79062c",
    "tarih": "2026-12-18",
    "yayinZamani": "2026-12-18T22:04:32+00:00",
@@ -629,21 +643,6 @@
    "oncelik": 50,
    "baslikTr": "Bilgisayar korsanları 2 Polonyalı enerji şirketine saldırdı, hizmet kesintisine yol açtı",
    "ozetTr": "Hükümetler, Polonya’daki gibi kritik altyapı hedeflerine yönelik büyük çaplı saldırıların yapay zeka çağında giderek daha yaygın hale geleceği konusunda uyarıda bulunuyor."
-  },
-  {
-   "id": "96d4e41f6a10",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T21:11:31+00:00",
-   "kaynak": "BleepingComputer",
-   "baslik": "FreshBooks takes accounting platform offline after security threat",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "ozet": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "FreshBooks, güvenlik tehdidi üzerine muhasebe platformunu çevrimdışı hale getirdi",
-   "ozetTr": "Bulut tabanlı muhasebe ve faturalandırma platformu FreshBooks, bir güvenlik tehdidi tespit ettikten sonra Perşembe günü sistemlerini çevrimdışı hale getirdi; bu durum, müşterilerin 24 saatten fazla bir süre boyunca hesaplarına erişememesine neden oldu. [...]"
   },
   {
    "id": "60eaf6ccf8c8",
@@ -884,6 +883,21 @@
    "ozetTr": "Şirket, yapay zeka destekli kriptografi araştırmalarındaki son gelişmelerin ardından “kripto-çeviklik”, sektör çapında koordineli eylem ve sorumlu iletişim çağrısında bulunuyor."
   },
   {
+   "id": "f4d8677924c4",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T17:45:08+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "HP Unveils Next-Gen EliteBook X “Intel Core Ultra Series 4” & ZBook Ultra “AMD Ryzen AI 500” Laptops: Nova Lake With Up To 85 TOPS NPU, 9600 MT/s Memory, Launches In March",
+   "url": "https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/",
+   "ozet": "HP has unveiled its 2027 fleet of laptops, which will come in EliteBook &#38; ZBook flavors, featuring Intel Core Ultra Series 4 &#38; AMD Ryzen AI 500 chips. HP Lists Nova Lake-Powered EliteBook X Series With 70 and 85 TOPS NPU, Up To 64 GB 9600 MT/s Memory Right before CES 2027, HP is giving every",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "HP, Yeni Nesil EliteBook X “Intel Core Ultra Serisi 4” ve ZBook Ultra “AMD Ryzen AI 500” Dizüstü Bilgisayarlarını Tanıttı: Nova Lake, 85 TOPS’a Kadar NPU ve 9600 MT/s Bellek ile Mart Ayında Piyasaya Çıkacak",
+   "ozetTr": "HP, Intel Core Ultra Serisi 4 ve AMD Ryzen AI 500 yongalarıyla donatılmış, EliteBook ve ZBook modellerinden oluşan 2027 dizüstü bilgisayar serisini tanıttı. HP, CES 2027'den hemen önce, 70 ve 85 TOPS NPU'ya ve 64 GB'a kadar 9600 MT/s belleğe sahip Nova Lake tabanlı EliteBook X Serisi'ni duyurdu. HP, herkese"
+  },
+  {
    "id": "2f340349f828",
    "tarih": "2026-12-19",
    "yayinZamani": "2026-12-19T14:53:09+00:00",
@@ -927,21 +941,6 @@
    "oncelik": 0,
    "baslikTr": "Açık kaynaklı bir araç, macOS’ta oyun giriş gecikmesini %72 oranında azalttığını iddia ediyor; eski bir M4 sistemde Quake3e’nin FPS’sini 120’den 2.094’e çıkardı; Doom gibi yeni oyunlar da test edildi",
    "ozetTr": "Bir kullanıcı, en yüksek performanslı Apple Silicon donanımlarında bile macOS’ta oyun oynarken Windows’a kıyasla uzun süredir hafif bir yavaşlık yaşandığını fark etti. Bu sorunu gidermek için söz konusu kullanıcı, Mac’teki bu yavaşlığı ortadan kaldırmayı amaçlayan “HedgehogWSI” adlı bir açık kaynak projesini tanıttı; hatta "
-  },
-  {
-   "id": "083817f8e0ab",
-   "tarih": "2026-12-19",
-   "yayinZamani": "2026-12-19T13:28:58+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Super Mario Galaxy 2 Gets A Native PC Port With Path Tracing, NVIDIA DLSS Ray Reconstruction, HDR, And Uncapped FPS",
-   "url": "https://wccftech.com/super-mario-galaxy-2-gets-a-native-pc-port-with-path-tracing-nvidia-dlss-ray-reconstruction-hdr-and-uncapped-fps/",
-   "ozet": "More than 16 years after its original release on the Nintendo Wii, Super Mario Galaxy 2 has received an unofficial native PC port courtesy of an ambitious open-source project called FaceShip. Far from simply bringing the critically acclaimed Nintendo platformer to PC, the project introduces a wealth",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Super Mario Galaxy 2, yol izleme, NVIDIA DLSS ışın yeniden yapılandırma, HDR ve sınırsız kare hızı özelliklerine sahip, PC için özel olarak uyarlanmış bir sürümle karşımıza çıkıyor",
-   "ozetTr": "Nintendo Wii’de ilk kez piyasaya sürülmesinden 16 yıldan fazla bir süre sonra, Super Mario Galaxy 2, FaceShip adlı iddialı bir açık kaynak projesinin sayesinde gayri resmi bir PC uyarlamasına kavuştu. Bu proje, eleştirmenlerce beğenilen Nintendo platform oyununu PC’ye aktarmakla kalmayıp, aynı zamanda zengin bir"
   },
   {
    "id": "b83a17df2150",
