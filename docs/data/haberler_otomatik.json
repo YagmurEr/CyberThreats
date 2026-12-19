@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T19:08:21+00:00",
+ "guncelleme": "2026-12-19T23:54:00+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -28,13 +28,11 @@
   },
   {
    "kaynak": "Help Net Security",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "Cyber Security News",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "GBHackers",
@@ -531,13 +529,13 @@
    "kaynak": "BleepingComputer",
    "baslik": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "ozet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "ozet": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
    "grup": "Genel",
    "kategori": "Veri İhlali",
    "akis": "siber",
    "oncelik": 50,
    "baslikTr": "Konami’deki veri ihlali, 2003 yılına kadar uzanan 2,24 milyon hesaba kadar etki ediyor",
-   "ozetTr": "Japon oyun devi Konami, hackerların şirketin çevrimiçi mağazası Konami Style’da 2000 yılına kadar uzanan hesap verilerinin depolandığı sistemlere erişim sağladığını açıkladı. [...]"
+   "ozetTr": "Japon oyun devi Konami, bilgisayar korsanlarının şirketin çevrimiçi mağazası Konami Style’da 2003 yılına kadar uzanan hesap verilerinin depolandığı sistemlere erişim sağladığını açıkladı. [...]"
   },
   {
    "id": "bfbb9f36e580",
@@ -883,6 +881,36 @@
    "ozetTr": "Şirket, yapay zeka destekli kriptografi araştırmalarındaki son gelişmelerin ardından “kripto-çeviklik”, sektör çapında koordineli eylem ve sorumlu iletişim çağrısında bulunuyor."
   },
   {
+   "id": "f7c8e60290ab",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T20:46:53+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "System Integrators Begin Pushing 8 GB RAM And 4 GB GPUs In Sub-$1000 Pre-Built Gaming PCs, Throttling Performance Greatly",
+   "url": "https://wccftech.com/system-integrators-begin-pushing-8-gb-ram-and-4-gb-gpus-in-sub-1000-pre-built-gaming-pcs/",
+   "ozet": "Modern PCs haven't just gotten pricier, but they are getting nerfed drastically with lower-capacity RAM and GPUs. Best Buy Lists $849 CyberPowerPC Pre-Built PC for \"Gamer Master Gaming\", Featuring RX 9050 4 GB and 8 GB DDR4 RAM Popular system integrators are now taking some questionable shortcuts wi",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "Sistem entegratörleri, 1000 doların altındaki hazır oyun bilgisayarlarında 8 GB RAM ve 4 GB GPU’ları öne çıkarmaya başladı; bu da performansı büyük ölçüde düşürüyor",
+   "ozetTr": "Modern bilgisayarlar sadece daha pahalı hale gelmekle kalmadı, aynı zamanda daha düşük kapasiteli RAM ve GPU’larla donatılmaları nedeniyle performansları da önemli ölçüde düşüyor. Best Buy, RX 9050 4 GB ve 8 GB DDR4 RAM özelliklerine sahip, \"Gamer Master Gaming\" için 849 dolarlık CyberPowerPC hazır bilgisayarı satışa sundu. Popüler sistem entegratörleri artık bazı tartışmalı kestirmelere başvuruyor..."
+  },
+  {
+   "id": "9a3c8d65118f",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T19:45:42+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "A Broken HP Omen Max Warranty Refund Turned Into A Lucky RTX 5090-Powered Lenovo Legion Pro 7 Purchase That Cost The Buyer Just $975",
+   "url": "https://wccftech.com/hp-omen-max-refund-legion-pro-7/",
+   "ozet": "Lenovo’s Legion Pro 7i with the RTX 5090 configuration isn’t for the faint of heart, as this beast of a gaming laptop will set you back at least $4,399 from retailers like B&#38;H. However, timing, warranty quirks, and a bit of luck helped one owner of a broken HP Omen Max to purchase the top-end ma",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "HP Omen Max’ın garanti kapsamında geri ödeme talebinin reddedilmesi, alıcıya sadece 975 dolara mal olan, RTX 5090 donanımlı bir Lenovo Legion Pro 7 satın alımıyla sonuçlandı.",
+   "ozetTr": "RTX 5090 donanımına sahip Lenovo Legion Pro 7i, cesareti olmayanlar için uygun bir ürün değil; zira bu devasa oyun dizüstü bilgisayarı, B&H gibi perakendecilerden en az 4.399 dolara mal oluyor. Ancak, doğru zamanlama, garanti koşullarındaki bazı tuhaflıklar ve biraz da şans, bozuk bir HP Omen Max’in sahibinin bu üst düzey modeli satın almasına yardımcı oldu."
+  },
+  {
    "id": "f4d8677924c4",
    "tarih": "2026-12-19",
    "yayinZamani": "2026-12-19T17:45:08+00:00",
@@ -911,36 +939,6 @@
    "oncelik": 0,
    "baslikTr": "Corsair’in güncellenmiş Nautilus II RS braketleri, soğutma sıvısı sızıntılarına yol açan aşırı basıncı önlemek amacıyla her vidaya tutma yayları ekliyor",
    "ozetTr": "Şirket, yeni Nautilus II RS AIO soğutucular için güncellenmiş montaj braketlerinin takılmasına ilişkin talimatlar yayınladı. Corsair, orijinal braketlerin aşırı basınç uygulayarak soğutma sıvısı sızıntısına yol açabileceği gerekçesiyle, Nautilus II RS montaj braketlerini tutma yaylarıyla güncelledi. Yaklaşık iki hafta önce, "
-  },
-  {
-   "id": "0279768e6020",
-   "tarih": "2026-12-19",
-   "yayinZamani": "2026-12-19T13:59:16+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU",
-   "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/",
-   "ozet": "Meta appears to have reclaimed some ground from Chinese AI developers with the release of its latest open-weight AI model, Muse Glimmer 1.5, a highly capable 30-billion-parameter model designed to run locally on consumer hardware. Released under the permissive Apache 2.0 license, Muse Glimmer 1.5 ou",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Meta’nın yeni Muse Glimmer 1.5 modeli, kendi sınıfındaki en akıllı açık ağırlıklı yapay zeka modeli unvanını Alibaba’nın Qwen 4 modelinden devralarak, tek bir oyun GPU’su üzerinde çalışıyor",
-   "ozetTr": "Meta, tüketici donanımında yerel olarak çalışmak üzere tasarlanmış, 30 milyar parametreli ve son derece yetenekli en yeni açık ağırlıklı yapay zeka modeli Muse Glimmer 1.5’i piyasaya sürerek Çinli yapay zeka geliştiricilerinden bir miktar geri adım attığı görülüyor. Esnek Apache 2.0 lisansı altında yayınlanan Muse Glimmer 1.5,"
-  },
-  {
-   "id": "88a5de9a677a",
-   "tarih": "2026-12-19",
-   "yayinZamani": "2026-12-19T13:32:26+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Open-Source Tool Claims To Reduce macOS Gaming Input Lag By 72%, Pushed Quake3e FPS From 120 To 2,094 On Older M4, Newer Titles Like Doom Also Tested",
-   "url": "https://wccftech.com/hedgehogwsi-reduces-macos-gaming-input-lag-72-percent/",
-   "ozet": "One user noticed that, even on the most capable Apple Silicon hardware, macOS gaming has long suffered from a subtle sluggishness compared to Windows. To address this problem, the individual introduced an open-source project called “HedgehogWSI,” which aims to remove the sluggishness of a Mac, even ",
-   "grup": "Apple",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Açık kaynaklı bir araç, macOS’ta oyun giriş gecikmesini %72 oranında azalttığını iddia ediyor; eski bir M4 sistemde Quake3e’nin FPS’sini 120’den 2.094’e çıkardı; Doom gibi yeni oyunlar da test edildi",
-   "ozetTr": "Bir kullanıcı, en yüksek performanslı Apple Silicon donanımlarında bile macOS’ta oyun oynarken Windows’a kıyasla uzun süredir hafif bir yavaşlık yaşandığını fark etti. Bu sorunu gidermek için söz konusu kullanıcı, Mac’teki bu yavaşlığı ortadan kaldırmayı amaçlayan “HedgehogWSI” adlı bir açık kaynak projesini tanıttı; hatta "
   },
   {
    "id": "b83a17df2150",
