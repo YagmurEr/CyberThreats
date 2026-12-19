@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T09:08:03+00:00",
+ "guncelleme": "2026-12-19T15:00:22+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -33,7 +33,8 @@
   },
   {
    "kaynak": "Cyber Security News",
-   "durum": "hata"
+   "durum": "ok",
+   "adet": 10
   },
   {
    "kaynak": "GBHackers",
@@ -47,7 +48,8 @@
   },
   {
    "kaynak": "Hackread",
-   "durum": "hata"
+   "durum": "ok",
+   "adet": 10
   },
   {
    "kaynak": "SOC Prime",
@@ -397,6 +399,22 @@
    "ozetTr": "Node.js Projesi, kimlik doğrulaması yapılmamış saldırganların uygulamaları çökertmesine veya sunucularda rastgele kod çalıştırmasına olanak verebilecek, JSON.parse() işlevindeki kritik bir bellek bozulması güvenlik açığını gidermiştir. CVE-2026-143945 olarak kaydedilen bu güvenlik açığı, 26.15.0 sürümüne kadar tüm Node.js 26 sürümlerini etkilemektedir. Bu sürümü çalıştıran yöneticiler"
   },
   {
+   "id": "ed5014fcc41e",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T02:40:45+00:00",
+   "kaynak": "Cyber Security News",
+   "baslik": "New Zealand Issues First-Ever Cyberattack Warning, Urging Households to Stockpile Three Days of Essentials",
+   "url": "https://cybersecuritynews.com/new-zealand-issues-first-ever-cyberattack-warning/",
+   "ozet": "New Zealand’s National Emergency Management Agency (NEMA) has issued its first dedicated household advisory on cyber disruption, asking residents to keep enough food, drinking water and other essentials to last at least three days. The guidance, published on December 14, 2026, covers both cyberattac",
+   "grup": "Genel",
+   "kategori": "Siber Saldırı",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Yeni Zelanda, Tarihinde İlk Kez Bir Siber Saldırı Uyarısı Yayınlayarak Hanelere Üç Günlük Temel İhtiyaç Malzemelerini Stoklamalarını Çağırdı",
+   "ozetTr": "Yeni Zelanda Ulusal Acil Durum Yönetimi Ajansı (NEMA), siber kesintilere ilişkin ilk özel hane halkı tavsiyesini yayınlayarak, vatandaşlardan en az üç gün yetecek kadar gıda, içme suyu ve diğer temel ihtiyaç maddelerini bulundurmalarını istedi. 14 Aralık 2026 tarihinde yayınlanan bu kılavuz, hem siber saldırıları"
+  },
+  {
    "id": "526b357bd085",
    "tarih": "2026-12-18",
    "yayinZamani": "2026-12-18T14:57:05+00:00",
@@ -493,6 +511,36 @@
    "ozetTr": "1Password, sahte bir iş görüşmesinin, ABD’deki üretim ortamından özel kaynak kodunun ve müşteri hesap kayıtlarının çalınmasına yol açtığını açıkladı. Bir saldırgan, bir geliştiricinin GitHub erişim bilgilerini çaldı ve bunları kullanarak şirketin sürüm yayınlama sürecinin devreye aldığı kötü amaçlı kodu sisteme yükledi. 1Password, i"
   },
   {
+   "id": "bfbb9f36e580",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T12:58:06+00:00",
+   "kaynak": "SecurityWeek",
+   "baslik": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+   "ozet": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Saldırılarda Yeni Keşfedilen Acronis cPanel Yedekleme Eklentisi Güvenlik Açıkları Kötüye Kullanıldı",
+   "ozetTr": "Acronis, iki adet yüksek önem derecesine sahip yerel ayrıcalık yükseltme güvenlik açığının, sınırlı kapsamlı ve hedefli saldırılarda istismar edildiği konusunda uyarıda bulunuyor. “Saldırılarda İstismar Edilen Yeni Acronis cPanel Yedekleme Eklentisi Güvenlik Açıkları” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
+   "id": "c4a250f127c4",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T12:24:27+00:00",
+   "kaynak": "SecurityWeek",
+   "baslik": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "ozet": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "ICS Saldırı Serisindeki Rolü Nedeniyle ABD’de Hapse Atılan Rus Vatandaşı",
+   "ozetTr": "Artem Revenskii, Rus hükümeti tarafından desteklenen Sector16 adlı grupla birlikte, ICS ve SCADA sistemlerini hedef alan siber saldırı operasyonlarında yer aldı. “ICS Saldırı Serisinde Rol Aldığı Gerekçesiyle ABD’de Hapis Cezasına Çarptırılan Rus” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
    "id": "a325a7c33da2",
    "tarih": "2026-12-19",
    "yayinZamani": "2026-12-19T07:23:54+00:00",
@@ -521,6 +569,21 @@
    "oncelik": 50,
    "baslikTr": "Apple’ın App Store’unda Bulunan Beş Sahte Meta Muse Uygulaması, 2FA’ya Rağmen Facebook Hesaplarını Ele Geçiriyor",
    "ozetTr": "Meta, Muse yapay zeka (AI) asistanına, kullanıcıların ilgi alanlarını ve alışveriş tercihlerini Facebook ve Instagram ile paylaşmasını sağlayan “Interests” adlı yeni bir isteğe bağlı özellik getiriyor. “Bu, deneyiminizi kişiselleştirmeye ve size daha alakalı reklamlar da dahil olmak üzere daha iyi içerikler sunmaya yardımcı olacak ve"
+  },
+  {
+   "id": "ca20a43af78f",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T02:49:03+00:00",
+   "kaynak": "Cyber Security News",
+   "baslik": "Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
+   "url": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/",
+   "ozet": "An authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public Azure regions on December 13 and 14, 2026. In its preliminary post-incident review, Microsoft said the scan exposed a software defect th",
+   "grup": "Microsoft",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Microsoft’un Kendi Güvenlik Taraması, Birçok Bölgede Azure’da Büyük Bir Kesintiye Neden Oldu",
+   "ozetTr": "13 ve 14 Aralık 2026 tarihlerinde, Microsoft tarafından yetkilendirilmiş bir güvenlik taraması, Azure Depolama'da bir kesintiye yol açarak birçok genel Azure bölgesinde sanal makineleri, veritabanlarını ve diğer bulut hizmetlerini aksattı. Microsoft, olay sonrası yaptığı ön değerlendirmede, bu taramanın bir yazılım hatasını ortaya çıkardığını belirtti;"
   },
   {
    "id": "f2bf7c7ca86f",
@@ -658,21 +721,6 @@
    "ozetTr": "Ekibiniz, yönetim kadrosuna çalışma süresini bildiremiyorsa, bu ölçütü oluşturmanız gerekir."
   },
   {
-   "id": "bd4b224b819b",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T14:57:25+00:00",
-   "kaynak": "Cyber Security News",
-   "baslik": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
-   "url": "https://cybersecuritynews.com/ai-gateways/",
-   "ozet": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents. The gateway was a",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Bilgisayar korsanları, OpenAI API anahtarlarını ve AWS bulut kimlik bilgilerini çalmak için yapay zeka ağ geçitlerini hedef alıyor",
-   "ozetTr": "Bir saldırgan, 10-16 Ekim 2026 tarihleri arasında, OpenAI API anahtarlarını, AWS bulut kimlik bilgilerini ve diğer gizli verileri çalmak amacıyla, internete açık bir yapay zeka ağ geçidine 267 istek gönderdi. “Mooncrack” olarak adlandırılan bu saldırı kampanyası, LiteLLM proxy’lerini ve yapay zeka ajanları tarafından kullanılan araç arayüzlerini hedef aldı. Ağ geçidi bir"
-  },
-  {
    "id": "890f0950b343",
    "tarih": "2026-12-18",
    "yayinZamani": "2026-12-18T14:36:17+00:00",
@@ -686,21 +734,6 @@
    "oncelik": 50,
    "baslikTr": "Diğer Haberler: Deloitte’daki Veri İhlali 390 bin kişiyi etkiledi, Google’ın Gemini Titanium’u, Rekor Düzeyde Kripto Hırsızlığı",
    "ozetTr": "Gözden kaçmış olabilecek dikkat çekici haberler: NemesIIS solucanı, Barnes & Noble siber güvenlik olayı, VMware Kubernetes’teki kritik güvenlik açığı. \"Diğer Haberler: Deloitte İhlali 390 Bin Kişiyi Etkiledi, Google'ın Gemini Titanium'u, Rekor Düzeyde Kripto Hırsızlığı\" başlıklı yazı ilk olarak SecurityWeek'te yayınlandı."
-  },
-  {
-   "id": "f7967b2685c3",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T14:26:44+00:00",
-   "kaynak": "Cyber Security News",
-   "baslik": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
-   "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/",
-   "ozet": "Hackers built a fake Atlantic Council meeting portal to deliver backdoors to Mac and Windows computers. The operation, tracked as RandApp, also used a lookalike CBS News site that hosted a fake guest invitation form. Both sites borrowed from the everyday work of foreign-policy experts: joining meeti",
-   "grup": "Genel",
-   "kategori": "Zararlı Yazılım",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Bilgisayar Korsanları, Bilgisayarlara Tehlikeli Arka Kapılar Yerleştirmek İçin Sahte Atlantik Konseyi Toplantılarını Kullanıyor",
-   "ozetTr": "Bilgisayar korsanları, Mac ve Windows bilgisayarlarına arka kapılar yerleştirmek amacıyla sahte bir Atlantik Konseyi toplantı portalı oluşturdu. “RandApp” olarak izlenen bu operasyonda, sahte bir konuk davet formunu barındıran, CBS News sitesine benzeyen bir site de kullanıldı. Her iki site de dış politika uzmanlarının günlük çalışmalarından esinlenerek tasarlandı: toplantılara katılma..."
   },
   {
    "id": "457591130080",
@@ -746,36 +779,6 @@
    "oncelik": 50,
    "baslikTr": "Saldırganlar, Barracuda ESG’deki güvenlik açığını istismar ederek kök erişim elde ediyor ve günlük kayıtlarını siliyor (CVE-2026-151754)",
    "ozetTr": "Barracuda, yayınladığı bir güvenlik bildiriminde, kimlik doğrulaması yapılmamış saldırganların Barracuda Email Security Gateway (ESG) cihazlarında, cihazların kendi günlük dosyaları aracılığıyla komut çalıştırmasına olanak tanıyan bir güvenlik açığının (CVE-2026-151754) gerçek ortamda istismar edildiğini doğruladı. CVSS puanı 9,2 olan bu güvenlik açığına yönelik düzeltme, arr"
-  },
-  {
-   "id": "f05550628616",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T12:53:57+00:00",
-   "kaynak": "SecurityWeek",
-   "baslik": "Microsoft Security Scan Triggered Major Azure Outage",
-   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "ozet": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek.",
-   "grup": "Microsoft",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Microsoft Güvenlik Taraması, Azure’da Büyük Bir Kesintiye Neden Oldu",
-   "ozetTr": "Bir iç güvenlik taraması, uzun süredir fark edilmeyen bir Host Agent hatasını ortaya çıkardı ve bu durum, birçok bölgede Azure Depolama sunucularının hizmet dışı kalmasına neden oldu. “Microsoft Güvenlik Taraması Büyük Bir Azure Kesintisine Neden Oldu” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "9616900b4a35",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T12:20:42+00:00",
-   "kaynak": "SecurityWeek",
-   "baslik": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "ozet": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek.",
-   "grup": "Palo Alto Networks",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Palo Alto Networks, 500 milyon dolarlık görüşmelerin haberinin ardından Clutch Security ile yapılan anlaşmayı doğruladı",
-   "ozetTr": "Clutch Security’nin yapay zeka tabanlı ajan tespit ve kimlik koruma özellikleri, Palo Alto Networks’ün Prisma AIRS ve Idira platformlarına entegre edilecek. “Palo Alto Networks, 500 milyon dolarlık görüşmelerin ardından Clutch Security anlaşmasını doğruladı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
   },
   {
    "id": "39245372983e",
@@ -881,64 +884,79 @@
    "ozetTr": "Şirket, yapay zeka destekli kriptografi araştırmalarındaki son gelişmelerin ardından “kripto-çeviklik”, sektör çapında koordineli eylem ve sorumlu iletişim çağrısında bulunuyor."
   },
   {
-   "id": "4d8e2d3de4cd",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T21:00:17+00:00",
+   "id": "2f340349f828",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T14:53:09+00:00",
    "kaynak": "Wccftech",
-   "baslik": "A $174 “Unbootable” RTX 4060-Powered Alienware Gaming Laptop Purchased From Facebook Marketplace Became A Steal For One Person As It Only Needed A $65 RAM Swap",
-   "url": "https://wccftech.com/alienware-m18-r1-174-facebook-marketplace-win/",
-   "ozet": "The DRAM crisis&#160;has accelerated the scouring of secondhand online hardware listings, which can turn into a goldmine for some. One lucky individual hunting on Facebook Marketplace came across an unbootable Alienware m18 r1 featuring a Core i7-13700HX CPU and an RTX 4060 for nothing more than $17",
+   "baslik": "Corsair’s Updated Nautilus II RS Brackets Add Retention Springs To Every Screw To Curb The Excess Pressure Linked To Coolant Leaks",
+   "url": "https://wccftech.com/corsair-adds-retention-springs-to-its-updated-nautilus-ii-rs-mounting-brackets/",
+   "ozet": "The company has provided instructions for installing the updated mounting brackets for the new Nautilus II RS AIO coolers. Corsair Updates Nautilus II RS Mounting Brackets With Retention Springs, as Original Brackets Could Apply Excessive Pressure, Resulting in Coolant Leakage Nearly two weeks ago, ",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "Facebook Marketplace’ten satın alınan, 174 dolarlık, “açılmayan” RTX 4060 donanımlı Alienware oyun dizüstü bilgisayarı, sadece 65 dolarlık bir RAM değişimi gerektirdiği için bir kişi için tam bir fırsat haline geldi.",
-   "ozetTr": "DRAM krizi, ikinci el çevrimiçi donanım ilanlarının didik didik aranmasını hızlandırdı; bu durum, bazıları için adeta bir altın madeni haline gelebilir. Facebook Marketplace’te arama yapan şanslı bir kişi, Core i7-13700HX işlemci ve RTX 4060 grafik kartına sahip, açılmayan bir Alienware m18 r1’i sadece 17 dolara buldu."
+   "baslikTr": "Corsair’in güncellenmiş Nautilus II RS braketleri, soğutma sıvısı sızıntılarına yol açan aşırı basıncı önlemek amacıyla her vidaya tutma yayları ekliyor",
+   "ozetTr": "Şirket, yeni Nautilus II RS AIO soğutucular için güncellenmiş montaj braketlerinin takılmasına ilişkin talimatlar yayınladı. Corsair, orijinal braketlerin aşırı basınç uygulayarak soğutma sıvısı sızıntısına yol açabileceği gerekçesiyle, Nautilus II RS montaj braketlerini tutma yaylarıyla güncelledi. Yaklaşık iki hafta önce, "
   },
   {
-   "id": "2f6cd2b13bda",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T19:54:49+00:00",
+   "id": "0279768e6020",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T13:59:16+00:00",
    "kaynak": "Wccftech",
-   "baslik": "Ludicrous RAM Prices Became Beacon Of Motivation For Indie Team, Who Built A Pinball Game Simulating Thousands Of Balls Using 400MB Less Memory",
-   "url": "https://wccftech.com/ludicrous-ram-prices-inspire-pinbomb-400mb/",
-   "ozet": "Despite consumer RAM prices said to be dropping, it’ll take a while before the industry finally starts recovering, meaning that customers have to wait months and months to land an excellent deal on a DRAM kit. During that time, it’s imperative that software and game developers take the opportunity t",
+   "baslik": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU",
+   "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/",
+   "ozet": "Meta appears to have reclaimed some ground from Chinese AI developers with the release of its latest open-weight AI model, Muse Glimmer 1.5, a highly capable 30-billion-parameter model designed to run locally on consumer hardware. Released under the permissive Apache 2.0 license, Muse Glimmer 1.5 ou",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "Saçma sapan RAM fiyatları, 400 MB daha az bellek kullanarak binlerce topu simüle eden bir pinball oyunu geliştiren bağımsız geliştirici ekibi için bir motivasyon kaynağı oldu",
-   "ozetTr": "Tüketiciye yönelik RAM fiyatlarının düştüğü söylense de, sektörün nihayet toparlanmaya başlaması biraz zaman alacak; bu da müşterilerin bir DRAM seti için çok uygun bir fırsat yakalamak üzere aylarca beklemek zorunda kalacağı anlamına geliyor. Bu süre zarfında, yazılım ve oyun geliştiricilerinin bu fırsatı değerlendirmesi hayati önem taşıyor."
+   "baslikTr": "Meta’nın yeni Muse Glimmer 1.5 modeli, kendi sınıfındaki en akıllı açık ağırlıklı yapay zeka modeli unvanını Alibaba’nın Qwen 4 modelinden devralarak, tek bir oyun GPU’su üzerinde çalışıyor",
+   "ozetTr": "Meta, tüketici donanımında yerel olarak çalışmak üzere tasarlanmış, 30 milyar parametreli ve son derece yetenekli en yeni açık ağırlıklı yapay zeka modeli Muse Glimmer 1.5’i piyasaya sürerek Çinli yapay zeka geliştiricilerinden bir miktar geri adım attığı görülüyor. Esnek Apache 2.0 lisansı altında yayınlanan Muse Glimmer 1.5,"
   },
   {
-   "id": "4b36be25aba3",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T19:53:19+00:00",
+   "id": "88a5de9a677a",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T13:32:26+00:00",
    "kaynak": "Wccftech",
-   "baslik": "West Virginia Locals Up In Arms Over $515 Million In Surcharges To Fund FirstEnergy’s $2.48 Billion “Vaporware” Data Center Power Plant",
-   "url": "https://wccftech.com/west-virginia-locals-up-in-arms-over-515-million-in-surcharges-to-fund-firstenergys-2-48-billion-vaporware-data-center-power-plant/",
-   "ozet": "It is easy to see why West Virginia residents are suing FirstEnergy over its planned $2.48 billion data center power plant. Under a newly approved surcharge, everyday ratepayers are being forced to front $515 million — which equates to around $500 per customer — to finance the construction of a mass",
+   "baslik": "Open-Source Tool Claims To Reduce macOS Gaming Input Lag By 72%, Pushed Quake3e FPS From 120 To 2,094 On Older M4, Newer Titles Like Doom Also Tested",
+   "url": "https://wccftech.com/hedgehogwsi-reduces-macos-gaming-input-lag-72-percent/",
+   "ozet": "One user noticed that, even on the most capable Apple Silicon hardware, macOS gaming has long suffered from a subtle sluggishness compared to Windows. To address this problem, the individual introduced an open-source project called “HedgehogWSI,” which aims to remove the sluggishness of a Mac, even ",
+   "grup": "Apple",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "Açık kaynaklı bir araç, macOS’ta oyun giriş gecikmesini %72 oranında azalttığını iddia ediyor; eski bir M4 sistemde Quake3e’nin FPS’sini 120’den 2.094’e çıkardı; Doom gibi yeni oyunlar da test edildi",
+   "ozetTr": "Bir kullanıcı, en yüksek performanslı Apple Silicon donanımlarında bile macOS’ta oyun oynarken Windows’a kıyasla uzun süredir hafif bir yavaşlık yaşandığını fark etti. Bu sorunu gidermek için söz konusu kullanıcı, Mac’teki bu yavaşlığı ortadan kaldırmayı amaçlayan “HedgehogWSI” adlı bir açık kaynak projesini tanıttı; hatta "
+  },
+  {
+   "id": "083817f8e0ab",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T13:28:58+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "Super Mario Galaxy 2 Gets A Native PC Port With Path Tracing, NVIDIA DLSS Ray Reconstruction, HDR, And Uncapped FPS",
+   "url": "https://wccftech.com/super-mario-galaxy-2-gets-a-native-pc-port-with-path-tracing-nvidia-dlss-ray-reconstruction-hdr-and-uncapped-fps/",
+   "ozet": "More than 16 years after its original release on the Nintendo Wii, Super Mario Galaxy 2 has received an unofficial native PC port courtesy of an ambitious open-source project called FaceShip. Far from simply bringing the critically acclaimed Nintendo platformer to PC, the project introduces a wealth",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "FirstEnergy’nin 2,48 milyar dolarlık “hayali” veri merkezi enerji santralini finanse etmek için uygulanan 515 milyon dolarlık ek ücretler, Batı Virginia halkını öfkelendirdi",
-   "ozetTr": "Batı Virginia sakinlerinin, FirstEnergy’nin planladığı 2,48 milyar dolarlık veri merkezi enerji santrali nedeniyle şirketi dava etmelerinin nedeni kolayca anlaşılabilir. Yeni onaylanan bir ek ücret kapsamında, sıradan fatura ödeyenler, devasa bir tesisin inşasını finanse etmek için 515 milyon doları – bu da müşteri başına yaklaşık 500 dolara denk geliyor – peşin olarak ödemek zorunda kalıyor."
+   "baslikTr": "Super Mario Galaxy 2, yol izleme, NVIDIA DLSS ışın yeniden yapılandırma, HDR ve sınırsız kare hızı özelliklerine sahip, PC için özel olarak uyarlanmış bir sürümle karşımıza çıkıyor",
+   "ozetTr": "Nintendo Wii’de ilk kez piyasaya sürülmesinden 16 yıldan fazla bir süre sonra, Super Mario Galaxy 2, FaceShip adlı iddialı bir açık kaynak projesinin sayesinde gayri resmi bir PC uyarlamasına kavuştu. Bu proje, eleştirmenlerce beğenilen Nintendo platform oyununu PC’ye aktarmakla kalmayıp, aynı zamanda zengin bir"
   },
   {
-   "id": "083bad294da0",
-   "tarih": "2026-12-18",
-   "yayinZamani": "2026-12-18T16:20:52+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "GPT-6.3 Astra Cracked A BitLocker Key By Sifting Through 10 Forgotten Windows Update Files After BIOS Reset Prevented A User From Accessing His Computer",
-   "url": "https://wccftech.com/gpt-6-3-astra-bitlocker-bios-reset/",
-   "ozet": "Getting locked out of Windows by BitLocker without a recovery key usually leaves a full drive wipe as the only option, but since we’re in the AI age, reinstalling Windows 10 or Windows 11 isn’t the last resort. One developer says he avoided that headache-inducing nightmare by using GPT-6.3 Astra to ",
-   "grup": "Microsoft",
+   "id": "b83a17df2150",
+   "tarih": "2026-12-19",
+   "yayinZamani": "2026-12-19T02:01:18+00:00",
+   "kaynak": "Hackread",
+   "baslik": "Best VPN Free Trials for Students: Try Before You Spend Your Budget",
+   "url": "https://hackread.com/best-vpn-free-trials-for-students/",
+   "ozet": "Here are the best free trial VPN deals for US college students. Compare NordVPN, Surfshark, CyberGhost, and ExpressVPN in terms of features and trial terms.",
+   "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "GPT-6.3 Astra, BIOS sıfırlamasının bir kullanıcının bilgisayarına erişmesini engellemesinin ardından, unutulmuş 10 Windows güncelleme dosyasını inceleyerek bir BitLocker anahtarını kırdı.",
-   "ozetTr": "BitLocker nedeniyle kurtarma anahtarı olmadan Windows’a erişememek, genellikle sürücüyü tamamen silmeyi tek seçenek olarak bırakır; ancak yapay zeka çağında olduğumuz için Windows 10 veya Windows 11’i yeniden yüklemek son çare değildir. Bir geliştirici, GPT-6.3 Astra’yı kullanarak bu baş ağrıtıcı kabustan kurtulduğunu söylüyor: "
+   "baslikTr": "Öğrenciler İçin En İyi Ücretsiz VPN Deneme Sürümleri: Bütçenizi Harcamadan Önce Deneyin",
+   "ozetTr": "İşte ABD’deki üniversite öğrencileri için en iyi ücretsiz deneme sürümlü VPN teklifleri. NordVPN, Surfshark, CyberGhost ve ExpressVPN’i özellikler ve deneme süresi açısından karşılaştırın."
   }
  ]
 }
