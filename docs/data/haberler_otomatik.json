@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T09:17:04+00:00",
+ "guncelleme": "2026-12-20T15:16:23+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -157,6 +157,21 @@
    "oncelikNedeni": "Bildirilen siber tehdit veya olay",
    "baslikTr": "Yeni Zelanda, Tarihinde İlk Kez Bir Siber Saldırı Uyarısı Yayınlayarak Hanelere Üç Günlük Temel İhtiyaç Malzemelerini Stoklamalarını Çağırdı",
    "ozetTr": "Yeni Zelanda Ulusal Acil Durum Yönetimi Ajansı (NEMA), siber kesintilere ilişkin ilk özel hane halkı tavsiyesini yayınlayarak, vatandaşlardan en az üç gün yetecek kadar gıda, içme suyu ve diğer temel ihtiyaç maddelerini bulundurmalarını istedi. 14 Aralık 2026 tarihinde yayınlanan bu kılavuz, hem siber saldırıları"
+  },
+  {
+   "id": "d79cdbe81e4a",
+   "tarih": "2026-12-20",
+   "yayinZamani": "2026-12-20T11:00:00+00:00",
+   "kaynak": "SecurityWeek",
+   "baslik": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "ozet": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek.",
+   "grup": "Mitel",
+   "kategori": "Zafiyet",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "CISA uyarıda bulunurken Mitel, istismar edilen sekiz MiCollab güvenlik açığını ayrıntılı olarak açıkladı",
+   "ozetTr": "CISA, bu sekiz güvenlik açığını KEV kataloğuna ekleyerek federal sivil kurumlara üç gün içinde bu açıkları gidermeleri konusunda çağrıda bulundu. “CISA Alarm Verirken Mitel, İstismar Edilen Sekiz MiCollab Güvenlik Açığını Ayrıntılı Olarak Açıkladı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
    "id": "8abba7cb82f5",
@@ -339,6 +354,21 @@
    "ozetTr": "13 ve 14 Aralık 2026 tarihlerinde, Microsoft tarafından yetkilendirilmiş bir güvenlik taraması, Azure Depolama'da bir kesintiye yol açarak birçok genel Azure bölgesinde sanal makineleri, veritabanlarını ve diğer bulut hizmetlerini aksattı. Microsoft, olay sonrası yaptığı ön değerlendirmede, bu taramanın bir yazılım hatasını ortaya çıkardığını belirtti;"
   },
   {
+   "id": "cbaf1c265d19",
+   "tarih": "2026-12-20",
+   "yayinZamani": "2026-12-20T10:04:41+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "Japanese Retailer Surprises Customers By Dropping Radeon RX 9060 XT 16 GB To Just $246, But Gets Sold Out Quickly",
+   "url": "https://wccftech.com/japanese-retailer-surprises-customers-by-dropping-radeon-rx-9060-xt-16-gb-to-just-246/",
+   "ozet": "With Christmas approaching, one Japanese retailer dropped the price of a popular RDNA 4 GPU to almost half of its MSRP. Japanese Retailer Cuts Radeon RX 9060 XT 16 to $246 Amid Price Hike Rumors While the Radeon RX 9070 XT Remains at Over $900 A few days ago, we reported that AMD is expected to incr",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "Japon perakendeci, Radeon RX 9060 XT 16 GB modelinin fiyatını sadece 246 dolara indirerek müşterilerini şaşırttı, ancak stoklar hızla tükendi",
+   "ozetTr": "Noel yaklaşırken, bir Japon perakendeci popüler bir RDNA 4 GPU’nun fiyatını tavsiye edilen perakende fiyatının neredeyse yarısına indirdi. Japon Perakendeci, Fiyat Artışı Söylentileri Arasında Radeon RX 9060 XT 16'nın Fiyatını 246 Dolara Düşürdü; Radeon RX 9070 XT ise 900 Doların Üzerinde Kalmaya Devam Ediyor Birkaç gün önce, AMD'nin fiyatları artırmasının beklendiğini bildirmiştik."
+  },
+  {
    "id": "ba0dcbb4a1df",
    "tarih": "2026-12-20",
    "yayinZamani": "2026-12-20T08:19:18+00:00",
@@ -397,21 +427,6 @@
    "oncelik": 0,
    "baslikTr": "HP, Yeni Nesil EliteBook X “Intel Core Ultra Serisi 4” ve ZBook Ultra “AMD Ryzen AI 500” Dizüstü Bilgisayarlarını Tanıttı: Nova Lake, 85 TOPS’a Kadar NPU ve 9600 MT/s Bellek ile Mart Ayında Piyasaya Çıkacak",
    "ozetTr": "HP, Intel Core Ultra Serisi 4 ve AMD Ryzen AI 500 yongalarıyla donatılmış, EliteBook ve ZBook modellerinden oluşan 2027 dizüstü bilgisayar serisini tanıttı. HP, CES 2027'den hemen önce, 70 ve 85 TOPS NPU'ya ve 64 GB'a kadar 9600 MT/s belleğe sahip Nova Lake tabanlı EliteBook X Serisi'ni duyurdu. HP, herkese"
-  },
-  {
-   "id": "2f340349f828",
-   "tarih": "2026-12-19",
-   "yayinZamani": "2026-12-19T14:53:09+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Corsair’s Updated Nautilus II RS Brackets Add Retention Springs To Every Screw To Curb The Excess Pressure Linked To Coolant Leaks",
-   "url": "https://wccftech.com/corsair-adds-retention-springs-to-its-updated-nautilus-ii-rs-mounting-brackets/",
-   "ozet": "The company has provided instructions for installing the updated mounting brackets for the new Nautilus II RS AIO coolers. Corsair Updates Nautilus II RS Mounting Brackets With Retention Springs, as Original Brackets Could Apply Excessive Pressure, Resulting in Coolant Leakage Nearly two weeks ago, ",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Corsair’in güncellenmiş Nautilus II RS braketleri, soğutma sıvısı sızıntılarına yol açan aşırı basıncı önlemek amacıyla her vidaya tutma yayları ekliyor",
-   "ozetTr": "Şirket, yeni Nautilus II RS AIO soğutucular için güncellenmiş montaj braketlerinin takılmasına ilişkin talimatlar yayınladı. Corsair, orijinal braketlerin aşırı basınç uygulayarak soğutma sıvısı sızıntısına yol açabileceği gerekçesiyle, Nautilus II RS montaj braketlerini tutma yaylarıyla güncelledi. Yaklaşık iki hafta önce, "
   },
   {
    "id": "b83a17df2150",
