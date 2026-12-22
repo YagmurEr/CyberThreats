@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T10:06:22+00:00",
+ "guncelleme": "2026-12-22T16:51:19+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -33,8 +33,7 @@
   },
   {
    "kaynak": "Cyber Security News",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "GBHackers",
@@ -48,8 +47,7 @@
   },
   {
    "kaynak": "Hackread",
-   "durum": "ok",
-   "adet": 10
+   "durum": "hata"
   },
   {
    "kaynak": "SOC Prime",
@@ -64,7 +62,7 @@
   {
    "kaynak": "Microsoft Security Update Guide",
    "durum": "ok",
-   "adet": 207
+   "adet": 206
   },
   {
    "kaynak": "CERT-EU",
@@ -78,6 +76,38 @@
   }
  ],
  "haberler": [
+  {
+   "id": "bbb1230a5b1c",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T13:44:25+00:00",
+   "kaynak": "GBHackers",
+   "baslik": "NemesIIS Exploit Deploys Memory-Resident Sorry Ransomware to Encrypt Windows Server Data",
+   "url": "https://gbhackers.com/sorry-ransomware-deployment/",
+   "ozet": "Incident analysis of an internet-exposed Windows Server running Microsoft IIS (178.63.190.165) links NemesIIS (CVE-2026-142748) web exploitation to a multi-wave deployment of the Sorry ransomware family, which appends the .sorry extension. On December 12 and 13, 2026, attackers compromised the unpri",
+   "grup": "Microsoft",
+   "kategori": "Fidye Yazılımı",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Fidye yazılımı",
+   "baslikTr": "NemesIIS güvenlik açığı, Windows Server verilerini şifrelemek için bellekte kalıcı “Sorry” fidye yazılımını yayıyor",
+   "ozetTr": "Microsoft IIS (178.63.190.165) adresinde bulunan, internete açık bir Windows Server'da gerçekleştirilen olay analizi, NemesIIS (CVE-2026-142748) web istismarını, dosyalara .sorry uzantısını ekleyen Sorry fidye yazılımı ailesinin çok aşamalı dağıtımıyla ilişkilendiriyor. 12 ve 13 Aralık 2026 tarihlerinde saldırganlar, öncelikli olmayan"
+  },
+  {
+   "id": "fa2ba818e09e",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T12:26:58+00:00",
+   "kaynak": "SecurityWeek",
+   "baslik": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "ozet": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "Nestlé’deki Veri İhlalinde 1 Milyon E-posta Adresi Açığa Çıktı",
+   "ozetTr": "Nestlé’nin Entra ID rehberinin sızdırılan bir kopyası, e-posta adresleri ve isimler dahil olmak üzere çalışan ve misafir bilgilerini içeriyor. “Nestlé Veri İhlalinde 1 Milyon E-posta Adresi Açığa Çıktı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
+  },
   {
    "id": "118e779fd1cf",
    "tarih": "2026-12-22",
@@ -319,6 +349,22 @@
    "ozetTr": "Rolex Avustralya, kimliği bilinmeyen bir üçüncü tarafın iç sistemlere yetkisiz erişim sağlayarak müşteri bilgilerini de içerebilecek verileri dışa aktarmasının ardından bir veri ihlali yaşandığını doğruladı. Şirket, etkilenen veriler arasında ad ve soyad, telefon numaraları, posta adresleri ve e-posta adreslerinin yer alabileceğini belirtti. R"
   },
   {
+   "id": "21bd7aa4c1f7",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T10:05:05+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "ozet": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+   "grup": "Apple",
+   "kategori": "Zafiyet",
+   "akis": "siber",
+   "oncelik": 105,
+   "oncelikNedeni": "Önemli zafiyet veya resmî güvenlik duyurusu",
+   "baslikTr": "Apple, saldırılarda istismar edilen MobileBackup sıfır gün güvenlik açığını düzeltti",
+   "ozetTr": "Apple, iOS cihazlarına yönelik “son derece sofistike” hedefli saldırılarda istismar edilen yüksek önem derecesine sahip bir sıfır gün güvenlik açığını gidermek için güvenlik güncellemeleri yayınladı. [...]"
+  },
+  {
    "id": "e490a367aec6",
    "tarih": "2026-12-22",
    "yayinZamani": "2026-12-22T07:06:58+00:00",
@@ -445,6 +491,102 @@
    "oncelikNedeni": "Önemli zafiyet veya resmî güvenlik duyurusu",
    "baslikTr": "Haberlere göre, hesapları ele geçirmek için Keycloak’taki kritik bir güvenlik açığı istismar edildi",
    "ozetTr": "Bildirildiğine göre, Keycloak’ta bulunan kritik bir kimlik doğrulama atlama güvenlik açığı saldırılarda istismar ediliyor; bu durum, tehdit aktörlerinin şifreleri bilmeden veya çok faktörlü kimlik doğrulamayı (MFA) tamamlamadan, yönetici hesapları da dahil olmak üzere kullanıcı hesaplarını ele geçirmelerine olanak tanıyor. [...]"
+  },
+  {
+   "id": "cd20216b17a8",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T15:36:47+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "ozet": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+   "grup": "Genel",
+   "kategori": "Siber Saldırı",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "“The Cabal” grubunun veri hırsızlığı iddialarının ardından USPS siber saldırıyı doğruladı",
+   "ozetTr": "The Cabal olarak bilinen bir veri hırsızlığı ve şantaj grubunun, kurumdan müşteri, çalışan ve mali verileri çaldığını iddia etmesinin ardından, Amerika Birleşik Devletleri Posta Servisi (USPS) bir siber güvenlik olayını doğruladı. [...]"
+  },
+  {
+   "id": "ed76901c7f92",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T13:48:11+00:00",
+   "kaynak": "Help Net Security",
+   "baslik": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+   "ozet": "Attackers got into the cloud infrastructure of digital signage provider Yodeck and used that access to send a malicious widget to customers&#8217; screens. &#8220;On Saturday, December 19, an unauthorized party gained access to Yodeck&#8217;s cloud infrastructure. As a result, additional code was se",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Saldırganlar, Yodeck bulut sistemine sızarak müşterilerin ekranlarını çalıştıran cihazlara kötü amaçlı yazılım yükledi",
+   "ozetTr": "Saldırganlar, dijital tabela sağlayıcısı Yodeck’in bulut altyapısına sızdı ve bu erişimi, müşterilerin ekranlarına zararlı bir widget göndermek için kullandı. “19 Aralık Cumartesi günü, yetkisiz bir taraf Yodeck’in bulut altyapısına erişim sağladı. Sonuç olarak, ek kod eklenmiş ve"
+  },
+  {
+   "id": "83ae15a09ba9",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T12:18:55+00:00",
+   "kaynak": "SecurityWeek",
+   "baslik": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "ozet": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek.",
+   "grup": "Genel",
+   "kategori": "Siber Saldırı",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Siber Saldırı, 65.000 ABD’li Sağlık Profesyonelinin Kullandığı Sağlık Platformunu Felç Etti",
+   "ozetTr": "AdvancedMD, yetkisiz faaliyetler tespit ettikten sonra bulut platformunu devre dışı bıraktı ve bu durum, tıbbi muayenehaneleri önemli araçlardan mahrum bıraktı. “Siber Saldırı, 65.000 ABD’li Sağlık Uzmanının Kullandığı Sağlık Platformunu Felce Uğrattı” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
+  },
+  {
+   "id": "4aa992b88a0e",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T12:16:06+00:00",
+   "kaynak": "GBHackers",
+   "baslik": "Coruna and DarkSword Malware Threatens iPhones Through Hidden Website Scripts",
+   "url": "https://gbhackers.com/coruna-and-darksword-malware/",
+   "ozet": "Coruna and DarkSword, two iOS exploit kits first described by Google Threat Intelligence Group in March 2026, are now being served from compromised and purpose-built web pages. The code leaked soon after disclosure, and several unrelated operators have since adopted it. New VirusTotal telemetry show",
+   "grup": "Genel",
+   "kategori": "Zararlı Yazılım",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Coruna ve DarkSword Kötü Amaçlı Yazılımları, Gizli Web Sitesi Komut Dosyaları Aracılığıyla iPhone’ları Tehdit Ediyor",
+   "ozetTr": "Google Tehdit İstihbarat Grubu tarafından Mart 2026’da ilk kez tanımlanan iki iOS istismar kiti olan Coruna ve DarkSword, şu anda ele geçirilmiş ve bu amaçla özel olarak oluşturulmuş web sayfaları üzerinden dağıtılmaktadır. Kod, açıklanmasından kısa bir süre sonra sızdırılmış ve o zamandan beri birbiriyle ilgisi olmayan birkaç operatör tarafından benimsenmiştir. VirusTotal’dan gelen yeni telemetri verileri gösteriyor ki"
+  },
+  {
+   "id": "5c9dde347603",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T11:11:31+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "ozet": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+   "grup": "Ivanti",
+   "kategori": "Siber Saldırı",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Ivanti, yapay zeka destekli siber saldırının ardından ITSM bulut hizmetlerini durdurdu",
+   "ozetTr": "Ivanti, ilk olarak Washington (WAZ) veri merkezi bölgesini etkileyen yapay zeka destekli bir siber saldırıya yanıt vermek amacıyla Pazartesi günü tüm BT Hizmet Yönetimi (ITSM) bulut ortamlarını askıya aldı. [...]"
+  },
+  {
+   "id": "c510fd9dd016",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T09:45:46+00:00",
+   "kaynak": "GBHackers",
+   "baslik": "U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft",
+   "url": "https://gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders/",
+   "ozet": "U.S. prosecutors unsealed an indictment on December 21 charging two alleged members of the ShinyHunters hacking group with data theft from more than 60 companies and operating BreachForums, an online marketplace for stolen information. The defendants, Adel Zohair El Mainy, 23, of Bolbec, France, and",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "ABD, Büyük Çaplı Veri Hırsızlığı Nedeniyle İki ShinyHunters Hackeri ve BreachForums Kurucusunu Suçladı",
+   "ozetTr": "ABD’li savcılar, 21 Aralık’ta, ShinyHunters hacker grubunun iki üyesi olduğu iddia edilen kişiyi, 60’tan fazla şirketten veri hırsızlığı yapmak ve çalınan bilgilerin satıldığı bir çevrimiçi pazar yeri olan BreachForums’u işletmekle suçlayan bir iddianameyi kamuoyuna açıkladı. Sanıklar, Fransa’nın Bolbec kentinden 23 yaşındaki Adel Zohair El Mainy ve"
   },
   {
    "id": "03beff685cde",
@@ -783,49 +925,64 @@
    "ozetTr": "Yeni bir Braodo Stealer kampanyası, yükleyicilerini tıbbi kayıtlar, düğün davetiyeleri ve seyahat rezervasyonları gibi tuzakların arkasına gizliyor. Ayrıca, tespit edilmekten kaçınmak için gereksiz kodla gizleme tekniği ve GitHub’da barındırılan yükleri kullanıyor. Splunk Tehdit Araştırma Ekibi (STRT), bu kampanyayı belgeledi ve 25 adet tespit kuralı oluşturdu. Örnek:"
   },
   {
-   "id": "6247a9775d22",
+   "id": "87f0918ef752",
    "tarih": "2026-12-22",
-   "yayinZamani": "2026-12-22T09:38:23+00:00",
-   "kaynak": "Help Net Security",
-   "baslik": "Hackers use espionage-grade iPhone exploit kits to steal crypto, hijack social media accounts",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
-   "ozet": "Cybercriminals are emptying cryptocurrency wallets on iPhones and breaking into their owners&#8217; Instagram and Telegram accounts with exploit kits once associated with cyberespionage, according to Kaspersky. The campaign was spotted in early December and involves two kits, Coruna and DarkSword. C",
+   "yayinZamani": "2026-12-22T16:00:00+00:00",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "Enterprises find technical debt lurking in AI-generated code",
+   "url": "https://www.cybersecuritydive.com/news/enterprises-technical-debt-generated-code/886575/",
+   "ozet": "Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian.",
    "grup": "Genel",
-   "kategori": "Zafiyet",
+   "kategori": "Genel",
    "akis": "siber",
    "oncelik": 50,
-   "baslikTr": "Bilgisayar korsanları, kripto paraları çalmak ve sosyal medya hesaplarını ele geçirmek için casusluk düzeyinde iPhone istismar kitleri kullanıyor",
-   "ozetTr": "Kaspersky’ye göre, siber suçlular, bir zamanlar siber casuslukla ilişkilendirilen istismar kitlerini kullanarak iPhone’lardaki kripto para cüzdanlarını boşaltıyor ve sahiplerinin Instagram ile Telegram hesaplarına izinsiz giriş yapıyor. Aralık ayı başında tespit edilen bu kampanyada, Coruna ve DarkSword adlı iki kit kullanılıyor. C"
+   "baslikTr": "İşletmeler, yapay zeka tarafından üretilen kodlarda gizlenmiş teknik borçla karşı karşıya kalıyor",
+   "ozetTr": "Appian’a göre, yapay zeka kodlama araçlarını kullanan kuruluşların çoğu, BT bütçelerinin en az %10’unu uygulamaları test etmek ve düzeltmek için harcıyor."
   },
   {
-   "id": "f5f9100b44c5",
+   "id": "41662809f0d5",
    "tarih": "2026-12-22",
-   "yayinZamani": "2026-12-22T09:30:18+00:00",
-   "kaynak": "Help Net Security",
-   "baslik": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
-   "ozet": "OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers. Vulnerability discovery and patching Acco",
+   "yayinZamani": "2026-12-22T15:15:00+00:00",
+   "kaynak": "Cybersecurity Dive",
+   "baslik": "Senate leaves Trump’s cyber posts unfilled, prolonging leadership void at perilous moment",
+   "url": "https://www.cybersecuritydive.com/news/trump-cyber-nominees-senate-white-house-leadership-void/886549/",
+   "ozet": "Experts urged the president to pick mainstream nominees with broader support.",
    "grup": "Genel",
-   "kategori": "Zafiyet",
+   "kategori": "Genel",
    "akis": "siber",
    "oncelik": 50,
-   "baslikTr": "OpenAI’nin GPT-6.2 Cyber modeli, kaynak kodu olmadan güvenlik açıklarını tespit edip düzeltiyor",
-   "ozetTr": "OpenAI, yazılım güvenlik açıklarını tespit etmek, yamalar geliştirmek ve saldırganların orijinal kaynak koduna erişimi olmasa bile bu açıkları atlatıp atlatamayacağını test etmek üzere tasarlanmış bir yapay zeka modeli olan GPT-6.2 Cyber’ı tanıttı. Model, belirli Daybreak Red müşterilerinin kullanımına sunulmuştur. Güvenlik açığı tespiti ve yama uygulaması Acco"
+   "baslikTr": "Senato, Trump’ın siber güvenlik görevlerini boş bırakarak, kritik bir dönemde liderlik boşluğunu uzatıyor",
+   "ozetTr": "Uzmanlar, cumhurbaşkanına daha geniş destek gören ana akım adayları seçmesi için çağrıda bulundular."
   },
   {
-   "id": "6897a54dd161",
+   "id": "7633dadf49bd",
    "tarih": "2026-12-22",
-   "yayinZamani": "2026-12-22T08:51:20+00:00",
+   "yayinZamani": "2026-12-22T14:53:38+00:00",
    "kaynak": "The Hacker News",
-   "baslik": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "ozet": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt rou",
+   "baslik": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "ozet": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has bee",
    "grup": "Genel",
-   "kategori": "Zafiyet",
+   "kategori": "Genel",
    "akis": "siber",
    "oncelik": 50,
-   "baslikTr": "OpenWrt, saldırganlara kök erişimi sağlayabilecek 13 yıllık bir yönlendirici web arayüzü güvenlik açığını düzeltiyor",
-   "ozetTr": "Proje yetkilileri, bu hafta OpenWrt’nin 25.12.7 sürümünü yayınladığını ve bu sürümün, yönlendiricinin web arayüzüne erişebilen herhangi bir kişinin oturum açmadan root olarak komut çalıştırmasına olanak tanıyan kritik bir güvenlik açığını giderdiğini belirtti. Bu güvenlik açığı, OpenWrt yönlendiricisini yönetmek için kullanılan tarayıcı arayüzü LuCI ile birlikte varsayılan olarak etkinleştirilen uhttpd web sunucusunda bulunuyor."
+   "baslikTr": "Bilgisayar korsanları, PyMilvus sürüm yayın sürecini kötüye kullanarak bulut ve yapay zeka geliştiricilerinin kimlik bilgilerini hedef alıyor",
+   "ozetTr": "Siber güvenlik araştırmacıları, Zilliz’in açık kaynaklı Milvus vektör veritabanı için resmi Python SDK’sı olan PyMilvus’u hedef alan bir yazılım tedarik zinciri saldırısını ortaya çıkardı.&nbsp; Aikido, Endor Labs, JFrog, SafeDep, Socket ve StepSecurity'nin raporlarına göre, PyPI paketinin 3.0.6 sürümü"
+  },
+  {
+   "id": "e76e79efd8f5",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T14:48:47+00:00",
+   "kaynak": "Help Net Security",
+   "baslik": "Archetyp dark web drug market founder sentenced to nine years in prison",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
+   "ozet": "The founder of a dark web drug market that took more than two million orders in under three years has been sentenced to nine years in prison in Germany and ordered to give up about €176 million in criminal proceeds. The site, Archetyp Market, was shut down by police in June 2025. “Archetyp Market op",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Archetyp adlı karanlık ağ uyuşturucu pazarının kurucusuna dokuz yıl hapis cezası verildi",
+   "ozetTr": "Üç yıldan kısa bir sürede iki milyondan fazla sipariş alan bir karanlık web uyuşturucu pazarının kurucusu, Almanya’da dokuz yıl hapis cezasına çarptırıldı ve yaklaşık 176 milyon avroluk suç gelirini iade etmesi emredildi. Archetyp Market adlı site, Haziran 2025’te polis tarafından kapatılmıştı. “Archetyp Market op"
   },
   {
    "id": "95d00e6606e8",
@@ -854,6 +1011,21 @@
    "akis": "siber",
    "oncelik": 50,
    "baslikTr": "ISC Stormcast – 22 Aralık 2026 Salı Günü https://isc.sans.edu/podcastdetail/10228, (22 Aralık Salı)"
+  },
+  {
+   "id": "cf3c713a18ac",
+   "tarih": "2026-12-21",
+   "yayinZamani": "2026-12-21T23:18:38+00:00",
+   "kaynak": "Dark Reading",
+   "baslik": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+   "ozet": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Yapay Zeka Denetçileri, Uygulamada Yönetişimin Kanıtlarını Bulmak Üzere Eğitim Alıyor",
+   "ozetTr": "Yeni bir sertifika, denetçilere yapay zeka yönetişiminin sadece bir yerlere dosyalanmış belirsiz bir kontrol listesi olmadığını, bunun gerçekten uygulanıp yürürlüğe konulduğunu gösteren kanıtları nasıl talep edeceklerini ve değerlendireceklerini öğretiyor."
   },
   {
    "id": "0453a29beff9",
@@ -976,21 +1148,6 @@
    "ozetTr": "Elbette Meta, yapay zeka modelleriyle yaptığınız sohbetleri izliyor — buna nasıl karşı koyabilirler ki? Artık bunu “ilgi alanları” adlı bir özellik aracılığıyla resmen duyurdular: Muse’un ilgi alanlarınızı Meta’nın diğer uygulamalarıyla paylaşmasını sağlayan, isteğe bağlı yeni bir bağlantı aracı olan “İlgi Alanları”nı tanıtıyoruz. "
   },
   {
-   "id": "3b559a864c9c",
-   "tarih": "2026-12-21",
-   "yayinZamani": "2026-12-21T11:30:35+00:00",
-   "kaynak": "Dark Reading",
-   "baslik": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-   "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-   "ozet": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Hollie Hennessy: OT’de hava boşluğu yok. Liderlerin düzeltmesi gerekenler şunlar",
-   "ozetTr": "Omdia’dan Hollie Hennessy, hava boşluğu ve eski savunma yöntemlerinin artık OT ortamlarını neden koruyamadığını ve yapay zeka, yetersiz görünürlük ile kimlik yönetiminin yavaş benimsenmesinin güvenlik açıklarını nasıl genişlettiğini açıklıyor."
-  },
-  {
    "id": "f30dcf5586e9",
    "tarih": "2026-12-21",
    "yayinZamani": "2026-12-21T02:05:17+00:00",
@@ -1004,79 +1161,79 @@
    "baslikTr": "ISC Stormcast – 21 Aralık 2026 Pazartesi Günü https://isc.sans.edu/podcastdetail/10226, (21 Aralık Pazartesi)"
   },
   {
-   "id": "6a106b386283",
+   "id": "708d14b73617",
    "tarih": "2026-12-22",
-   "yayinZamani": "2026-12-22T10:00:00+00:00",
+   "yayinZamani": "2026-12-22T15:43:10+00:00",
    "kaynak": "Wccftech",
-   "baslik": "Aspyr’s Canceled STAR WARS: KOTOR Remake Reportedly Took the Baldur’s Gate 3 Approach, Letting Players Romance Any Character Regardless of Gender",
-   "url": "https://wccftech.com/aspyr-canceled-kotor-remake-baldurs-gate-3-romance-any-character/",
-   "ozet": "Leaker 100% STAR WARS has revealed additional details on the canceled STAR WARS: KOTOR Remake that was in development at Aspyr Interactive before Embracer decided to move the game's development to Saber. In his latest video report published only a few hours ago on YouTube, the insider claimed that t",
+   "baslik": "LG 2027 Gram Pro Packs Panther Lake And OLED Display Under 1 KG, Cutting The Weight By Nearly 209 Grams Compared To The Predecessor",
+   "url": "https://wccftech.com/lg-2027-gram-pro-packs-panther-lake-and-oled-display-under-1-kg/",
+   "ozet": "LG finally managed to bring down its Gram Pro laptop's weight to under 1 Kg, and to achieve that, it used an Aerocarbon chassis. LG Utilizes Aerocarbon Chassis on its New 2027 Gram Pro Laptop, Bringing its Weight to Just 990 Grams Popular hardware maker LG Electronics has announced its latest 2027 G",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "Aspyr’ın iptal edilen STAR WARS: KOTOR yeniden yapımının, Baldur’s Gate 3’teki yaklaşıma benzer bir yol izlediği ve oyuncuların cinsiyete bakılmaksızın herhangi bir karakterle romantik ilişki kurmasına olanak tanıdığı bildiriliyor.",
-   "ozetTr": "“Leaker 100% STAR WARS”, Embracer’ın oyunun geliştirme işini Saber’a devretmeye karar vermeden önce Aspyr Interactive’de geliştirilmekte olan ve daha sonra iptal edilen STAR WARS: KOTOR Remake hakkında yeni ayrıntılar ortaya çıkardı. Sadece birkaç saat önce YouTube’da yayınlanan son video raporunda, bu kaynak şunları iddia etti: t"
+   "baslikTr": "LG 2027 Gram Pro, 1 kg’ın altında Panther Lake işlemci ve OLED ekrana sahip; önceki modele kıyasla ağırlığı yaklaşık 209 gram azaltıyor",
+   "ozetTr": "LG, Gram Pro dizüstü bilgisayarının ağırlığını nihayet 1 kg’ın altına indirmeyi başardı ve bunu başarmak için Aerocarbon kasayı kullandı. LG, Yeni 2027 Gram Pro Dizüstü Bilgisayarında Aerocarbon Kasa Kullanarak Ağırlığını Sadece 990 Grama İndirdi Popüler donanım üreticisi LG Electronics, en yeni 2027 G modelini duyurdu."
   },
   {
-   "id": "7b0cd833f64f",
+   "id": "fcbbdb70bd66",
    "tarih": "2026-12-22",
-   "yayinZamani": "2026-12-22T09:57:59+00:00",
+   "yayinZamani": "2026-12-22T14:13:09+00:00",
    "kaynak": "Wccftech",
-   "baslik": "ASUS Introduces Next-Gen OLED Displays With Up To 1,800 Nits Of Peak Brightness On Upcoming ROG Swift OLED PG32UCDN And XG32UCDMG 4K Models",
-   "url": "https://wccftech.com/asus-introduces-rog-swift-oled-pg32ucdn-and-strix-oled-xg32ucdmg/",
-   "ozet": "ASUS has announced several new OLED gaming monitors, including flagship 4K displays and 26.5-inch QHD competitive models, scheduled for the next year. ASUS Announces Five New ROG OLED Gaming Monitors for CES 2027, Alongside ROG ThermalBridge for Better Heat Dissipation Popular monitor maker ASUS has",
+   "baslik": "Universal MFG Unlocker 1.8.0 Brings DLSS SR, DLAA & Up To 6X Multi Frame Generation To Unsupported Games; We Tested It In Dark Souls III",
+   "url": "https://wccftech.com/universal-mfg-unlocker-1-8-0-brings-dlss-sr-dlaa-up-to-6x-multi-frame-generation-to-unsupported-games-we-tested-it-in-dark-souls-iii/",
+   "ozet": "Modder dashdogy has released what is arguably the most ambitious update yet to Universal MFG Unlocker. Version 1.8.0 extends NVIDIA's DLSS Super Resolution, DLAA, and up to 6X DLSS Multi Frame Generation to PC games that never received official support for these technologies. We decided to put the m",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "ASUS, yakında piyasaya çıkacak ROG Swift OLED PG32UCDN ve XG32UCDMG 4K modellerinde 1.800 nit’e varan en yüksek parlaklığa sahip yeni nesil OLED ekranlarını tanıttı",
-   "ozetTr": "ASUS, önümüzdeki yıl piyasaya sürülmesi planlanan amiral gemisi 4K ekranlar ve 26,5 inçlik QHD rekabetçi modeller de dahil olmak üzere birkaç yeni OLED oyun monitörünü duyurdu. ASUS, CES 2027 için Beş Yeni ROG OLED Oyun Monitörünü Duyurdu; Bunların Yanında Isı Dağılımını İyileştiren ROG ThermalBridge de Yer Aldı. Popüler monitör üreticisi ASUS,"
+   "baslikTr": "Universal MFG Unlocker 1.8.0, desteklenmeyen oyunlara DLSS SR, DLAA ve 6 kata kadar Multi Frame Generation özelliği getiriyor; biz de bunu Dark Souls III’te test ettik",
+   "ozetTr": "Modder dashdogy, Universal MFG Unlocker için muhtemelen şimdiye kadarki en iddialı güncellemeyi yayınladı. 1.8.0 sürümü, NVIDIA’nın DLSS Süper Çözünürlük, DLAA ve 6X’e kadar DLSS Çoklu Kare Oluşturma özelliklerini, bu teknolojiler için hiçbir zaman resmi destek almamış PC oyunlarına da genişletiyor. Biz de bunu..."
   },
   {
-   "id": "69ce938cdcc4",
+   "id": "875d018578df",
    "tarih": "2026-12-22",
-   "yayinZamani": "2026-12-22T09:27:56+00:00",
+   "yayinZamani": "2026-12-22T12:30:58+00:00",
    "kaynak": "Wccftech",
-   "baslik": "Exynos 2700 Goes Official With New SbS Packaging To Reduce Throttling, 10-Core CPU That’s 19% Faster Than Exynos 2600, 33% Faster Xclipse 970 GPU",
-   "url": "https://wccftech.com/samsung-announces-2nm-exynos-2700-and-4nm-exynos-modem-2700/",
-   "ozet": "Samsung has finally lifted the lid on its next-generation flagship smartphone SoC, the Exynos 2700, alongside its companion baseband chip, Exynos Modem 2700, with both products listed as having entered the mass production stage. As for all of the relevant details, those are given below. Samsung has ",
-   "grup": "Samsung",
+   "baslik": "A Snapdragon 870-Powered Smartphone Gets Transformed Into a Standalone Portable AI Chat Device That Can Run Qwen3.5-0.8B At 25+ tok/s",
+   "url": "https://wccftech.com/snapdragon-870-smartphone-standalone-ai-chat-device-qwen35-08b/",
+   "ozet": "Older Android smartphones powered by SoCs like the Snapdragon 870 can now be repurposed into proper, portable AI chatbots instead of lying in your drawer, catching nothing but rust. One developer demonstrated that a custom Rust kernel is capable of turning a POCO F3, a mid-range smartphone, into an ",
+   "grup": "Qualcomm",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "Exynos 2700, hız düşmesini azaltan yeni SbS paketleme teknolojisiyle resmen tanıtıldı; Exynos 2600’e göre %19 daha hızlı 10 çekirdekli CPU ve %33 daha hızlı Xclipse 970 GPU’ya sahip",
-   "ozetTr": "Samsung, nihayet yeni nesil amiral gemisi akıllı telefon yonga seti Exynos 2700’ü ve ona eşlik eden baz bant yongası Exynos Modem 2700’ü tanıttı; her iki ürünün de seri üretim aşamasına geçtiği belirtildi. İlgili tüm ayrıntılar ise aşağıda yer almaktadır. Samsung, "
+   "baslikTr": "Snapdragon 870 işlemcili bir akıllı telefon, Qwen3.5-0.8B’yi 25+ tok/s hızında çalıştırabilen bağımsız, taşınabilir bir yapay zeka sohbet cihazına dönüştürüldü",
+   "ozetTr": "Snapdragon 870 gibi yonga setleriyle çalışan eski Android akıllı telefonlar, artık çekmecenizde paslanmaktan başka bir işe yaramadan durmak yerine, tam anlamıyla taşınabilir yapay zeka sohbet robotlarına dönüştürülebilir. Bir geliştirici, özel bir Rust çekirdeğinin orta sınıf bir akıllı telefon olan POCO F3’ü bir "
   },
   {
-   "id": "1aabac321bdc",
+   "id": "652d2a0733c9",
    "tarih": "2026-12-22",
-   "yayinZamani": "2026-12-22T07:25:44+00:00",
+   "yayinZamani": "2026-12-22T12:15:15+00:00",
    "kaynak": "Wccftech",
-   "baslik": "LPDIMM Memory Integrates LPDDR5 DRAM on Pluggable SODIMM Sticks, Brings 20% Lower Cost & 60% Power Reduction While Offering Similar or Better Performance",
-   "url": "https://wccftech.com/lpdimm-memory-lpddr5-dram-pluggable-sodimm-sticks-lower-cost-better-performance/",
-   "ozet": "Longsys has developed a new memory form factor which it's calling LPDIMM, as it combines LPDDR5 DRAM with SODIMM sticks for cost effectiveness. Longsys Claims To Bridge LPDDR5 DRAM With SODIMM Sticks On Its LPDIMM Memory, Coming To Laptops, Mini PCs and More As memory prices continue to surge, memor",
+   "baslik": "Jason Schreier: “Xbox Wishes The Elder Scrolls VI: Sentinel Could Make 2028”, Implying That His Sources Point to 2029 at the Earliest",
+   "url": "https://wccftech.com/jason-schreier-the-elder-scrolls-vi-sentinel-2028/",
+   "ozet": "The Elder Scrolls VI: Sentinel is likely coming in 2029 at the very least, according to Bloomberg's Jason Schreier. Shortly after Bethesda Game Studios announced the official title in early November, the journalist had claimed the game was still more than two years away. However, that timeline techn",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "LPDIMM bellek, takılabilir SODIMM modüllerinde LPDDR5 DRAM’ı bir araya getirerek, benzer veya daha iyi performans sunarken maliyeti %20 düşürüyor ve güç tüketimini %60 azaltıyor",
-   "ozetTr": "Longsys, maliyet etkinliği sağlamak amacıyla LPDDR5 DRAM’ı SODIMM modülleriyle birleştiren ve LPDIMM adını verdiği yeni bir bellek form faktörü geliştirdi. Longsys, LPDIMM belleğinde LPDDR5 DRAM ile SODIMM modüllerini bir araya getirdiğini iddia ediyor; bu ürün dizüstü bilgisayarlar, mini PC'ler ve daha fazlasında kullanılacak. Bellek fiyatları yükselmeye devam ederken, bellek"
+   "baslikTr": "Jason Schreier: “Xbox, The Elder Scrolls VI: Sentinel’in 2028’de çıkmasını umuyor”, bu da kaynaklarının en erken 2029’u işaret ettiğini ima ediyor",
+   "ozetTr": "Bloomberg’ten Jason Schreier’e göre, The Elder Scrolls VI: Sentinel en erken 2029’da çıkacak gibi görünüyor. Bethesda Game Studios’un Kasım ayı başında oyunun resmi adını açıklamasının hemen ardından, gazeteci oyunun çıkışına hâlâ iki yıldan fazla zaman kaldığını belirtmişti. Ancak bu zaman çizelgesi teknik olarak…"
   },
   {
-   "id": "dc3a64b4fa52",
-   "tarih": "2026-12-21",
-   "yayinZamani": "2026-12-21T20:17:56+00:00",
+   "id": "497cc3acc3e8",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T12:08:58+00:00",
    "kaynak": "Wccftech",
-   "baslik": "Modder Uses $5 Raspberry Pi To Double NVIDIA A30X GPU’s CUDA Core Count To 7,168, Unlocking More Cores Than An A100",
-   "url": "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100/",
-   "ozet": "Hardware enthusiasts continue to uncover the hidden potential of NVIDIA's datacenter Ampere-based GPUs, with the latest modification effectively doubling the CUDA core count of an NVIDIA A30X accelerator using an inexpensive Raspberry Pi microcontroller. NVIDIA A30X Gets 3,584 Additional CUDA Cores ",
+   "baslik": "Killzone 2 Gets an Unofficial Native PC Port, Running at Over 200 FPS at 4K on an RTX 3080 Without Emulation",
+   "url": "https://wccftech.com/killzone-2-gets-an-unofficial-native-pc-port-running-at-over-200-fps-at-4k-on-an-rtx-3080-without-emulation/",
+   "ozet": "Nearly 18 years after its original release, Guerrilla Games's critically acclaimed PlayStation 3 exclusive Killzone 2 has received an optimized, unofficial native PC port courtesy of developer dodoflump. Dubbed K2XPC, the project boasts impressive performance, modern PC gaming features, and a fully ",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "Bir modder, 5 dolarlık bir Raspberry Pi kullanarak NVIDIA A30X GPU’nun CUDA çekirdek sayısını 7.168’e ikiye katladı ve A100’den daha fazla çekirdeği etkinleştirdi",
-   "ozetTr": "Donanım meraklıları, NVIDIA’nın veri merkezi Ampere tabanlı GPU’larının gizli potansiyelini ortaya çıkarmaya devam ediyor; en son yapılan modifikasyon, uygun fiyatlı bir Raspberry Pi mikrodenetleyicisi kullanarak bir NVIDIA A30X hızlandırıcısının CUDA çekirdek sayısını fiilen ikiye katladı. NVIDIA A30X, 3.584 Ek CUDA Çekirdeği Kazandı "
+   "baslikTr": "Killzone 2’ye gayri resmi bir yerel PC uyarlaması çıktı; oyun, emülasyon olmadan RTX 3080 üzerinde 4K çözünürlükte 200 FPS’nin üzerinde çalışıyor",
+   "ozetTr": "İlk çıkışından yaklaşık 18 yıl sonra, Guerrilla Games’in eleştirmenlerce beğenilen PlayStation 3’e özel oyunu Killzone 2, geliştirici dodoflump sayesinde optimize edilmiş, resmi olmayan bir PC uyarlamasına kavuştu. K2XPC olarak adlandırılan bu proje, etkileyici bir performans, modern PC oyun özellikleri ve tamamen "
   }
  ]
 }
