@@ -2259,8 +2259,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.18",
-  "surum": "6.18.69",
-  "tarih": "2026-12-19",
+  "surum": "6.18.70",
+  "tarih": "2026-12-20",
   "destek": true,
   "eol": "2028-12-31",
   "grup": "Linux Kernel"
@@ -7462,8 +7462,8 @@
   "ad": "firefox",
   "kategori": "Tarayici",
   "dal": "162",
-  "surum": "162.0.1",
-  "tarih": "2026-12-15",
+  "surum": "162.0.2",
+  "tarih": "2026-12-21",
   "destek": true,
   "eol": "2027-01-12",
   "grup": "Mozilla"
