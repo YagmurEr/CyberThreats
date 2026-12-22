@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T19:02:39+00:00",
+ "guncelleme": "2026-12-22T02:41:55+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -79,6 +79,38 @@
  ],
  "haberler": [
   {
+   "id": "3b27e6fce4fe",
+   "tarih": "2026-12-21",
+   "yayinZamani": "2026-12-21T23:00:16+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "ozet": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "Yazio’daki veri sızıntısı, 26,5 milyon kullanıcının kişisel verilerini açığa çıkardı",
+   "ozetTr": "Kalori takip uygulaması Yazio, şirket içi veri analizi ortamında bir veri sızıntısı yaşadı ve 26 milyondan fazla kullanıcının kişisel bilgileri açığa çıktı. [...]"
+  },
+  {
+   "id": "0512dad22770",
+   "tarih": "2026-12-21",
+   "yayinZamani": "2026-12-21T22:30:37+00:00",
+   "kaynak": "Hackread",
+   "baslik": "Guitar Center Data Breach Exposes Financial Information of 4.4 Million People",
+   "url": "https://hackread.com/guitar-center-data-breach-exposes-info-4m-people/",
+   "ozet": "Guitar Center confirms a data breach affecting nearly 4.4 million people, exposing payment card numbers, financial account information and account codes.",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "Guitar Center’daki Veri İhlali, 4,4 Milyon Kişinin Mali Bilgilerini Açığa Çıkardı",
+   "ozetTr": "Guitar Center, yaklaşık 4,4 milyon kişiyi etkileyen ve ödeme kartı numaraları, finansal hesap bilgileri ile hesap kodlarının sızmasına yol açan bir veri ihlalini doğruladı."
+  },
+  {
    "id": "b91f911b5fb9",
    "tarih": "2026-12-21",
    "yayinZamani": "2026-12-21T16:41:48+00:00",
@@ -108,6 +140,22 @@
    "oncelik": 110,
    "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
    "baslikTr": "Coinbase’deki veri sızıntısı, müşterilerin KYC doğrulama bilgilerini açığa çıkardı",
+   "ozetTr": "Dünyanın en büyük kripto para borsalarından biri olan Coinbase, kimlik doğrulama hizmeti sağlayıcısı AU10TIX’e siber saldırı düzenleyen saldırganların, bazı müşterilerinin KYC (Müşterini Tanı) doğrulama bilgilerini çaldığını açıkladı. [...]"
+  },
+  {
+   "id": "7bc36d9fc6b6",
+   "tarih": "2026-12-21",
+   "yayinZamani": "2026-12-21T15:26:55+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+   "ozet": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "Coinbase, KYC doğrulama bilgilerinin açığa çıktığı bir tedarikçi veri ihlalini açıkladı",
    "ozetTr": "Dünyanın en büyük kripto para borsalarından biri olan Coinbase, kimlik doğrulama hizmeti sağlayıcısı AU10TIX’e siber saldırı düzenleyen saldırganların, bazı müşterilerinin KYC (Müşterini Tanı) doğrulama bilgilerini çaldığını açıkladı. [...]"
   },
   {
@@ -255,22 +303,6 @@
    "ozetTr": "Rolex Avustralya, kimliği bilinmeyen bir üçüncü tarafın iç sistemlere yetkisiz erişim sağlayarak müşteri bilgilerini de içerebilecek verileri dışa aktarmasının ardından bir veri ihlali yaşandığını doğruladı. Şirket, etkilenen veriler arasında ad ve soyad, telefon numaraları, posta adresleri ve e-posta adreslerinin yer alabileceğini belirtti. R"
   },
   {
-   "id": "6898a3568c20",
-   "tarih": "2026-12-20",
-   "yayinZamani": "2026-12-20T09:00:32+00:00",
-   "kaynak": "Help Net Security",
-   "baslik": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
-   "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
-   "ozet": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automa",
-   "grup": "Genel",
-   "kategori": "Fidye Yazılımı",
-   "akis": "siber",
-   "oncelik": 110,
-   "oncelikNedeni": "Fidye yazılımı",
-   "baslikTr": "Haftanın özeti: Deloitte’daki veri ihlali çalışan verilerini açığa çıkardı, NemesIIS saldırıları fidye yazılımına dönüştü",
-   "ozetTr": "İşte geçen haftanın en ilginç haber, makale, röportaj ve videolarından bazılarına genel bir bakış: Araştırmacılar, AB cüzdan kimlik bilgileriyle dijital kimlik rüşvetinin mümkün olduğunu ortaya koydu. AB Dijital Kimlik Cüzdanı gibi dijital kimlik sistemlerinden alınan imzalı kimlik bilgileri, otomatik işlemler için kanıt olarak kullanılabilir."
-  },
-  {
    "id": "84af5212a824",
    "tarih": "2026-12-21",
    "yayinZamani": "2026-12-21T15:48:57+00:00",
@@ -319,20 +351,36 @@
    "ozetTr": "Bildirildiğine göre, Keycloak’ta bulunan kritik bir kimlik doğrulama atlama güvenlik açığı saldırılarda istismar ediliyor; bu durum, tehdit aktörlerinin şifreleri bilmeden veya çok faktörlü kimlik doğrulamayı (MFA) tamamlamadan, yönetici hesapları da dahil olmak üzere kullanıcı hesaplarını ele geçirmelerine olanak tanıyor. [...]"
   },
   {
-   "id": "770362629087",
-   "tarih": "2026-12-20",
-   "yayinZamani": "2026-12-20T06:07:55+00:00",
-   "kaynak": "Cyber Security News",
-   "baslik": "Critical Vite Flaw Exploited to Steal Claude Code, Codex and Cloud Credentials",
-   "url": "https://cybersecuritynews.com/critical-vite-flaw-exploited/",
-   "ozet": "A critical Vite flaw is being exploited to deploy a backdoor targeting Claude Code, OpenAI Codex, and cloud credentials. Lupovis detected the first attack request on December 12, 2026, and observed three attack-kit versions within seven hours. The malware hid in the Vite development server and searc",
+   "id": "ba618a3d2154",
+   "tarih": "2026-12-21",
+   "yayinZamani": "2026-12-21T22:00:00+00:00",
+   "kaynak": "Hackread",
+   "baslik": "How AI Is Changing Phishing Training",
+   "url": "https://hackread.com/how-ai-is-changing-phishing-training/",
+   "ozet": "Learn how AI is changing phishing training, from realistic attack simulations and voice impersonation to employee awareness and verification practices.",
    "grup": "Genel",
-   "kategori": "Zafiyet",
+   "kategori": "Kimlik Avı",
    "akis": "siber",
-   "oncelik": 105,
-   "oncelikNedeni": "Önemli zafiyet veya resmî güvenlik duyurusu",
-   "baslikTr": "Claude kodu, Codex ve Cloud kimlik bilgilerini çalmak için Vite’deki kritik bir güvenlik açığı istismar edildi",
-   "ozetTr": "Vite’deki kritik bir güvenlik açığı, Claude Code, OpenAI Codex ve bulut kimlik bilgilerini hedef alan bir arka kapı yerleştirmek için istismar ediliyor. Lupovis, ilk saldırı isteğini 12 Aralık 2026’da tespit etti ve yedi saat içinde üç farklı saldırı kiti sürümü gözlemledi. Kötü amaçlı yazılım, Vite geliştirme sunucusunda gizlendi ve arama yaptı"
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Yapay Zeka, Kimlik Avı Eğitimini Nasıl Değiştiriyor?",
+   "ozetTr": "Gerçekçi saldırı simülasyonlarından ses taklidine, çalışan farkındalığından kimlik doğrulama uygulamalarına kadar, yapay zekanın kimlik avı eğitimlerini nasıl değiştirdiğini öğrenin."
+  },
+  {
+   "id": "8aac241eac87",
+   "tarih": "2026-12-21",
+   "yayinZamani": "2026-12-21T19:31:58+00:00",
+   "kaynak": "Dark Reading",
+   "baslik": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "ozet": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+   "grup": "Genel",
+   "kategori": "Zararlı Yazılım",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Domuz Kesimi Dolandırıcılığı, Kripto Paraları ve Anahtar Zincirlerini Çalmak İçin Mobil Kötü Amaçlı Yazılım Yükliyor",
+   "ozetTr": "Kripto para yatırım dolandırıcılığı olan AuroraEx’in arkasındaki siber suçlular, hiçbir şeyden haberi olmayan kurbanların paralarını çalmak için yeni yöntemler buldu."
   },
   {
    "id": "59864026f993",
@@ -591,6 +639,49 @@
    "ozetTr": "Yeni bir Braodo Stealer kampanyası, yükleyicilerini tıbbi kayıtlar, düğün davetiyeleri ve seyahat rezervasyonları gibi tuzakların arkasına gizliyor. Ayrıca, tespit edilmekten kaçınmak için gereksiz kodla gizleme tekniği ve GitHub’da barındırılan yükleri kullanıyor. Splunk Tehdit Araştırma Ekibi (STRT), bu kampanyayı belgeledi ve 25 adet tespit kuralı oluşturdu. Örnek:"
   },
   {
+   "id": "012d6d54ebf4",
+   "tarih": "2026-12-22",
+   "yayinZamani": "2026-12-22T02:00:02+00:00",
+   "kaynak": "SANS Internet Storm Center",
+   "baslik": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "url": "https://isc.sans.edu/diary/rss/33646",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "ISC Stormcast – 22 Aralık 2026 Salı Günü https://isc.sans.edu/podcastdetail/10228, (22 Aralık Salı)"
+  },
+  {
+   "id": "0453a29beff9",
+   "tarih": "2026-12-21",
+   "yayinZamani": "2026-12-21T21:48:37+00:00",
+   "kaynak": "Dark Reading",
+   "baslik": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "ozet": "A phony &quot;live coding challenge&quot; posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "1Password'deki Veri İhlali, Sahte Mülakatların Tehlikelerini Ortaya Koyuyor",
+   "ozetTr": "Bir geliştiriciye yöneltilen sahte bir “canlı kodlama yarışması”, saldırganların sadece birkaç adımda kişisel cihazlardan kurumsal ağa nasıl sızabileceğini gösteriyor."
+  },
+  {
+   "id": "32797334ac91",
+   "tarih": "2026-12-21",
+   "yayinZamani": "2026-12-21T20:27:35+00:00",
+   "kaynak": "Hackread",
+   "baslik": "How to Buy Crypto Safely Online: A Security Checklist for First-Time Buyers",
+   "url": "https://hackread.com/how-to-buy-crypto-security-checklist-first-time-buyers/",
+   "ozet": "Online scams targeting cryptocurrency users remain a major concern, particularly during the holiday season. While blockchain technology offers&#8230;",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "İnternetten Güvenli Bir Şekilde Kripto Para Satın Alma: İlk Kez Satın Alacaklar İçin Bir Güvenlik Kontrol Listesi",
+   "ozetTr": "Kripto para kullanıcılarını hedef alan çevrimiçi dolandırıcılık vakaları, özellikle tatil sezonunda hâlâ büyük bir endişe kaynağı olmaya devam ediyor. Blok zinciri teknolojisi ise…"
+  },
+  {
    "id": "dfc95b7439e7",
    "tarih": "2026-12-21",
    "yayinZamani": "2026-12-21T18:53:31+00:00",
@@ -651,36 +742,6 @@
    "ozetTr": "Meta, Microsoft’un kendi geçiş takvimini hızlandırmasından birkaç gün sonra, planladığı kriptografik güncellemeleri 2027 sonuna kadar tamamlamayı hedefliyor. “AI, Meta ve Microsoft’u Kuantum Sonrası Geçişi Hızlandırmaya İtiyor” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
-   "id": "4292ebd89528",
-   "tarih": "2026-12-21",
-   "yayinZamani": "2026-12-21T16:20:35+00:00",
-   "kaynak": "Hackread",
-   "baslik": "What Happens to Agentic AI Security When Nobody Owns the Agent?",
-   "url": "https://hackread.com/what-happens-to-agentic-ai-security-owning-agent/",
-   "ozet": "Agentic AI security starts with named owners. Learn how to limit agent permissions, trace actions and revoke its credentials when an agent is retired.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Ajanın sahibi kimse olmadığında, ajan tabanlı yapay zeka güvenliği ne olur?",
-   "ozetTr": "Ajan tabanlı yapay zeka güvenliği, adları belirtilen sahiplerle başlar. Bir ajanın yetkilerini nasıl sınırlayacağınızı, eylemlerini nasıl izleyeceğinizi ve ajanın hizmetten çekilmesi durumunda kimlik bilgilerini nasıl iptal edeceğinizi öğrenin."
-  },
-  {
-   "id": "765a17cd0378",
-   "tarih": "2026-12-21",
-   "yayinZamani": "2026-12-21T15:44:10+00:00",
-   "kaynak": "Hackread",
-   "baslik": "Apple Approved Fake Meta Muse Apps That Could Steal Facebook Sessions",
-   "url": "https://hackread.com/apple-fake-meta-muse-apps-steal-facebook-sessions/",
-   "ozet": "Apple approved five fake Meta Muse apps that could steal Facebook sessions even after users completed two-factor authentication, a researcher reports.",
-   "grup": "Apple",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Apple, Facebook oturum bilgilerini çalabilecek sahte Meta Muse uygulamalarını onayladı",
-   "ozetTr": "Bir araştırmacının bildirdiğine göre, Apple, kullanıcıların iki faktörlü kimlik doğrulamayı tamamladıktan sonra bile Facebook oturum bilgilerini çalabilecek beş sahte Meta Muse uygulamasını onayladı."
-  },
-  {
    "id": "006278598f52",
    "tarih": "2026-12-21",
    "yayinZamani": "2026-12-21T15:27:39+00:00",
@@ -709,21 +770,6 @@
    "oncelik": 50,
    "baslikTr": "Senatörler, bankaların siber güvenlik hazırlıkları konusunda düzenleyici kurumlara baskı yapıyor",
    "ozetTr": "Senatör Mark Warner, bankacılık kurumlarının başkanlarını yeni bir kuantum hazırlık takvimi hazırlamaları konusunda teşvik etti ve bu süreçte küçük ve orta ölçekli bankaların desteğe ihtiyaç duyabileceğini belirtti."
-  },
-  {
-   "id": "7c7ead7680d1",
-   "tarih": "2026-12-21",
-   "yayinZamani": "2026-12-21T14:50:51+00:00",
-   "kaynak": "Hackread",
-   "baslik": "Ivan Montik on how to identify and develop future business leaders",
-   "url": "https://hackread.com/ivan-montik-how-to-develop-future-business-leaders/",
-   "ozet": "Ivan Montik explains how to identify future business leaders, prepare employees for promotion and give the new CEO space to make day-to-day decisions.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Ivan Montik, geleceğin iş liderlerinin nasıl tespit edileceği ve yetiştirileceği konusunda",
-   "ozetTr": "Ivan Montik, gelecekteki iş liderlerini nasıl tespit edebileceğimizi, çalışanları terfiye nasıl hazırlayabileceğimizi ve yeni CEO’ya günlük kararları alması için nasıl alan tanıyabileceğimizi açıklıyor."
   },
   {
    "id": "ebe5bb6f5460",
@@ -804,34 +850,22 @@
    "ozetTr": "Omdia’dan Hollie Hennessy, hava boşluğu ve eski savunma yöntemlerinin artık OT ortamlarını neden koruyamadığını ve yapay zeka, yetersiz görünürlük ile kimlik yönetiminin yavaş benimsenmesinin güvenlik açıklarını nasıl genişlettiğini açıklıyor."
   },
   {
-   "id": "4781ef22d7fa",
+   "id": "f47e5974a590",
    "tarih": "2026-12-21",
-   "yayinZamani": "2026-12-21T11:14:11+00:00",
-   "kaynak": "Dark Reading",
-   "baslik": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-   "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-   "ozet": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+   "yayinZamani": "2026-12-21T07:00:30+00:00",
+   "kaynak": "Help Net Security",
+   "baslik": "Your compromised AI agent may look like a productive one",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+   "ozet": "In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little. Gupta covers what agent logs should record, why ea",
    "grup": "Genel",
    "kategori": "Genel",
+   "etiketler": [
+    "AI & Agentic"
+   ],
    "akis": "siber",
    "oncelik": 50,
-   "baslikTr": "Theresa Lanowitz’den yapay zeka destekli saldırı odaklı güvenlik ve siber dayanıklılık üzerine",
-   "ozetTr": "Omdia’dan Theresa Lanowitz, yapay zekanın güvenlik açıklarının istismar edilmesini nasıl hızlandırdığını, geleneksel sızma testlerinin neden yetersiz kaldığını ve sonuç odaklı sürekli güvenliğin gerçek siber dayanıklılığı nasıl sağladığını açıklıyor."
-  },
-  {
-   "id": "6db80059b48f",
-   "tarih": "2026-12-21",
-   "yayinZamani": "2026-12-21T11:05:15+00:00",
-   "kaynak": "Dark Reading",
-   "baslik": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-   "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-   "ozet": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Rik Turner, yapay zekanın siber güvenliğe iki ucu keskin etkisinden ve 2027’deki risklerden bahsediyor",
-   "ozetTr": "Omdia’nın Baş Analisti Rik Turner, yapay zekanın hem siber güvenlikte güç artırıcı hem de tehdit olarak oynadığı ikili rolü ile birlikte, CISO’ların 2027’de hazırlıklı olmaları gereken dijital egemenlik ve kuantum risklerini inceliyor."
+   "baslikTr": "Güvenliği ihlal edilmiş yapay zeka ajanın, verimli bir ajana benzeyebilir",
+   "ozetTr": "Bu röportajda, Akto’nun CEO’su Ankita Gupta, güvenlik ekiplerinin yapay zeka ajanları tarafından gerçekleştirilen saldırıları nasıl tespit edip araştırabileceklerini anlatıyor. Bir ajanın işi üstlendiğinde hangi insan alışkanlıklarının ortadan kalktığını ve neden sadece sistemde kalma süresinin yönetim kuruluna çok az bilgi verdiğini açıklıyor. Gupta, ajan günlüklerinin neleri kaydetmesi gerektiğini ve neden her"
   },
   {
    "id": "f30dcf5586e9",
@@ -845,6 +879,21 @@
    "akis": "siber",
    "oncelik": 50,
    "baslikTr": "ISC Stormcast – 21 Aralık 2026 Pazartesi Günü https://isc.sans.edu/podcastdetail/10226, (21 Aralık Pazartesi)"
+  },
+  {
+   "id": "dc3a64b4fa52",
+   "tarih": "2026-12-21",
+   "yayinZamani": "2026-12-21T20:17:56+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "Modder Uses $5 Raspberry Pi To Double NVIDIA A30X GPU’s CUDA Core Count To 7,168, Unlocking More Cores Than An A100",
+   "url": "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100/",
+   "ozet": "Hardware enthusiasts continue to uncover the hidden potential of NVIDIA's datacenter Ampere-based GPUs, with the latest modification effectively doubling the CUDA core count of an NVIDIA A30X accelerator using an inexpensive Raspberry Pi microcontroller. NVIDIA A30X Gets 3,584 Additional CUDA Cores ",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "Bir modder, 5 dolarlık bir Raspberry Pi kullanarak NVIDIA A30X GPU’nun CUDA çekirdek sayısını 7.168’e ikiye katladı ve A100’den daha fazla çekirdeği etkinleştirdi",
+   "ozetTr": "Donanım meraklıları, NVIDIA’nın veri merkezi Ampere tabanlı GPU’larının gizli potansiyelini ortaya çıkarmaya devam ediyor; en son yapılan modifikasyon, uygun fiyatlı bir Raspberry Pi mikrodenetleyicisi kullanarak bir NVIDIA A30X hızlandırıcısının CUDA çekirdek sayısını fiilen ikiye katladı. NVIDIA A30X, 3.584 Ek CUDA Çekirdeği Kazandı "
   },
   {
    "id": "66810fc7e685",
@@ -905,21 +954,6 @@
    "oncelik": 0,
    "baslikTr": "Almanya’da DDR5 bellek fiyatları, Aralık ayında yalnızca %1,3’lük bir artış kaydedilmesine rağmen, Temmuz 2025 seviyelerinin %614’üne ulaşarak rekor kırdı",
    "ozetTr": "Bazı istikrar belirtilerine rağmen, Almanya’da çoğu DDR5 kitinin fiyatları Temmuz 2025’e kıyasla yaklaşık 6 kat seviyesinde seyrediyor. Almanya’daki en son bellek fiyat eğilimi, tüketici bellek pazarında bir miktar istikrar olduğunu ortaya koyuyor; ancak DDR5, tüm zamanların en yüksek fiyat endeksine ulaştı. 3D Center, tüketici bellek pazarındaki en son fiyat eğilimine ilişkin yeni verileri yayınladı."
-  },
-  {
-   "id": "fe38a0d95469",
-   "tarih": "2026-12-21",
-   "yayinZamani": "2026-12-21T16:03:52+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Epic Games COO Says “Game Development Will Never Be The Same” as OpenAI GPT-Ada Builds a 3D Platformer in 2 Weeks",
-   "url": "https://wccftech.com/epic-games-coo-says-game-development-will-never-be-the-same-as-openai-gpt-ada-builds-a-3d-platformer-in-2-weeks/",
-   "ozet": "Today, December 21, 2026, OpenAI announced its OpenAI Voyager program to give select companies and research organizations earlier access to its most advanced AI capabilities with the GPT-Ada model, and Epic Games COO Daniel Vogel believes that game development has been changed forever by it. \"Throug",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Epic Games COO’su, OpenAI GPT-Ada’nın 2 haftada bir 3D platform oyunu geliştirmesiyle “Oyun geliştirme artık eskisi gibi olmayacak” dedi",
-   "ozetTr": "Bugün, 21 Aralık 2026 tarihinde OpenAI, seçkin şirketlere ve araştırma kuruluşlarına GPT-Ada modeli aracılığıyla en gelişmiş yapay zeka yeteneklerine erken erişim imkanı sunan OpenAI Voyager programını duyurdu. Epic Games COO’su Daniel Vogel ise bu programın oyun geliştirme sürecini sonsuza dek değiştirdiğine inanıyor. \"Bu sayede..."
   }
  ]
 }
