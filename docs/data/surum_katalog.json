@@ -2200,6 +2200,17 @@
   "grup": "Linux Kernel"
  },
  {
+  "etiket": "Linux Kernel 7.4",
+  "ad": "linux",
+  "kategori": "Cekirdek",
+  "dal": "7.4",
+  "surum": "",
+  "tarih": "2026-12-20",
+  "destek": true,
+  "eol": null,
+  "grup": "Linux Kernel"
+ },
+ {
   "etiket": "Linux Kernel 7.3",
   "ad": "linux",
   "kategori": "Cekirdek",
@@ -2207,7 +2218,7 @@
   "surum": "7.3.10",
   "tarih": "2026-12-19",
   "destek": true,
-  "eol": null,
+  "eol": "2028-10-31",
   "grup": "Linux Kernel"
  },
  {
@@ -7033,8 +7044,8 @@
   "ad": "macos",
   "kategori": "Isletim Sistemi",
   "dal": "27",
-  "surum": "27.3",
-  "tarih": "2026-12-14",
+  "surum": "27.3.1",
+  "tarih": "2026-12-21",
   "destek": true,
   "eol": null,
   "grup": "Apple"
@@ -7044,8 +7055,8 @@
   "ad": "macos",
   "kategori": "Isletim Sistemi",
   "dal": "26",
-  "surum": "26.7.4",
-  "tarih": "2026-12-14",
+  "surum": "26.7.5",
+  "tarih": "2026-12-21",
   "destek": true,
   "eol": null,
   "grup": "Apple"
@@ -7055,8 +7066,8 @@
   "ad": "macos",
   "kategori": "Isletim Sistemi",
   "dal": "15",
-  "surum": "15.8.4",
-  "tarih": "2026-12-14",
+  "surum": "15.8.5",
+  "tarih": "2026-12-21",
   "destek": true,
   "eol": null,
   "grup": "Apple"
@@ -7066,8 +7077,8 @@
   "ad": "macos",
   "kategori": "Isletim Sistemi",
   "dal": "14",
-  "surum": "14.8.9",
-  "tarih": "2026-08-06",
+  "surum": "14.8.10",
+  "tarih": "2026-12-21",
   "destek": true,
   "eol": "2026-09-14",
   "grup": "Apple"
@@ -7286,8 +7297,8 @@
   "ad": "ios",
   "kategori": "Mobil Isletim Sistemi",
   "dal": "27",
-  "surum": "27.3",
-  "tarih": "2026-12-14",
+  "surum": "27.3.1",
+  "tarih": "2026-12-21",
   "destek": true,
   "eol": null,
   "grup": "Apple"
@@ -7308,8 +7319,8 @@
   "ad": "ios",
   "kategori": "Mobil Isletim Sistemi",
   "dal": "18",
-  "surum": "18.7.12",
-  "tarih": "2026-11-09",
+  "surum": "18.7.13",
+  "tarih": "2026-12-21",
   "destek": true,
   "eol": null,
   "grup": "Apple"
