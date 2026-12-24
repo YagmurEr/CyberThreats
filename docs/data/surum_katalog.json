@@ -2215,8 +2215,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "7.3",
-  "surum": "7.3.10",
-  "tarih": "2026-12-19",
+  "surum": "7.3.11",
+  "tarih": "2026-12-23",
   "destek": true,
   "eol": "2028-10-31",
   "grup": "Linux Kernel"
@@ -2270,8 +2270,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.18",
-  "surum": "6.18.70",
-  "tarih": "2026-12-20",
+  "surum": "6.18.71",
+  "tarih": "2026-12-23",
   "destek": true,
   "eol": "2028-12-31",
   "grup": "Linux Kernel"
@@ -8276,8 +8276,8 @@
   "ad": "pan-os",
   "kategori": "Guvenlik Duvari",
   "dal": "12.1",
-  "surum": "12.1.11-h1",
-  "tarih": "2026-12-07",
+  "surum": "12.1.11-h2",
+  "tarih": "2026-12-21",
   "destek": true,
   "eol": "2028-08-28",
   "grup": "Palo Alto Networks"
