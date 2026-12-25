@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T10:24:29+00:00",
+ "guncelleme": "2026-12-25T16:37:52+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -78,6 +78,38 @@
   }
  ],
  "haberler": [
+  {
+   "id": "65d1c1a64ce6",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T13:48:49+00:00",
+   "kaynak": "GBHackers",
+   "baslik": "KFC Japan Data Breach Could Impact 17.45 Million App Users",
+   "url": "https://gbhackers.com/kfc-japan-data-breach/",
+   "ozet": "KFC Japan is investigating a potential data breach involving up to 17.45 million app members after an unauthorized third party accessed a cloud analytics service operated by an external vendor. The figure represents the number of members whose information is under review, not a confirmed count of pe",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "KFC Japonya’daki Veri İhlali, 17,45 Milyon Uygulama Kullanıcısını Etkileyebilir",
+   "ozetTr": "KFC Japonya, yetkisiz bir üçüncü tarafın harici bir tedarikçi tarafından işletilen bir bulut analiz hizmetine erişmesinin ardından, 17,45 milyona varan uygulama üyesini ilgilendiren olası bir veri ihlalini araştırıyor. Bu rakam, bilgileri incelenmekte olan üye sayısını ifade etmekte olup, teyit edilmiş üye sayısını değil."
+  },
+  {
+   "id": "22a715496659",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T12:45:18+00:00",
+   "kaynak": "Cyber Security News",
+   "baslik": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
+   "url": "https://cybersecuritynews.com/kfc-japan-data-breach/",
+   "ozet": "Kentucky Fried Chicken Japan says customer details and prepaid KFC Card PINs may have been stolen after someone gained unauthorized access to a cloud analytics service run by an outside vendor. The company is reviewing information on up to 17.45 million KFC app members. That figure describes the sco",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "KFC Japonya’daki Veri İhlali, Muhtemelen Çalınan Müşteri Bilgilerini ve Ön Ödemeli Kart PIN’lerini Ortaya Çıkardı",
+   "ozetTr": "Kentucky Fried Chicken Japonya, bir dış tedarikçi tarafından işletilen bir bulut analiz hizmetine yetkisiz erişim sağlanmasının ardından müşteri bilgilerinin ve ön ödemeli KFC Kart PIN’lerinin çalınmış olabileceğini açıkladı. Şirket, 17,45 milyon KFC uygulaması üyesine ait bilgileri inceliyor. Bu rakam, etkilenen..."
+  },
   {
    "id": "ffab61f442dd",
    "tarih": "2026-12-24",
@@ -173,6 +205,38 @@
    "oncelikNedeni": "Önemli zafiyet veya resmî güvenlik duyurusu",
    "baslikTr": "Node.js’deki Kritik JSON.parse Güvenlik Açığı, Bilgisayar Korsanlarının Uzaktan Kod Çalıştırmasına Olanak Sağlıyor",
    "ozetTr": "Node.js Projesi, kimlik doğrulaması yapılmamış saldırganların uygulamaları çökertmesine veya sunucuda rastgele kod çalıştırmasına olanak tanıyabilecek, JSON.parse() işlevindeki kritik bir bellek bozulması güvenlik açığını gidermiştir. CVE-2026-143945 olarak takip edilen bu güvenlik açığı, 26.15.0 sürümüne kadar tüm Node.js 26 sürümlerini etkilemektedir. Node.js çalıştıran kuruluşlar "
+  },
+  {
+   "id": "69692e05c210",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T13:08:52+00:00",
+   "kaynak": "GBHackers",
+   "baslik": "Bank of India Suspends Online Banking and Fund Transfers After Suspected Cyberattack",
+   "url": "https://gbhackers.com/bank-of-india-cyberattack/",
+   "ozet": "Bank of India temporarily suspended several digital banking services on December 24 after detecting an attempted cybersecurity incident in the transaction flow of its Universal Application. The state-owned lender halted online fund transfers and blocked customers from adding new beneficiaries across",
+   "grup": "Genel",
+   "kategori": "Siber Saldırı",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Hindistan Bankası, Şüpheli Bir Siber Saldırı Sonrası İnternet Bankacılığı ve Para Transferlerini Askıya Aldı",
+   "ozetTr": "Hindistan Bankası, 24 Aralık’ta Universal Uygulamasının işlem akışında bir siber güvenlik saldırısı girişimi tespit ettikten sonra, bazı dijital bankacılık hizmetlerini geçici olarak askıya aldı. Devlet bankası, çevrimiçi para transferlerini durdurdu ve müşterilerin yeni lehdarlar eklemesini engelledi."
+  },
+  {
+   "id": "d40cf565d754",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T12:33:46+00:00",
+   "kaynak": "SecurityWeek",
+   "baslik": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "ozet": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
+   "grup": "Microsoft",
+   "kategori": "Zafiyet",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Diğer Haberler: RSA’nın Kuantum Araştırması, Polonyalı Enerji Şirketlerine Saldırı, Yama Uygulanmamış Windows SMB Güvenlik Açığı",
+   "ozetTr": "Gözden kaçmış olabilecek diğer dikkat çekici haberler: USPS siber olayı, Çin casusluk faaliyetlerinin hedefi The Intercept, MOTT.ADB botnetinin Android cihazları hedef alması. “Diğer Haberler: RSA Kuantum Araştırması, Polonyalı Enerji Şirketlerine Saldırı, Yama Uygulanmamış Windows SMB Güvenlik Açığı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
    "id": "ff7ad920f91d",
@@ -367,6 +431,21 @@
    "ozetTr": "22 Aralık’ta Xerox Holdings hisseleri, yatırımcıların yapay zeka destekli siber saldırılara yönelik endişelerin basılı belgelere olan talebi canlandırabileceği yönündeki beklentileriyle, 16 Aralık kapanış seviyesinin yaklaşık %136 üzerinde, kısa bir süreliğine 1,30 dolar civarında işlem gördü. Bu rakam, gün içi bir fiyatı yansıtmaktadır; kapanıştaki artış veya seansın en yüksek seviyesini değil. Hisse senedi"
   },
   {
+   "id": "4a3ad37d1c0f",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T15:21:32+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "ozet": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "grup": "Google",
+   "kategori": "Zararlı Yazılım",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Google, Debian, Ubuntu ve Kali Linux’u etkileyen bir yıllık Anacron arka kapısını tespit etti",
+   "ozetTr": "Google güvenlik araştırmacıları, bir yıl önce Debian’ın Anacron paketlerine yerleştirilmiş ve bir Linux sistemine sınırlı erişimi olan kötü niyetli kişilerin ayrıcalıklarını root seviyesine yükseltmelerine olanak tanıyabilecek bir arka kapı keşfettiler. [...]"
+  },
+  {
    "id": "cde9df20e81e",
    "tarih": "2026-12-25",
    "yayinZamani": "2026-12-25T10:15:10+00:00",
@@ -380,6 +459,36 @@
    "oncelik": 50,
    "baslikTr": "Wireshark'ın Dağıtım Özelliği, (25 Aralık Cuma)",
    "ozetTr": "Wireshark’ın yeni ve kullanışlı bir özelliği var: dağıtım istatistikleri.&#xd;"
+  },
+  {
+   "id": "ae09608f5ff7",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T10:01:01+00:00",
+   "kaynak": "The Hacker News",
+   "baslik": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "ozet": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its co",
+   "grup": "Google",
+   "kategori": "APT / Tehdit Aktörü",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Lazarus, Chrome ve Edge şifrelerini çözmeye yarayan araçlarla birlikte yeniden yazılmış BLINDINGCAN’ı dağıttı",
+   "ozetTr": "Siber güvenlik araştırmacıları, Kuzey Kore ile bağlantılı Lazarus Grubu (diğer adıyla Hidden Cobra) tarafından Kasım 2026’da Japonya’daki bir bilgisayarı hedef alarak kullanılan BLINDINGCAN adlı yeni nesil bir arka kapı tespit etti. “Bu arka kapı, önceki sürümlerin komut setini ve yanıt formatlarını koruyor, ancak kodunda…”"
+  },
+  {
+   "id": "97f72a19083b",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T09:15:38+00:00",
+   "kaynak": "The Hacker News",
+   "baslik": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "ozet": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get pa",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Bir araştırmacı, wolfSSL istemci sertifikalarında 3 güvenlik açığı tespit etti; bunların tümü yamalandı ve izlenecek herhangi bir CVE numarası bulunmuyor",
+   "ozetTr": "Bir istemcinin sertifikasını reddeden bir nginx sunucusu, aynı istemcinin bir sonraki isteğini kabul etti; çünkü başarısız olan ilk deneme, sunucunun güvendiği sertifika yetkililerini değiştirmişti. Güvenlik araştırmacısı Abhinav Agarwal tarafından bu hafta ortaya çıkarılan bu sonuç, onun bulduğu üç saldırı yönteminden biridir."
   },
   {
    "id": "7c882282404a",
@@ -412,21 +521,6 @@
    "ozetTr": "Eclipse Adoptium’a ait bir bot hesabı, projenin yaygın olarak kullanılan ücretsiz Java geliştirme kiti olan Eclipse Temurin 17’nin Linux sürümüne ait pazar yeri indirme bağlantısını dün dört dakikadan biraz fazla bir süre boyunca harici bir web barındırma hizmetine yönlendirdi. Değiştirilen liste, doğrulama için kullanılan yeni imzalar içeriyordu."
   },
   {
-   "id": "ed64ef5091a0",
-   "tarih": "2026-12-25",
-   "yayinZamani": "2026-12-25T05:46:28+00:00",
-   "kaynak": "The Hacker News",
-   "baslik": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "ozet": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher ",
-   "grup": "Google",
-   "kategori": "Zararlı Yazılım",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Google, Ubuntu ve Debian ile birlikte dağıtılan Anacron paketinde gizlenmiş bir Linux arka kapısını ortaya çıkardı",
-   "ozetTr": "Siber güvenlik araştırmacıları, Debian’ın anacron programına yerleştirilen ve kök ayrıcalıklarıyla önceden seçilmiş küçük bir yükü çalıştırabilen bir arka kapının ayrıntılarını açıkladı. İlk olarak Aralık 2025’te ortaya çıkan bu değişiklik, 2.3-46 ile 2.3-53 arasındaki sürümleri etkiliyor; Google güvenlik araştırmacısı "
-  },
-  {
    "id": "23402e9e919b",
    "tarih": "2026-12-24",
    "yayinZamani": "2026-12-24T16:28:53+00:00",
@@ -440,21 +534,6 @@
    "oncelik": 50,
    "baslikTr": "Onaylanmamış AI ajanlarını ve araçlarını bulmak için en iyi 6 Shadow AI algılama aracı",
    "ozetTr": "Bir geliştirici, iş amaçlı bir dizüstü bilgisayara bir kodlama aracısını yükler, onu yerel bir MCP sunucusuna bağlar ve…"
-  },
-  {
-   "id": "c56c5ab286a0",
-   "tarih": "2026-12-24",
-   "yayinZamani": "2026-12-24T16:02:30+00:00",
-   "kaynak": "The Hacker News",
-   "baslik": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "ozet": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received conf",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "PaperCut, İnternet’e açık NG/MF sunucularındaki yamalanmamış birçok güvenlik açığının aktif olarak istismar edildiği konusunda uyarıda bulunuyor",
-   "ozetTr": "PaperCut, siber suçluların, yapay zeka (AI) tarafından oluşturulan ve çok aşamalı saldırılar olarak tanımladığı yöntemler aracılığıyla, NG/MF baskı yönetimi yazılımının internete açık örneklerinde bulunan çok sayıda sıfırıncı gün güvenlik açığını aktif olarak istismar ettikleri konusunda uyarıda bulundu. Yazılım şirketi, bu konuda bildirimler aldığını belirtti."
   },
   {
    "id": "fa02de0bf3ed",
@@ -562,21 +641,6 @@
    "ozetTr": "Microsoft, müşterilerini, saldırganların geçerli kimlik bilgileri olmadan paylaşılan dosyaları okuyabilmelerine, değiştirebilmelerine veya silebilmelerine yol açabilecek, Server Message Block (SMB) ağ dosya paylaşım protokolündeki yamalanmamış bir güvenlik açığı konusunda uyardı. [...]"
   },
   {
-   "id": "880d98c082a8",
-   "tarih": "2026-12-24",
-   "yayinZamani": "2026-12-24T09:49:51+00:00",
-   "kaynak": "BleepingComputer",
-   "baslik": "MongoDB warns of critical flaw enabling admin password resets",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "ozet": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "MongoDB, yönetici şifresinin sıfırlanmasına olanak tanıyan kritik bir güvenlik açığı konusunda uyarıda bulunuyor",
-   "ozetTr": "MongoDB, saldırganların Global Owner hesabının şifresini sıfırlamasına ve tam yönetici ayrıcalıklarına sahip olmasına yol açabilecek kritik bir Ops Manager güvenlik açığı konusunda uyarıda bulundu. [...]"
-  },
-  {
    "id": "96e5a290c4bb",
    "tarih": "2026-12-24",
    "yayinZamani": "2026-12-24T08:59:53+00:00",
@@ -590,21 +654,6 @@
    "oncelik": 50,
    "baslikTr": "Palo Alto Networks, 500 milyon dolarlık bir anlaşma kapsamında Terra Security’yi satın alacak",
    "ozetTr": "Bu satın alma işlemi, Terra’nın yapay zeka destekli sızma testi ve kırmızı takım yeteneklerini Cortex platformuna kazandıracak. “Palo Alto Networks’ün Terra Security’yi 500 milyon dolarlık bir anlaşma ile satın alacağı bildirildi” başlıklı haber ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "ff47f520d740",
-   "tarih": "2026-12-24",
-   "yayinZamani": "2026-12-24T06:29:15+00:00",
-   "kaynak": "SecurityWeek",
-   "baslik": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "ozet": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek.",
-   "grup": "Genel",
-   "kategori": "Zafiyet",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Açık Kaynak Projeleri, Anthropic’in Yapay Zeka Tarayıcısı Tarafından Bildirilen 21.000 Sorunu Giderdi",
-   "ozetTr": "Açık kaynak bakım ekibi, Ekim ayından bu yana Anthropic’in OSS Scanner’ı tarafından gönderilen 85.000’den fazla raporun yaklaşık dörtte birini düzeltti. “Antropic’in AI Scanner’ı Tarafından Bildirilen 21.000 Sorunu Açık Kaynak Projeleri Düzeltdi” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
   },
   {
    "id": "efe381eb7233",
@@ -622,64 +671,64 @@
    "ozetTr": "Quest’in “The State of ITDR 2027” raporuna göre, kuruluşların %65’i için insan dışı kimlikler, kimlik altyapısının izlenmesi veya güvenliğinin sağlanması açısından en zor kısımdır; bu oran bir yıl önce %51 idi. Hizmet hesapları, kimlik yönetimini zorlaştırmaktadır. Hizmet hesapları, uygulama kimlikleri, API anahtarları ve"
   },
   {
-   "id": "7098527338f9",
-   "tarih": "2026-12-24",
-   "yayinZamani": "2026-12-24T21:31:22+00:00",
+   "id": "241caff50d1d",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T16:19:22+00:00",
    "kaynak": "Wccftech",
-   "baslik": "Save Up To $80 On Apple’s Most Affordable Portable Mac, The MacBook Neo, Now Starting From Just $629 And Comes With Up To A 512GB SSD",
-   "url": "https://wccftech.com/save-80-apple-macbook-neo-256gb-512gb-amazon-deal/",
-   "ozet": "Apple’s newest entry-level laptop rarely sees discounts so soon after launch, which makes Amazon’s latest price cut on the MacBook Neo an immediate standout for students, everyday users, and budget-conscious Mac buyers. The base 256GB model is currently slashed by 10 percent from its $699 list price",
-   "grup": "Apple",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Apple’ın en uygun fiyatlı taşınabilir Mac’i olan MacBook Neo’da 80 $’a kadar tasarruf edin; şimdi sadece 629 $’dan başlayan fiyatlarla ve 512 GB’a kadar SSD ile birlikte sunuluyor",
-   "ozetTr": "Apple’ın en yeni giriş seviyesi dizüstü bilgisayarı, piyasaya sürülmesinden bu kadar kısa bir süre sonra nadiren indirime girer; bu nedenle Amazon’un MacBook Neo’da yaptığı son fiyat indirimi, öğrenciler, günlük kullanıcılar ve bütçesine dikkat eden Mac alıcıları için hemen dikkat çeken bir fırsat haline geliyor. 256 GB’lık temel modelin fiyatı, şu anda 699 dolarlık liste fiyatından yüzde 10 oranında düşürülmüş durumda."
-  },
-  {
-   "id": "02540d50f72b",
-   "tarih": "2026-12-24",
-   "yayinZamani": "2026-12-24T21:09:06+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Developer Rebuilds Windows Shell in Rust, Slashing RAM Usage by 87% and Delivering Up to 185x Faster File Searches",
-   "url": "https://wccftech.com/developer-rebuilds-windows-shell-in-rust-slashing-ram-usage-by-87-and-delivering-up-to-185x-faster-file-searches/",
-   "ozet": "With Windows 11's increasingly bloated interface remaining a point of contention among PC enthusiasts, an independent developer has taken matters into their own hands with WinRust, an open-source project that rebuilds several core Windows interface components using the Rust programming language, pro",
-   "grup": "Microsoft",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Bir geliştirici, Windows kabuğunu Rust dilinde yeniden yazarak RAM kullanımını %87 oranında azalttı ve dosya aramalarını 185 kata kadar hızlandırdı",
-   "ozetTr": "Windows 11’in giderek daha da şişkin hale gelen arayüzü, bilgisayar meraklıları arasında tartışma konusu olmaya devam ederken, bağımsız bir geliştirici, Rust programlama dilini kullanarak Windows’un çeşitli temel arayüz bileşenlerini yeniden oluşturan açık kaynaklı bir proje olan WinRust ile bu konuyu kendi eline aldı, pro"
-  },
-  {
-   "id": "637f0d40eec5",
-   "tarih": "2026-12-24",
-   "yayinZamani": "2026-12-24T20:29:47+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Best Buy Customer Visited Retail Outlet To “Kill Time,” And Walked Out With An M4 Max Mac Studio Display Unit With 36GB Unified RAM For Just $750",
-   "url": "https://wccftech.com/best-buy-sells-2499-m4-max-mac-studio-display-unit-for-690/",
-   "ozet": "We’ve heard harrowing tales of Best Buy as a retail business where customers ended up losing pricey hardware such as a 4TB SSD, but it can also become a hub to score some of the best deals on the planet. On this occasion, one person who likely had no intention of buying anything from the retail gian",
+   "baslik": "Indie Dev Showcases Real-Time Neural Path Tracing at 60 FPS on an RTX 4070 Using Tiny Neural Networks",
+   "url": "https://wccftech.com/indie-dev-showcases-real-time-neural-path-tracing-at-60-fps-on-an-rtx-4070-using-tiny-neural-networks/",
+   "ozet": "As neural rendering continues to gain traction in the gaming industry, independent game developer FrostPunchGames has showcased an impressive new game engine called Neushade, built from scratch around tiny neural networks and capable of delivering real-time neural path tracing at a purported 60 FPS ",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "Best Buy müşterisi, “zaman geçirmek” için mağazayı ziyaret etti ve 36 GB birleşik RAM’e sahip bir M4 Max Mac Studio ekranını sadece 750 dolara satın alarak mağazadan ayrıldı",
-   "ozetTr": "Best Buy hakkında, müşterilerin 4 TB’lık SSD gibi pahalı donanımlarını kaybettiği perakende mağazasıyla ilgili yürek burkan hikâyeler duymuşuzdur; ancak bu mağaza, aynı zamanda dünyadaki en iyi fırsatlardan bazılarını yakalayabileceğiniz bir merkez haline de gelebilir. Bu sefer, perakende devinden muhtemelen hiçbir şey satın alma niyeti olmayan bir kişi..."
+   "baslikTr": "Bağımsız bir geliştirici, küçük sinir ağları kullanarak RTX 4070 üzerinde 60 FPS'de gerçek zamanlı sinir ağı yol izlemeyi sergiledi",
+   "ozetTr": "Oyun sektöründe sinir ağı tabanlı görüntü işleme teknolojisi giderek daha fazla ilgi görürken, bağımsız oyun geliştiricisi FrostPunchGames, küçük sinir ağları temel alınarak sıfırdan geliştirilen ve iddia edildiği üzere 60 FPS hızında gerçek zamanlı sinir ağı tabanlı yol izleme özelliği sunan etkileyici yeni bir oyun motoru olan Neushade’i tanıttı. "
   },
   {
-   "id": "6aacd972fcf2",
-   "tarih": "2026-12-24",
-   "yayinZamani": "2026-12-24T20:00:00+00:00",
+   "id": "835849c0d223",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T15:30:00+00:00",
    "kaynak": "Wccftech",
-   "baslik": "Wccftech’s Best Shooter Games of 2026 – Call of Duty Bounced Back and Nintendo Surprised Us, Even If It Was a Bittersweet Year Overall",
-   "url": "https://wccftech.com/wccftechs-best-shooter-games-of-2026-call-of-duty-bounced-back-and-nintendo-surprised-us-even-if-it-was-a-bittersweet-year-overall/",
-   "ozet": "2026 carried a lot of promise for fans of shooter games, but it's fair to say it hasn't completely delivered. Several of the games did worse than expected, either commercially, critically, or both. It also compares unfavorably with last year, in our opinion, as 2025 brought Battlefield 6, ARC Raider",
+   "baslik": "Wccftech’s Best Multiplayer Games of 2026 – Big Walk, Forza Horizon 6, and Call of Duty Lead a Surprisingly Varied Year Online",
+   "url": "https://wccftech.com/wccftech-best-multiplayer-games-of-2026/",
+   "ozet": "Last year was full of great new multiplayer games, from shooter hits like ARC Raiders and Battlefield 6 to FromSoftware's Soulslike experiment Elden Ring Nightreign, the indie hit Peak, and the local co-op title Split Fiction. We could argue all day about whether 2026 produced the same quality of re",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "Wccftech’in 2026 Yılı En İyi Nişan Oyunları – Call of Duty Geri Döndü ve Nintendo Bizi Şaşırttı; Genel Olarak Tatlı-acı Bir Yıl Olsa Bile",
-   "ozetTr": "2026 yılı, nişancı oyunları hayranları için büyük umutlar vaat ediyordu, ancak bu beklentileri tam olarak karşılayamadığını söylemek yanlış olmaz. Bazı oyunlar, ticari açıdan, eleştirmenler nezdinde ya da her iki açıdan da beklentilerin altında kaldı. Ayrıca, bize göre geçen yıla kıyasla da olumsuz bir tablo çiziyor; zira 2025’te Battlefield 6 ve ARC Raider gibi oyunlar piyasaya çıkmıştı."
+   "baslikTr": "Wccftech’in 2026’nın En İyi Çok Oyunculu Oyunları – Big Walk, Forza Horizon 6 ve Call of Duty, çevrimiçi oyun dünyasında şaşırtıcı derecede çeşitlilik gösteren bir yılın başını çekiyor",
+   "ozetTr": "Geçen yıl, ARC Raiders ve Battlefield 6 gibi popüler nişancı oyunlarından FromSoftware’in Soulslike tarzı denemesi Elden Ring Nightreign’e, bağımsız oyun hitlerinden Peak’e ve yerel kooperatif oyunu Split Fiction’a kadar pek çok harika yeni çok oyunculu oyunla doluydu. 2026’nın aynı kalitede oyunlar ortaya çıkardığı konusunda bütün gün tartışabiliriz..."
+  },
+  {
+   "id": "9dd6e704bed8",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T15:14:30+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "Dark Souls III’s Long-Awaited Path Tracing Mod Is Finally Available, Delivering Stunning Remake-Level Visuals",
+   "url": "https://wccftech.com/dark-souls-iiis-long-awaited-path-tracing-mod-is-finally-available-delivering-stunning-remake-level-visuals/",
+   "ozet": "Modder Ganaboy (rage_vitamins) has officially released the highly anticipated Dark Souls III Lighting Engine (DS3LE) path tracing mod, breathing new life into FromSoftware's critically acclaimed 2016 action RPG with a substantial overhaul of its rendering and lighting systems. The mod, which is now ",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "Dark Souls III’ün Uzun Zamandır Beklenen Yol İzleme Modu Nihayet Çıktı; Remake Düzeyinde Nefes Kesen Görüntüler Sunuyor",
+   "ozetTr": "Modder Ganaboy (rage_vitamins), merakla beklenen Dark Souls III Lighting Engine (DS3LE) yol izleme modunu resmi olarak yayınladı. Bu mod, FromSoftware’in eleştirmenlerce beğenilen 2016 yapımı aksiyon RPG’sine, görüntü işleme ve aydınlatma sistemlerinde yapılan kapsamlı bir revizyonla yeni bir soluk getiriyor. Artık mevcut olan bu mod, "
+  },
+  {
+   "id": "b06a7f5749a0",
+   "tarih": "2026-12-25",
+   "yayinZamani": "2026-12-25T15:10:51+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "GTA VI Mod Cuts VODKA PC Port Startup Time By A Staggering 68%, Getting Players Into Vice City In Just 13 Seconds Instead Of 40",
+   "url": "https://wccftech.com/gta-vi-mod-cuts-vodka-pc-port-startup-time-by-a-staggering-68/",
+   "ozet": "There has been significant progress around GTA VI, thanks to the modders' community, as the game can now boot up faster than ever. Faster Startup Mod Cuts GTA VI Startup Time by 68%, Bringing Back Memories of Famous GTA Online Loading-Time Fix Back From 2021 PC gamers who are already experimenting w",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "GTA VI modu, VODKA’nın PC sürümünün başlatma süresini %68 gibi şaşırtıcı bir oranda kısaltarak, oyuncuları 40 saniye yerine sadece 13 saniyede Vice City’ye ulaştırıyor",
+   "ozetTr": "Modcular topluluğu sayesinde GTA VI konusunda önemli ilerlemeler kaydedildi; oyun artık her zamankinden daha hızlı açılabiliyor. “Hızlı Başlatma Modu”, GTA VI’nın başlatma süresini %68 oranında kısaltarak, 2021’deki ünlü GTA Online yükleme süresi düzeltmesini yeniden hatırlatıyor. Şu anda denemeler yapan PC oyuncuları..."
   }
  ]
 }
