@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T10:11:36+00:00",
+ "guncelleme": "2026-12-27T16:15:48+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -78,6 +78,22 @@
   }
  ],
  "haberler": [
+  {
+   "id": "5b681e89c940",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T15:37:46+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "ozet": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "Rogers, internet ve TV müşterilerini etkileyen bir veri sızıntısı konusunda uyarıda bulundu",
+   "ozetTr": "Kanadalı telekomünikasyon devi Rogers Communications, saldırganların müşteri bilgilerini içeren bir iç sisteme erişim sağlamasının ardından müşterilerini bir veri ihlali konusunda uyarıyor. [...]"
+  },
   {
    "id": "9259aecf3ab8",
    "tarih": "2026-12-27",
@@ -352,79 +368,79 @@
    "ozetTr": "Apple, güvenilmeyen bir ağda bir saldırganın iPhone veya Mac’ten gelen veriyi ele geçirmesine yol açabilecek bir güvenlik açığını giderdi. CVE-2026-114015 numarasıyla takip edilen bu sorun, şifreli bir bağlantının doğru hedefe ulaşıp ulaşmadığını kontrol eden yazılımı etkiliyor. Apple, düzeltmeyi Aralık ayında yayınladı"
   },
   {
-   "id": "3ef6b60bec1f",
+   "id": "ce25751dc8a5",
    "tarih": "2026-12-27",
-   "yayinZamani": "2026-12-27T10:00:12+00:00",
+   "yayinZamani": "2026-12-27T13:00:00+00:00",
    "kaynak": "Wccftech",
-   "baslik": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps Pin Speeds & 20% Better Power Efficiency",
-   "url": "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/",
-   "ozet": "SK hynix has commenced mass production of its HBM4E memory with the first 8-Hi stacks offering 32 GB capacities. SK Hynix's Next-Gen HBM4E Standards Now Being Mass Produced With 8-Hi 32 GB Design First, 12-Hi 48 GB Variant Also Planned Today's surprise announcement comes from SK hynix who have initi",
+   "baslik": "Fallout 4 Was Decompiled Only Days Ago, and a Modder Already Has It Running 2X Faster and Looking Much Better with DX12, DLSS, Ray Tracing, HDR10",
+   "url": "https://wccftech.com/fallout-4-decompiled-dx12-dlss-ray-tracing-hdr10/",
+   "ozet": "It's been just a few days since Bethesda's 2015 game Fallout 4 was officially decompiled, opening the door to a ton of modding possibilities, and a Fallout 4 RT project has already emerged, aiming to greatly enhance both visual quality and performance. Modder theSchizz92 is injecting the native DX11",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "SK hynix’in HBM4E belleği, 32 GB kapasiteyi bir araya getiren 8-Hi tasarımı, 16 Gbps pin hızları ve %20 daha yüksek güç verimliliği ile erken bir aşamada seri üretime geçti",
-   "ozetTr": "SK hynix, 32 GB kapasite sunan ilk 8-Hi yığınlarla HBM4E belleklerinin seri üretimine başladı. SK Hynix’in Yeni Nesil HBM4E Standartları, İlk Olarak 8-Hi 32 GB Tasarımıyla Seri Üretime Geçti; 12-Hi 48 GB Varyantı da Planlanıyor Bugünkü sürpriz duyuru, girişimde bulunan SK hynix’ten geldi."
+   "baslikTr": "Fallout 4, sadece birkaç gün önce dekompile edildi ve bir mod geliştiricisi, oyunu DX12, DLSS, ışın izleme ve HDR10 ile 2 kat daha hızlı çalıştırmayı ve çok daha iyi görünmesini sağlamayı başardı.",
+   "ozetTr": "Bethesda’nın 2015 yapımı oyunu Fallout 4’ün resmi olarak dekompile edilmesinin üzerinden henüz birkaç gün geçti; bu durum, sayısız modlama imkânının önünü açtı ve hem görsel kaliteyi hem de performansı önemli ölçüde artırmayı hedefleyen bir Fallout 4 RT projesi şimdiden ortaya çıktı. Modder theSchizz92, yerel DX11’i oyuna entegre ediyor"
   },
   {
-   "id": "e3553264aebb",
+   "id": "c3832bee3e7d",
    "tarih": "2026-12-27",
-   "yayinZamani": "2026-12-27T09:21:34+00:00",
+   "yayinZamani": "2026-12-27T11:46:08+00:00",
    "kaynak": "Wccftech",
-   "baslik": "GeForce RTX 4050 Laptop Delivers Up To 15.45X Faster Local AI Document Queries With New zLLM Optimization",
-   "url": "https://wccftech.com/geforce-rtx-4050-laptop-delivers-up-to-15-45x-faster-local-ai-document-queries/",
-   "ozet": "A developer claims that his zLLM project can reduce local AI document-query latency by a whopping 15.45X when using an RTX 4050 laptop GPU. RTX 4050 Runs Cached Qwen Queries 15.45 Times Faster as an Open-Source Project Combines KV-Cache Storage, Context Reuse, and Llama.cpp GPU Acceleration A new op",
+   "baslik": "FLEXTAILGEAR MB200 Cordless Electric Air Duster Drops 33 Percent To $39.99 On Amazon, Packing A 110,000 RPM Motor And A 5,000mAh Battery",
+   "url": "https://wccftech.com/flextailgear-mb200-electric-air-duster-39-99-amazon/",
+   "ozet": "Disposable compressed air cans add up quickly to your financial total if you regularly clean out gaming PCs, mechanical keyboards, car interiors, and more, making a rechargeable electric duster a much smarter long-term investment. Right now, Amazon is offering a limited-time deal on the FLEXTAILGEAR",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "GeForce RTX 4050 Dizüstü Bilgisayar, Yeni zLLM Optimizasyonu Sayesinde Yerel AI Belge Sorgularında 15,45 Kat Daha Hızlı Performans Sunuyor",
-   "ozetTr": "Bir geliştirici, zLLM projesinin RTX 4050 dizüstü bilgisayar GPU’su kullanıldığında yerel AI belge sorgu gecikmesini tam 15,45 kat azaltabildiğini iddia ediyor. RTX 4050, KV-Cache depolama, bağlamın yeniden kullanımı ve Llama.cpp GPU hızlandırmasını bir araya getiren bir açık kaynak projesi sayesinde önbelleğe alınmış Qwen sorgularını 15,45 kat daha hızlı çalıştırıyor. Yeni bir op"
+   "baslikTr": "FLEXTAILGEAR MB200 Akülü Elektrikli Hava Püskürtücü, Amazon’da %33 İndirimle 39,99 Dolara Düşti; 110.000 RPM’lik Bir Motor ve 5.000 mAh’lik Bir Pil İçeriyor",
+   "ozetTr": "Oyun bilgisayarlarını, mekanik klavyeleri, araba iç mekanlarını ve daha fazlasını düzenli olarak temizliyorsanız, tek kullanımlık basınçlı hava spreylerinin maliyeti hızla artar; bu nedenle şarj edilebilir elektrikli toz süpürgesi, uzun vadede çok daha akıllıca bir yatırımdır. Şu anda Amazon, FLEXTAILGEAR ürünü için sınırlı süreli bir kampanya sunuyor."
   },
   {
-   "id": "2795a0c732c4",
+   "id": "26a21bd6cafb",
    "tarih": "2026-12-27",
-   "yayinZamani": "2026-12-27T07:31:50+00:00",
+   "yayinZamani": "2026-12-27T11:00:00+00:00",
    "kaynak": "Wccftech",
-   "baslik": "Alienware Gaming Laptop Replacement Arrived With A Bent Rear Corner And Split Chassis, Despite Customer Having “Dell’s Highest-Tier Premium Warranty”",
-   "url": "https://wccftech.com/alienware-gaming-laptop-replacement-arrived-bent-chassis/",
-   "ozet": "Dell’s Alienware gaming laptops aren’t the competitively priced machines we were used to seeing from the competition, that is, until the DRAM crisis&#160;kicked in and ruined the consumer market. This means that if customers are paying for a premium, they can rest easy, with no care in the world, bu",
+   "baslik": "Blacklyte Kraken Pro Review – The Seat Felt Like Sitting on a Wall at First, but After a Week It Won Me Over",
+   "url": "https://wccftech.com/review/blacklyte-kraken-pro-review-a-kraken-good-seat/",
+   "ozet": "Having previously reviewed a chair costing more than some people's first cars, it seems right that my next review would look at something a bit cheaper. Of course, that is still relative when we’re talking about hundreds of pounds for somewhere to park your arse. Also, unlike the LiberNovo Omni Pro,",
    "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "Müşterinin “Dell’in en üst düzey premium garantisi”ne sahip olmasına rağmen, Alienware oyun dizüstü bilgisayarının değiştirilen ürünü arka köşesi bükülmüş ve kasası çatlamış halde geldi.",
-   "ozetTr": "Dell’in Alienware oyun dizüstü bilgisayarları, rakip firmalardan alıştığımız gibi rekabetçi fiyatlı cihazlar değildi; tabii DRAM krizi patlak verip tüketici pazarını altüst edene kadar. Bu da, müşteriler daha yüksek bir fiyat ödüyorlarsa, hiçbir şeyden endişe duymadan rahatça uyuyabilecekleri anlamına geliyor, ancak"
+   "baslikTr": "Blacklyte Kraken Pro İncelemesi – Koltuk ilk başta sanki bir duvara oturuyormuşum gibi geldi, ama bir hafta sonra beni kendine hayran bıraktı",
+   "ozetTr": "Daha önce bazı insanların ilk arabalarından bile daha pahalı bir sandalyeyi incelemiş olduğum için, bir sonraki incelememde biraz daha ucuz bir ürünü ele almam yerinde görünüyor. Elbette, kıçınızı oturtacak bir yer için yüzlerce sterlinden bahsettiğimizde bu yine de göreceli bir kavram. Ayrıca, LiberNovo Omni Pro’nun aksine,"
   },
   {
-   "id": "f294f1bdcce3",
-   "tarih": "2026-12-26",
-   "yayinZamani": "2026-12-26T21:45:40+00:00",
+   "id": "08cabe9f5273",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T10:30:00+00:00",
    "kaynak": "Wccftech",
-   "baslik": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
-   "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
-   "ozet": "Six years after its debut, NVIDIA's GeForce RTX 3090 continues to prove remarkably capable of running sophisticated local AI models. Developer Alexey Fateev has now managed to push Alibaba's Qwen4-35B-A3B to over 300 tokens per second on a single RTX 3090 using his assembly-based inference engine, w",
-   "grup": "Microsoft",
+   "baslik": "Naughty Dog’s Intergalactic: The Heretic Prophet Reportedly Targets Fall 2027, the Studio’s First Game Since The Last of Us Part II in 2020",
+   "url": "https://wccftech.com/naughty-dog-intergalactic-the-heretic-prophet-fall-2027/",
+   "ozet": "Developer Naughty Dog and publisher Sony Interactive Entertainment are reportedly targeting Fall 2027 for the launch window of Intergalactic: The Heretic Prophet. The news comes from Bonus XP, which is a brand new website. However, it was created by the former MP1st insider news and leaks team, whic",
+   "grup": "Genel",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "NVIDIA’nın RTX 3090 kartı, Windows, Linux veya CUDA olmadan Alibaba’nın Qwen4 35B yapay zeka modelini saniyede 300’ün üzerinde token hızında çalıştırıyor; bu, llama.cpp’den 2,6 kat daha hızlı.",
-   "ozetTr": "Piyasaya sürülmesinden altı yıl sonra, NVIDIA’nın GeForce RTX 3090 kartı, karmaşık yerel yapay zeka modellerini çalıştırma konusunda olağanüstü bir performans sergilemeye devam ediyor. Geliştirici Alexey Fateev, assembly tabanlı çıkarım motorunu kullanarak tek bir RTX 3090 üzerinde Alibaba'nın Qwen4-35B-A3B modelini saniyede 300 tokenin üzerine çıkarmayı başardı, w"
+   "baslikTr": "Naughty Dog’un “Intergalactic: The Heretic Prophet” oyununun 2027 sonbaharında çıkması planlandığı bildirildi; bu, stüdyonun 2020’deki “The Last of Us Part II”den bu yana geliştirdiği ilk oyun olacak.",
+   "ozetTr": "Geliştirici Naughty Dog ve yayıncı Sony Interactive Entertainment’ın, “Intergalactic: The Heretic Prophet” oyununun piyasaya sürülmesi için 2027 sonbaharını hedeflediği bildiriliyor. Bu haber, yepyeni bir web sitesi olan Bonus XP’den geliyor. Ancak site, eski MP1st içeriden haber ve sızıntı ekibi tarafından kuruldu; bu ekip,"
   },
   {
-   "id": "d51e2ab84ef4",
-   "tarih": "2026-12-26",
-   "yayinZamani": "2026-12-26T21:12:09+00:00",
+   "id": "ad11f018ea0d",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T10:20:02+00:00",
    "kaynak": "Wccftech",
-   "baslik": "AI-Written Windows 11 RGB App Refused To Power Off The Lights, Proving That Vibe-Coding Still Needs A Ton Of Human Intervention And Debugging To Take Off",
-   "url": "https://wccftech.com/ai-written-windows-11-rgb-app-vibe-coding-bugs/",
-   "ozet": "AI might have blurred the lines between developers and those aspiring to create some form of software, but the latest incident proves that vibe-coding needs several years to mature. An individual recently shared “Orlum,” a free and open-source (GPL-3.0) Windows 11 application designed to unify PC li",
-   "grup": "Microsoft",
+   "baslik": "Samsung Display’s Jeremy Yun Says Samsung Is “Firmly Establishing QD-OLED As The New Standard For Premium Monitors” As 1,100Hz And 5K Panels Head To CES 2027",
+   "url": "https://wccftech.com/samsung-displays-premium-monitors-1100hz-5k-panels-head-to-ces-2027/",
+   "ozet": "Samsung Display is rolling out a fleet of next-gen QD-OLED monitors at CES 2027, featuring refresh rates of up to 1100Hz. Next-Gen QD-OLED Monitors Cross 1000Hz Refresh Rate Barrier, As Samsung Brings Many 27\" &#38; 32\" Flavors To CES 2027 QD-OLED designs are getting better and more accessible as ne",
+   "grup": "Samsung",
    "kategori": "Genel",
    "akis": "dijital",
    "oncelik": 0,
-   "baslikTr": "AI tarafından yazılan Windows 11 RGB uygulaması ışıkları kapatmayı reddetti; bu da, “vibe-coding”in yaygınlaşabilmesi için hâlâ çok fazla insan müdahalesine ve hata ayıklamaya ihtiyaç duyduğunu kanıtladı",
-   "ozetTr": "Yapay zeka, yazılım geliştiriciler ile bir tür yazılım yaratmayı hedefleyenler arasındaki sınırları bulanıklaştırmış olabilir; ancak son olay, “vibe-coding”in olgunlaşması için birkaç yıla ihtiyaç duyduğunu kanıtlıyor. Kısa bir süre önce bir kişi, PC’leri birleştirmek üzere tasarlanmış ücretsiz ve açık kaynaklı (GPL-3.0) bir Windows 11 uygulaması olan “Orlum”u paylaştı."
+   "baslikTr": "Samsung Display’den Jeremy Yun, 1.100 Hz ve 5K panellerin CES 2027’ye sunulmasıyla birlikte Samsung’un “QD-OLED’i premium monitörler için yeni standart olarak sağlam bir şekilde yerleştiriyor” olduğunu söyledi",
+   "ozetTr": "Samsung Display, CES 2027’de 1100 Hz’e varan yenileme hızlarına sahip bir dizi yeni nesil QD-OLED monitörünü piyasaya sürüyor. Yeni Nesil QD-OLED Monitörler 1000 Hz Yenileme Hızı Sınırını Aşıyor; Samsung, CES 2027’ye Çok Sayıda 27 inç ve 32 inç Modeli Getiriyor. QD-OLED tasarımları giderek daha iyi ve daha erişilebilir hale geliyor."
   }
  ]
 }
