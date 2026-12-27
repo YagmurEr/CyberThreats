@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T00:52:37+00:00",
+ "guncelleme": "2026-12-27T10:11:36+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -79,6 +79,22 @@
  ],
  "haberler": [
   {
+   "id": "9259aecf3ab8",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T07:24:54+00:00",
+   "kaynak": "Cyber Security News",
+   "baslik": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
+   "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
+   "ozet": "New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform after suspicious activity was detected on December 24. Police Chief Information Officer Matt Winter to",
+   "grup": "Genel",
+   "kategori": "Siber Saldırı",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Hackerlar, Noel Arifesindeki Siber Saldırıda Yeni Zelanda Polis Sisteminden Veri Çaldı",
+   "ozetTr": "Yeni Zelanda Polisi, siber saldırganların Noel Arifesi’nde bir tedarikçi tarafından sağlanan sistemden bilgi çaldığına inanıyor. 24 Aralık’ta şüpheli faaliyetler tespit edildikten sonra, tedarikçi ve polisin Siber Güvenlik Merkezi etkilenen platformu devre dışı bıraktı. Polis Bilgi Teknolojileri Direktörü Matt Winter’a göre"
+  },
+  {
    "id": "ada30f1d438a",
    "tarih": "2026-12-26",
    "yayinZamani": "2026-12-26T16:49:38+00:00",
@@ -109,6 +125,66 @@
    "oncelikNedeni": "Bildirilen siber tehdit veya olay",
    "baslikTr": "MOTT.ADB botneti, 83 ülkedeki Android telefonları ve TV kutularını hedef alıyor",
    "ozetTr": "CloudSEK, açıkta kalan ADB hizmetleri aracılığıyla Android telefonları ve TV kutularını hedef alan MOTT.ADB botnetini tespit etti; bu botnetin 83 ülkede 2.720 kurban IP adresi bulunuyor."
+  },
+  {
+   "id": "4e6c566bfdcc",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T09:37:43+00:00",
+   "kaynak": "SANS Internet Storm Center",
+   "baslik": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "url": "https://isc.sans.edu/diary/rss/33656",
+   "ozet": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Wireshark 5.0.1 Yayınlandı (27 Aralık Pazar)",
+   "ozetTr": "Wireshark 5.0.1 sürümü, 17 güvenlik açığını ve 8 hatayı gidermektedir.&#xd;"
+  },
+  {
+   "id": "a70cc20554a8",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T08:30:53+00:00",
+   "kaynak": "Hackread",
+   "baslik": "Cryptography Consulting Releases Guide to Help Organizations Migrate to Post-Quantum Cryptography",
+   "url": "https://hackread.com/cryptography-consulting-releases-guide-to-help-organizations-migrate-to-post-quantum-cryptography/",
+   "ozet": "New York, United States, 27th December 2026, CyberNewswire",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Cryptography Consulting, Kuruluşların Kuantum Sonrası Şifrelemeye Geçişine Yardımcı Olacak Bir Kılavuz Yayınladı",
+   "ozetTr": "New York, Amerika Birleşik Devletleri, 27 Aralık 2026, CyberNewswire"
+  },
+  {
+   "id": "c479592de27e",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T05:50:22+00:00",
+   "kaynak": "Cyber Security News",
+   "baslik": "Attackers Use Hugging Face AI Models to Target Cloud Servers and Sensitive Credentials",
+   "url": "https://cybersecuritynews.com/hugging-face-ai-models-attacks/",
+   "ozet": "Security researchers found more than 40 Hugging Face repositories set up to test whether cloud servers that import AI models could run malicious code, reach private services, or expose credentials. In a Dec. 23, 2026 report, JFrog researcher Ofri Ouzan said several clues pointed to fal.ai as the lik",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Saldırganlar, Hugging Face yapay zeka modellerini kullanarak bulut sunucularını ve hassas kimlik bilgilerini hedef alıyor",
+   "ozetTr": "Güvenlik araştırmacıları, yapay zeka modellerini içe aktaran bulut sunucularının kötü amaçlı kod çalıştırıp çalıştıramayacağını, özel hizmetlere erişip erişemeyeceğini veya kimlik bilgilerini ifşa edip edemeyeceğini test etmek amacıyla oluşturulmuş 40’tan fazla Hugging Face deposu tespit etti. 23 Aralık 2026 tarihli bir raporda, JFrog araştırmacısı Ofri Ouzan, birçok ipucunun fal.ai’yi olası suçlu olarak işaret ettiğini belirtti."
+  },
+  {
+   "id": "f53f722b77b9",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T02:25:06+00:00",
+   "kaynak": "Cyber Security News",
+   "baslik": "Kali Linux 2026.4 Released With 5 New Hacking Tools and Major Security Updates",
+   "url": "https://cybersecuritynews.com/kali-linux-2026-4-release/",
+   "ozet": "The Kali Linux team released Kali Linux 2026.4 on December 24, 2026, with five additions to its software repositories, 148 package updates, and a move to GNOME 51. The official release announcement also confirms that the main Kali kernel moved from Linux 7.1.5 to 7.2.15. Raspberry Pi images received",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Kali Linux 2026.4, 5 Yeni Hacking Aracı ve Önemli Güvenlik Güncellemeleriyle Yayınlandı",
+   "ozetTr": "Kali Linux ekibi, 24 Aralık 2026 tarihinde Kali Linux 2026.4 sürümünü yayınladı; bu sürümde yazılım depolarına beş yeni paket eklendi, 148 paket güncellendi ve GNOME 51’e geçiş yapıldı. Resmi sürüm duyurusunda, Kali'nin ana çekirdeğinin Linux 7.1.5'ten 7.2.15'e geçirildiği de teyit edildi. Raspberry Pi görüntüleri de eklendi."
   },
   {
    "id": "17a9de14ad22",
@@ -276,6 +352,51 @@
    "ozetTr": "Apple, güvenilmeyen bir ağda bir saldırganın iPhone veya Mac’ten gelen veriyi ele geçirmesine yol açabilecek bir güvenlik açığını giderdi. CVE-2026-114015 numarasıyla takip edilen bu sorun, şifreli bir bağlantının doğru hedefe ulaşıp ulaşmadığını kontrol eden yazılımı etkiliyor. Apple, düzeltmeyi Aralık ayında yayınladı"
   },
   {
+   "id": "3ef6b60bec1f",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T10:00:12+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "SK hynix’s HBM4E Memory Enters Mass Production Early With 8-Hi Design That Stacks 32 GB Capacity, 16 Gbps Pin Speeds & 20% Better Power Efficiency",
+   "url": "https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/",
+   "ozet": "SK hynix has commenced mass production of its HBM4E memory with the first 8-Hi stacks offering 32 GB capacities. SK Hynix's Next-Gen HBM4E Standards Now Being Mass Produced With 8-Hi 32 GB Design First, 12-Hi 48 GB Variant Also Planned Today's surprise announcement comes from SK hynix who have initi",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "SK hynix’in HBM4E belleği, 32 GB kapasiteyi bir araya getiren 8-Hi tasarımı, 16 Gbps pin hızları ve %20 daha yüksek güç verimliliği ile erken bir aşamada seri üretime geçti",
+   "ozetTr": "SK hynix, 32 GB kapasite sunan ilk 8-Hi yığınlarla HBM4E belleklerinin seri üretimine başladı. SK Hynix’in Yeni Nesil HBM4E Standartları, İlk Olarak 8-Hi 32 GB Tasarımıyla Seri Üretime Geçti; 12-Hi 48 GB Varyantı da Planlanıyor Bugünkü sürpriz duyuru, girişimde bulunan SK hynix’ten geldi."
+  },
+  {
+   "id": "e3553264aebb",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T09:21:34+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "GeForce RTX 4050 Laptop Delivers Up To 15.45X Faster Local AI Document Queries With New zLLM Optimization",
+   "url": "https://wccftech.com/geforce-rtx-4050-laptop-delivers-up-to-15-45x-faster-local-ai-document-queries/",
+   "ozet": "A developer claims that his zLLM project can reduce local AI document-query latency by a whopping 15.45X when using an RTX 4050 laptop GPU. RTX 4050 Runs Cached Qwen Queries 15.45 Times Faster as an Open-Source Project Combines KV-Cache Storage, Context Reuse, and Llama.cpp GPU Acceleration A new op",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "GeForce RTX 4050 Dizüstü Bilgisayar, Yeni zLLM Optimizasyonu Sayesinde Yerel AI Belge Sorgularında 15,45 Kat Daha Hızlı Performans Sunuyor",
+   "ozetTr": "Bir geliştirici, zLLM projesinin RTX 4050 dizüstü bilgisayar GPU’su kullanıldığında yerel AI belge sorgu gecikmesini tam 15,45 kat azaltabildiğini iddia ediyor. RTX 4050, KV-Cache depolama, bağlamın yeniden kullanımı ve Llama.cpp GPU hızlandırmasını bir araya getiren bir açık kaynak projesi sayesinde önbelleğe alınmış Qwen sorgularını 15,45 kat daha hızlı çalıştırıyor. Yeni bir op"
+  },
+  {
+   "id": "2795a0c732c4",
+   "tarih": "2026-12-27",
+   "yayinZamani": "2026-12-27T07:31:50+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "Alienware Gaming Laptop Replacement Arrived With A Bent Rear Corner And Split Chassis, Despite Customer Having “Dell’s Highest-Tier Premium Warranty”",
+   "url": "https://wccftech.com/alienware-gaming-laptop-replacement-arrived-bent-chassis/",
+   "ozet": "Dell’s Alienware gaming laptops aren’t the competitively priced machines we were used to seeing from the competition, that is, until the DRAM crisis&#160;kicked in and ruined the consumer market. This means that if customers are paying for a premium, they can rest easy, with no care in the world, bu",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "Müşterinin “Dell’in en üst düzey premium garantisi”ne sahip olmasına rağmen, Alienware oyun dizüstü bilgisayarının değiştirilen ürünü arka köşesi bükülmüş ve kasası çatlamış halde geldi.",
+   "ozetTr": "Dell’in Alienware oyun dizüstü bilgisayarları, rakip firmalardan alıştığımız gibi rekabetçi fiyatlı cihazlar değildi; tabii DRAM krizi patlak verip tüketici pazarını altüst edene kadar. Bu da, müşteriler daha yüksek bir fiyat ödüyorlarsa, hiçbir şeyden endişe duymadan rahatça uyuyabilecekleri anlamına geliyor, ancak"
+  },
+  {
    "id": "f294f1bdcce3",
    "tarih": "2026-12-26",
    "yayinZamani": "2026-12-26T21:45:40+00:00",
@@ -304,51 +425,6 @@
    "oncelik": 0,
    "baslikTr": "AI tarafından yazılan Windows 11 RGB uygulaması ışıkları kapatmayı reddetti; bu da, “vibe-coding”in yaygınlaşabilmesi için hâlâ çok fazla insan müdahalesine ve hata ayıklamaya ihtiyaç duyduğunu kanıtladı",
    "ozetTr": "Yapay zeka, yazılım geliştiriciler ile bir tür yazılım yaratmayı hedefleyenler arasındaki sınırları bulanıklaştırmış olabilir; ancak son olay, “vibe-coding”in olgunlaşması için birkaç yıla ihtiyaç duyduğunu kanıtlıyor. Kısa bir süre önce bir kişi, PC’leri birleştirmek üzere tasarlanmış ücretsiz ve açık kaynaklı (GPL-3.0) bir Windows 11 uygulaması olan “Orlum”u paylaştı."
-  },
-  {
-   "id": "e29b195ebd51",
-   "tarih": "2026-12-26",
-   "yayinZamani": "2026-12-26T20:54:54+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Sony’s Flagship WH-1000XM6 Noise Cancelling Headphones Drop Even Lower To $338 On Amazon, Save $122 And Gain Superior Audio Quality Paired With A 30-Hour Battery",
-   "url": "https://wccftech.com/sony-wh-1000xm6-338-amazon-deal-122-off/",
-   "ozet": "It’s the first time in a long time that Sony’s WH-1000XM6 has been discounted by more than a quarter of its original MSRP, making it an easy pick for audiophiles and frequent travelers. Listed on Amazon, the Black and Silver finishes are currently 27 percent more affordable and can be yours for $338",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Sony’nin amiral gemisi WH-1000XM6 gürültü önleyici kulaklıkların fiyatı Amazon’da 338 dolara kadar düştü; 122 dolar tasarruf edin ve 30 saatlik pil ömrüyle birleşen üstün ses kalitesinin keyfini çıkarın",
-   "ozetTr": "Sony’nin WH-1000XM6 modeli, uzun zamandır ilk kez orijinal tavsiye edilen perakende fiyatının dörtte birinden fazlası kadar indirimli olarak satışa sunuldu; bu da onu ses tutkunları ve sık seyahat edenler için cazip bir seçenek haline getiriyor. Amazon’da satışa sunulan Siyah ve Gümüş renk seçenekleri şu anda yüzde 27 daha uygun fiyatlı ve 338 dolara sizin olabilir."
-  },
-  {
-   "id": "01870966603d",
-   "tarih": "2026-12-26",
-   "yayinZamani": "2026-12-26T19:55:21+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "XMG NEO 16 (M26) Laptop Review: Enthusiast Mobile Platform With Fully Tunable Ultra 9 290HX Plus CPU, RTX 5080 GPU, & Liquid-Cooled “Oasis” Goodness",
-   "url": "https://wccftech.com/review/xmg-neo-16-m26-laptop-review/",
-   "ozet": "This year, Intel introduced its upgraded Arrow Lake-HX Plus lineup, featuring the flagship 290HX Plus CPU. This chip is a premium offering that builds upon the existing lineups, &#38; manufacturers have built some insane new laptops centered around this chip. Intel makes things simple by using the \"",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "XMG NEO 16 (M26) Dizüstü Bilgisayar İncelemesi: Tamamen Ayarlanabilir Ultra 9 290HX Plus İşlemci, RTX 5080 Grafik Kartı ve Sıvı Soğutmalı “Oasis” Özellikleriyle Donatılmış, Tutkunlara Yönelik Mobil Platform",
-   "ozetTr": "Bu yıl Intel, amiral gemisi niteliğindeki 290HX Plus işlemciyi içeren, güncellenmiş Arrow Lake-HX Plus serisini tanıttı. Bu yonga, mevcut serileri temel alan üst düzey bir üründür; üreticiler bu yongayı merkezine alan bazı olağanüstü yeni dizüstü bilgisayarlar geliştirdiler. Intel, \""
-  },
-  {
-   "id": "b6f7786c5cd2",
-   "tarih": "2026-12-26",
-   "yayinZamani": "2026-12-26T18:05:54+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "NPUs Prove To Be Crucial Additions When Paired With Snapdragon SoCs And Running Local AI Models; CPU Usage Reduced From 100% To 21% While Maintaining Token Speeds",
-   "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai/",
-   "ozet": "A CPU and GPU will always be the preferred components when it comes to token-generation speeds, but we shouldn’t discount the leaps that Neural Processing Units (NPUs) have brought to the table, especially when it comes to tackling local LLM workloads. To demonstrate the advantage of SoCs with NPUs,",
-   "grup": "Qualcomm",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "NPU’lar, Snapdragon SoC’lerle birlikte kullanıldığında ve yerel yapay zeka modelleri çalıştırıldığında hayati öneme sahip ek bileşenler olduklarını kanıtladı; token hızları korunurken CPU kullanımı %100’den %21’e düştü",
-   "ozetTr": "Token oluşturma hızları söz konusu olduğunda CPU ve GPU her zaman tercih edilen bileşenler olacaktır; ancak, özellikle yerel LLM iş yüklerinin üstesinden gelme konusunda Nöral İşlem Birimlerinin (NPU) sağladığı büyük ilerlemeleri de göz ardı etmemeliyiz. NPU’lara sahip SoC’lerin avantajını göstermek için,"
   }
  ]
 }
