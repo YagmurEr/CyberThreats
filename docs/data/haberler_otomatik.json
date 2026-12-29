@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T20:04:38+00:00",
+ "guncelleme": "2026-12-29T03:43:27+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -143,38 +143,6 @@
    "ozetTr": "Meksika’nın enerji sektörüne bağlı ortamları hedef alan ve CNIH ile SENER olarak adlandırılan sızma araçlarını barındıran, güvenliliği sağlanmamış bir sunucu. Bu materyalde, iç ağları haritalandırmaya, kimlik bilgilerini test etmeye, paylaşımları listelemeye ve Windows sunucularına erişim ile veritabanlarında komut yürütme işlemlerini hazırlamaya yönelik kodlar yer almaktadır. Dosyalar po"
   },
   {
-   "id": "7159ae83f9f0",
-   "tarih": "2026-12-27",
-   "yayinZamani": "2026-12-27T16:40:59+00:00",
-   "kaynak": "BleepingComputer",
-   "baslik": "Vodafone data breach exposes banking details of some UK customers",
-   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "ozet": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "akis": "siber",
-   "oncelik": 110,
-   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
-   "baslikTr": "Vodafone’daki veri sızıntısı, bazı Birleşik Krallık müşterilerinin banka bilgilerini açığa çıkardı",
-   "ozetTr": "Vodafone, Birleşik Krallık’taki 25.000’den az müşteriyi etkileyen ve kişisel bilgilerin, banka hesap bilgilerinin ve ödeme kartı bilgilerinin bir kısmının sızdırılmış olabileceği bir veri ihlalini doğruladı. [...]"
-  },
-  {
-   "id": "5b681e89c940",
-   "tarih": "2026-12-27",
-   "yayinZamani": "2026-12-27T15:37:46+00:00",
-   "kaynak": "BleepingComputer",
-   "baslik": "Rogers warns of data breach impacting internet and TV customers",
-   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "ozet": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-   "grup": "Genel",
-   "kategori": "Veri İhlali",
-   "akis": "siber",
-   "oncelik": 110,
-   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
-   "baslikTr": "Rogers, internet ve TV müşterilerini etkileyen bir veri sızıntısı konusunda uyarıda bulundu",
-   "ozetTr": "Kanadalı telekomünikasyon devi Rogers Communications, saldırganların müşteri bilgilerini içeren bir iç sisteme erişim sağlamasının ardından müşterilerini bir veri ihlali konusunda uyarıyor. [...]"
-  },
-  {
    "id": "769f87ec4ab5",
    "tarih": "2026-12-28",
    "yayinZamani": "2026-12-28T19:59:35+00:00",
@@ -207,20 +175,36 @@
    "ozetTr": "Halo2Shell adlı bir sıfırıncı gün güvenlik açığı, bir saldırganın kullanıcı adı veya şifre olmadan güvenlik açığı bulunan bir HaloPSA sunucusunun kontrolünü ele geçirmesine olanak tanıyabilir. Güvenlik araştırmacısı Sean Bales, Windows SYSTEM ayrıcalıklarıyla uzaktan kod yürütme işlemini gösterdikten sonra, 27 Aralık 2026 tarihinde çalışan bir kavram kanıtı yayınladı. Halo Se"
   },
   {
-   "id": "bf2248469173",
-   "tarih": "2026-12-27",
-   "yayinZamani": "2026-12-27T17:06:17+00:00",
+   "id": "bd78cd4c4166",
+   "tarih": "2026-12-29",
+   "yayinZamani": "2026-12-29T03:33:17+00:00",
    "kaynak": "Cyber Security News",
-   "baslik": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
-   "url": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/",
-   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added four vulnerabilities affecting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) Catalog on December 23, 2026. The CISA alert cites evidence that attackers have already used all four fla",
+   "baslik": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
+   "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/",
+   "ozet": "Orlando Health confirmed that a cyberattack involving ARTEX, which it described as an AI-enabled hacking tool, disrupted hospital IT systems and access to electronic patient records. The health system said it took select systems offline on the evening of December 20 as a precaution. All Orlando Heal",
    "grup": "Genel",
-   "kategori": "Zafiyet",
+   "kategori": "Siber Saldırı",
    "akis": "siber",
-   "oncelik": 105,
-   "oncelikNedeni": "Önemli zafiyet veya resmî güvenlik duyurusu",
-   "baslikTr": "CISA, Movable Type ve Quantum CatDV’de aktif olarak istismar edilen dört güvenlik açığına ilişkin uyarıda bulundu",
-   "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), 23 Aralık 2026 tarihinde Six Apart Movable Type ve Quantum CatDV Server’ı etkileyen dört güvenlik açığını “Bilinen Sömürülen Güvenlik Açıkları (KEV)” Kataloğuna ekledi. CISA uyarısında, saldırganların bu dört güvenlik açığını da zaten kullandıklarına dair kanıtlara atıfta bulunulmaktadır."
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Orlando Health, ARTEX AI siber saldırısının hastanenin bilgi teknolojisi sistemlerini ve hasta kayıtlarını aksattığını doğruladı",
+   "ozetTr": "Orlando Health, “yapay zeka destekli bir hackleme aracı” olarak tanımladığı ARTEX’in dahil olduğu bir siber saldırının, hastanenin BT sistemlerini ve elektronik hasta kayıtlarına erişimi aksattığını doğruladı. Sağlık sistemi, önlem olarak 20 Aralık akşamı belirli sistemleri çevrimdışı hale getirdiğini açıkladı. Tüm Orlando Heal"
+  },
+  {
+   "id": "4d67993bdc1e",
+   "tarih": "2026-12-28",
+   "yayinZamani": "2026-12-28T21:37:41+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Blackboard confirms security breach behind global LMS outage",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "ozet": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 100,
+   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
+   "baslikTr": "Blackboard, küresel LMS kesintisinin ardında bir güvenlik ihlali olduğunu doğruladı",
+   "ozetTr": "Blackboard, bazı müşteri ortamlarını etkileyen bir güvenlik ihlali sonrasında Öğrenme Yönetim Sistemi (LMS) hizmetini devre dışı bıraktığını doğruladı. [...]"
   },
   {
    "id": "010af41f32e5",
@@ -367,20 +351,49 @@
    "ozetTr": "Daha önce belgelenmemiş, Rust tabanlı bir uzaktan erişim ajanı, artık en son UAC-0184 kampanyasının nihai yükü haline gelmiştir. Bu ajan, araştırmacının Mart ile Haziran 2026 arasında incelediği her dalgayı sonlandıran Remcos aracının yerini almıştır. Her arşivde, belge kılığına girmiş kısayol dosyaları bulunmaktadır. Üç adet Ukrayna temalı tuzak"
   },
   {
-   "id": "9259aecf3ab8",
-   "tarih": "2026-12-27",
-   "yayinZamani": "2026-12-27T07:24:54+00:00",
-   "kaynak": "Cyber Security News",
-   "baslik": "Hackers Steal Data From New Zealand Police System in Christmas Eve Cyberattack",
-   "url": "https://cybersecuritynews.com/new-zealand-police-cyberattack/",
-   "ozet": "New Zealand Police believe hackers took information from a vendor-supplied system during a Christmas Eve cyberattack. The vendor and the police Cyber Security Center shut down the affected platform after suspicious activity was detected on December 24. Police Chief Information Officer Matt Winter to",
+   "id": "ef8ecf3107ab",
+   "tarih": "2026-12-29",
+   "yayinZamani": "2026-12-29T03:13:57+00:00",
+   "kaynak": "Schneier on Security",
+   "baslik": "Backdoor in Debian Linux",
+   "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+   "ozet": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but pre",
    "grup": "Genel",
-   "kategori": "Siber Saldırı",
+   "kategori": "Zararlı Yazılım",
    "akis": "siber",
-   "oncelik": 100,
-   "oncelikNedeni": "Bildirilen siber tehdit veya olay",
-   "baslikTr": "Hackerlar, Noel Arifesindeki Siber Saldırıda Yeni Zelanda Polis Sisteminden Veri Çaldı",
-   "ozetTr": "Yeni Zelanda Polisi, siber saldırganların Noel Arifesi’nde bir tedarikçi tarafından sağlanan sistemden bilgi çaldığına inanıyor. 24 Aralık’ta şüpheli faaliyetler tespit edildikten sonra, tedarikçi ve polisin Siber Güvenlik Merkezi etkilenen platformu devre dışı bıraktı. Polis Bilgi Teknolojileri Direktörü Matt Winter’a göre"
+   "oncelik": 50,
+   "baslikTr": "Debian Linux’taki arka kapı",
+   "ozetTr": "Google, Debian Linux’ta bir arka kapı keşfetti: Debian paketlerinin denetimi sırasında, 2.3-46 ile 2.3-53 arasındaki sürümleri etkileyen anacron programında bir arka kapı tespit ettik. Bu arka kapı, bir saldırganın belirli bir sha256 hash değeriyle eşleşen 4 KB’lık bir yükü root olarak çalıştırmasına olanak tanır. Söz konusu yükün içeriği bilinmemektedir, ancak ön"
+  },
+  {
+   "id": "02f577df0603",
+   "tarih": "2026-12-29",
+   "yayinZamani": "2026-12-29T03:01:25+00:00",
+   "kaynak": "The Hacker News",
+   "baslik": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "ozet": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the ",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "mailcow, bir sunucudaki tüm posta kutularını açığa çıkarabilecek SOGo güvenlik açığını hedef alan saldırılara karşı uyarıda bulunuyor",
+   "ozetTr": "Proje, saldırı bildirimleri aldıktan sonra dün yaptığı uyarıda, saldırganların açık kaynaklı posta sunucusu paketi mailcow’un varsayılan olarak etkinleştirdiği web posta ve takvim hizmeti SOGo’daki bir güvenlik açığını istismar ettiklerini belirtti. Bu güvenlik açığı, herhangi bir kişinin oturum açmadan SOGo kapsayıcısı içindeki dosyaları okumasına olanak tanıyor ve bildirildiğine göre, "
+  },
+  {
+   "id": "d98d15f21a0a",
+   "tarih": "2026-12-28",
+   "yayinZamani": "2026-12-28T22:51:08+00:00",
+   "kaynak": "BleepingComputer",
+   "baslik": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "ozet": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Japonya, My Number Portalı’ndaki güvenlik ihlali üzerine bazı çevrimiçi hizmetleri askıya aldı",
+   "ozetTr": "Japonya Dijital Ajansı, devlet uygulama sistemlerine yetkisiz erişimle sonuçlanan ve 300.000 kişinin verilerinin sızmış olabileceği bir siber güvenlik olayını açıkladı. [...]"
   },
   {
    "id": "7eaa7eb58abd",
@@ -458,21 +471,6 @@
    "ozetTr": "Siber güvenlik araştırmacıları, CryRaster olarak adlandırılan ve bir Windows uzaktan erişim truva atını (RAT) yaymak için görünüşte zararsız üç npm paketini kullanan sofistike bir kötü amaçlı yazılım kampanyasının ayrıntılarını açıkladı. SafeDep’e göre, bu kötü amaçlı yazılım kiti, tek bir paketin..."
   },
   {
-   "id": "ef7a1a5b4d10",
-   "tarih": "2026-12-28",
-   "yayinZamani": "2026-12-28T15:47:05+00:00",
-   "kaynak": "The Hacker News",
-   "baslik": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-   "ozet": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI P",
-   "grup": "Google",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Google, OpenAI ve Anthropic’in ardından şifrelemeyi kırmak için Gemini’nin kullanımını yasakladı",
-   "ozetTr": "Google, Pazar günü yaptığı açıklamada, Anthropic ve OpenAI’nin benzer adımlarının ardından, yaygın olarak kullanılan şifreleme sistemlerinin kırılmasında kullanılmalarını önlemek amacıyla en yeni Gemini yapay zeka (AI) modellerine güvenlik önlemleri eklemeye başladığını duyurdu. Bu amaçla şirket, Generative AI P"
-  },
-  {
    "id": "9f189192657b",
    "tarih": "2026-12-28",
    "yayinZamani": "2026-12-28T15:45:22+00:00",
@@ -533,6 +531,21 @@
    "ozetTr": "Passkey’ler, şifrelerin ve tek kullanımlık kodların yerine, kendi cihazınıza bağlı bir oturum açma yöntemini kullanır. İşte nasıl çalıştıkları ve bunları güvenli bir şekilde nasıl kuracağınız."
   },
   {
+   "id": "21c9f39503be",
+   "tarih": "2026-12-28",
+   "yayinZamani": "2026-12-28T14:30:00+00:00",
+   "kaynak": "Dark Reading",
+   "baslik": "A Tour of Hacktivism in the United States",
+   "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "ozet": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "siber",
+   "oncelik": 50,
+   "baslikTr": "Amerika Birleşik Devletleri’nde Hacktivizm Turu",
+   "ozetTr": "Dark Reading Confidential 24. Bölüm: Tehdit ortamı uzmanları, ABD’deki hacktivizm hakkında genel bir değerlendirme sunuyor; bu değerlendirmede hacktivizmin ne olduğu ve ne olmadığı ile bu konuyu kimin önemsemesi gerektiği de ele alınıyor."
+  },
+  {
    "id": "97aaab849b25",
    "tarih": "2026-12-28",
    "yayinZamani": "2026-12-28T14:00:00+00:00",
@@ -576,21 +589,6 @@
    "oncelik": 50,
    "baslikTr": "Cryptography Consulting, Kuruluşların Kuantum Sonrası Şifrelemeye Geçişine Yardımcı Olacak Bir Kılavuz Yayınladı",
    "ozetTr": "New York, Amerika Birleşik Devletleri, 27 Aralık 2026 – CyberNewswire Cryptography Consulting LLC, bugün kuruluşların kuantum sonrası kriptografiye geçişlerini planlamalarına yardımcı olmak amacıyla hazırlanan ücretsiz bir kaynak olan “Kuantum Sonrası Geçiş Kılavuzu”nu yayınladı. Kılavuz, salt okunur bir denetim uyarısı ve sanatla ilgili bir destek becerisi içermektedir."
-  },
-  {
-   "id": "ef8ecf3107ab",
-   "tarih": "2026-12-28",
-   "yayinZamani": "2026-12-28T12:04:38+00:00",
-   "kaynak": "Schneier on Security",
-   "baslik": "Backdoor in Debian Linux",
-   "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-   "ozet": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payload is unknown, but pre",
-   "grup": "Genel",
-   "kategori": "Zararlı Yazılım",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Debian Linux’taki arka kapı",
-   "ozetTr": "Google, Debian Linux’ta bir arka kapı keşfetti: Debian paketlerinin denetimi sırasında, 2.3-46 ile 2.3-53 arasındaki sürümleri etkileyen anacron programında bir arka kapı tespit ettik. Bu arka kapı, bir saldırganın belirli bir sha256 hash değeriyle eşleşen 4 KB’lık bir yükü root olarak çalıştırmasına olanak tanır. Söz konusu yükün içeriği bilinmemektedir, ancak ön"
   },
   {
    "id": "c15e472621d7",
@@ -686,19 +684,19 @@
    "ozetTr": "Şirketler, depolama maliyetlerinden tasarruf etmek için eski verileri siliyorlar ve birçoğu daha sonra bu verilere ihtiyaç duyduklarını fark ediyor. Depolama üreticisi Seagate, hangi verilerin saklanacağına ve hangilerinin silineceğine nasıl karar verdiklerini sorduğunda, dünyanın dört bir yanındaki teknoloji liderleri işte böyle yanıt verdi. Bazıları işlerini yeniden yapmak zorunda kaldı. Diğerleri ise bir"
   },
   {
-   "id": "4e6c566bfdcc",
-   "tarih": "2026-12-27",
-   "yayinZamani": "2026-12-27T09:37:43+00:00",
-   "kaynak": "SANS Internet Storm Center",
-   "baslik": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-   "url": "https://isc.sans.edu/diary/rss/33656",
-   "ozet": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.&#xd;",
+   "id": "4fb440a46771",
+   "tarih": "2026-12-28",
+   "yayinZamani": "2026-12-28T20:30:00+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "Wccftech’s Best Indie Games of 2026 – Games Like Mina the Hollower, Mewgenics, and Valheim Prove Devs Don’t Always Need a Blockbuster Budget",
+   "url": "https://wccftech.com/wccftech-best-indie-games-of-2026/",
+   "ozet": "It's no mystery that the indie category is a breed apart from everything else in gaming. Any genre can qualify here, but it has to be a self-published game from an independent developer, with a budget that doesn't get anywhere near triple-A territory. Given those resource constraints, indie develope",
    "grup": "Genel",
    "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Wireshark 5.0.1 Yayınlandı (27 Aralık Pazar)",
-   "ozetTr": "Wireshark 5.0.1 sürümü, 17 güvenlik açığını ve 8 hatayı gidermektedir.&#xd;"
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "Wccftech’in 2026 Yılı En İyi Bağımsız Oyunları – Mina the Hollower, Mewgenics ve Valheim Gibi Oyunlar, Geliştiricilerin Her Zaman Büyük Bütçeli Bir Oyuna İhtiyaç Duymadığını Kanıtlıyor",
+   "ozetTr": "İndie kategorisinin oyun dünyasındaki diğer her şeyden ayrı bir tür olduğu bir sır değil. Herhangi bir tür bu kategoriye girebilir, ancak oyunun bağımsız bir geliştirici tarafından kendi başına yayınlanmış olması ve bütçesinin AAA oyunlarınkine yaklaşmaması gerekir. Bu kaynak kısıtlamaları göz önüne alındığında, indie geliştiriciler"
   },
   {
    "id": "972da01cf7bf",
@@ -759,21 +757,6 @@
    "oncelik": 0,
    "baslikTr": "Wccftech’in 2026’nın En İyi Korku Oyunları – Tüyler ürpertici bir eğlence için yeni ve geri dönen kabuslar",
    "ozetTr": "Resident Evil ve Silent Hill serilerinde yeni oyunların piyasaya çıktığı bir yıl, korku türünün parladığı bir yıldır; ancak 2026, böyle olmasaydı bile dikkat çekici bir yıl olacaktı. Sevilen bir niş hayatta kalma-korku oyununun yeniden yapımı, kooperatif korku oyunlarında yeni bir dönemi başlatan bir stüdyonun geri dönüşü, bir"
-  },
-  {
-   "id": "96d88d6b1a2a",
-   "tarih": "2026-12-28",
-   "yayinZamani": "2026-12-28T16:32:01+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Microsoft CEO Satya Nadella Wants An “Emergency Brake” For AI Agents, Questions Whether The AI Boom Will Actually Leave People Better Off",
-   "url": "https://wccftech.com/microsoft-ceo-satya-nadella-wants-an-emergency-brake-for-ai-agents-questions-whether-the-ai-boom-will-actually-leave-people-better-off/",
-   "ozet": "Despite Microsoft's unprecedented investments in artificial intelligence infrastructure, CEO Satya Nadella is questioning whether the industry's relentless pursuit of increasingly intelligent AI models will necessarily translate into a better society. The executive is also calling for stringent exte",
-   "grup": "Microsoft",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Microsoft CEO’su Satya Nadella, yapay zeka ajanları için bir “acil durum freni” istiyor ve yapay zeka patlamasının insanların yaşamını gerçekten daha iyi hale getirip getirmeyeceğini sorguluyor",
-   "ozetTr": "Microsoft’un yapay zeka altyapısına yaptığı benzeri görülmemiş yatırımlara rağmen, CEO Satya Nadella, sektörün giderek daha akıllı yapay zeka modellerini durmaksızın kovalamasının mutlaka daha iyi bir toplum anlamına gelip gelmeyeceğini sorguluyor. Nadella ayrıca sıkı önlemler alınmasını da istiyor..."
   }
  ]
 }
