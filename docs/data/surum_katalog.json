@@ -2336,8 +2336,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.12",
-  "surum": "6.12.123",
-  "tarih": "2026-12-19",
+  "surum": "6.12.124",
+  "tarih": "2026-12-30",
   "destek": true,
   "eol": "2028-12-31",
   "grup": "Linux Kernel"
@@ -2402,8 +2402,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.6",
-  "surum": "6.6.166",
-  "tarih": "2026-12-19",
+  "surum": "6.6.167",
+  "tarih": "2026-12-30",
   "destek": true,
   "eol": "2027-12-31",
   "grup": "Linux Kernel"
@@ -2457,8 +2457,8 @@
   "ad": "linux",
   "kategori": "Cekirdek",
   "dal": "6.1",
-  "surum": "6.1.196",
-  "tarih": "2026-12-19",
+  "surum": "6.1.197",
+  "tarih": "2026-12-30",
   "destek": true,
   "eol": "2027-12-31",
   "grup": "Linux Kernel"
