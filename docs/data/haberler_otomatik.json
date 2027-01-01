@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T01:55:34+00:00",
+ "guncelleme": "2027-01-01T10:58:19+00:00",
  "kaynakDurumu": [
   {
    "kaynak": "BleepingComputer",
@@ -79,6 +79,54 @@
  ],
  "haberler": [
   {
+   "id": "7d423125f843",
+   "tarih": "2027-01-01",
+   "yayinZamani": "2027-01-01T10:13:17+00:00",
+   "kaynak": "GBHackers",
+   "baslik": "Zapier Suffers Data Breach, Warns of Potential Exposure of Sensitive Credentials",
+   "url": "https://gbhackers.com/zapier-data-breach/",
+   "ozet": "Zapier has disclosed a security incident in which an unauthorized third party used a Zapier team member&#8217;s account to reach Looker, its internal analytics tool. The attacker then queried customer records and Zap configuration data. The company published the bulletin on December 31, 2026, and sa",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "Zapier bir veri ihlali yaşadı ve hassas kimlik bilgilerinin açığa çıkma olasılığı konusunda uyarıda bulundu",
+   "ozetTr": "Zapier, yetkisiz bir üçüncü tarafın, şirketin dahili analiz aracı olan Looker’a erişmek için bir Zapier ekip üyesinin hesabını kullandığı bir güvenlik olayını açıkladı. Saldırgan daha sonra müşteri kayıtlarını ve Zap yapılandırma verilerini sorguladı. Şirket, bu konuyla ilgili bildiriyi 31 Aralık 2026 tarihinde yayınladı ve şunları söyledi:"
+  },
+  {
+   "id": "138a74fe84c8",
+   "tarih": "2027-01-01",
+   "yayinZamani": "2027-01-01T03:29:05+00:00",
+   "kaynak": "Cyber Security News",
+   "baslik": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations",
+   "url": "https://cybersecuritynews.com/zapier-data-breach/",
+   "ozet": "Zapier has confirmed a data breach involving customer records and automated workflow settings. In a December 31 security bulletin, the company said an unauthorized third party used a staff account to access Looker, its internal analytics tool. From March 30 through July 27, 2026, the third party use",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "Zapier, Müşteri Kayıtlarını ve Otomasyon Yapılandırmalarını Etkileyen Bir Veri İhlalini Doğruladı",
+   "ozetTr": "Zapier, müşteri kayıtlarını ve otomatik iş akışı ayarlarını içeren bir veri ihlalini doğruladı. Şirket, 31 Aralık tarihli bir güvenlik bülteninde, yetkisiz bir üçüncü tarafın, şirketin dahili analiz aracı olan Looker’a erişmek için bir çalışan hesabını kullandığını açıkladı. 30 Mart ile 27 Temmuz 2026 tarihleri arasında, söz konusu üçüncü tarafın kullanımı"
+  },
+  {
+   "id": "888326b900ea",
+   "tarih": "2027-01-01",
+   "yayinZamani": "2027-01-01T02:03:26+00:00",
+   "kaynak": "The Hacker News",
+   "baslik": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "ozet": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI ",
+   "grup": "Genel",
+   "kategori": "Veri İhlali",
+   "akis": "siber",
+   "oncelik": 110,
+   "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
+   "baslikTr": "ThreatsDay: FBI’da Veri Sızıntısı, Rekor Sayıda OpenSSH Güvenlik Güncellemesi, Yapay Zeka Destekli Fidye Yazılımı ve 17 Haber Daha",
+   "ozetTr": "Bu haftaki suç raporlarında adı geçen bazı yazılımlar, para ödeyerek bile seve seve satın alacağınız türden. Örneğin, uzaktan destek araçları. Bunları ağlara sızmak için kullananların kendi araçlarını geliştirmeleri için pek bir neden yok. Dijital cüzdanları daha güvenli hale getirmek amacıyla yapılan bir güncelleme bile, sonuçta kullanıcılara milyonlarca dolara mal oldu. Yapay Zeka "
+  },
+  {
    "id": "c8f2ccc2645e",
    "tarih": "2026-12-31",
    "yayinZamani": "2026-12-31T17:33:02+00:00",
@@ -157,6 +205,22 @@
    "oncelikNedeni": "Veri koruma veya ihlal bildirimi",
    "baslikTr": "Zoho, Hackerların İki Çalışan Hesabını Ele Geçirmesinin Ardından Veri İhlalini Doğruladı",
    "ozetTr": "Zoho, 30 Aralık 2026 tarihinde, bilgisayar korsanlarının iki çalışan hesabını ele geçirip bunlardan birini kullanarak şirket içi müşteri kayıt sisteminden bilgi kopyalaması üzerine bir veri ihlali yaşandığını doğruladı. Şirket, Zoho uygulamalarında depolanan müşteri şifrelerinin, oturum açma jetonlarının ve iş verilerinin tehlikeye girmediğini belirtti. Bu,"
+  },
+  {
+   "id": "8b38d9f6c310",
+   "tarih": "2027-01-01",
+   "yayinZamani": "2027-01-01T05:47:13+00:00",
+   "kaynak": "The Hacker News",
+   "baslik": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "ozet": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vuln",
+   "grup": "Genel",
+   "kategori": "Zafiyet",
+   "akis": "siber",
+   "oncelik": 105,
+   "oncelikNedeni": "Önemli zafiyet veya resmî güvenlik duyurusu",
+   "baslikTr": "CISA, Aktif Olarak Sömürülen HaloPSA Güvenlik Açığını 3 Ocak’a Kadar Gidermeleri İçin Federal Kurumlara Talimat Verdi",
+   "ozetTr": "ABD Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA), tehdit aktörlerinin HaloPSA platformunda yeni yamalanmış bir güvenlik açığını aktif olarak istismar ettiğini doğruladı. Ajans, Perşembe günü, Halo2Shell olarak adlandırılan CVE-2026-160777 (CVSS v4 puanı: 9,3) numaralı güvenlik açığını, \"Bilinen Sömürülen Güvenlik Açıkları\" listesine ekledi."
   },
   {
    "id": "96396d344e9c",
@@ -501,21 +565,6 @@
    "ozetTr": "Birkaç hafta önce podcast’te duyurduğum gibi, Internet Storm Center Direktörü ve SANS.edu Koleji Araştırma Dekanı olarak görevim yıl sonunda sona erecek. Bu vesileyle, Internet Storm Center’ın neden ve nasıl yoluna devam edeceğini açıklamak istiyorum.&#xd;"
   },
   {
-   "id": "c925fe82a2ab",
-   "tarih": "2026-12-31",
-   "yayinZamani": "2026-12-31T11:54:01+00:00",
-   "kaynak": "The Hacker News",
-   "baslik": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-   "ozet": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workf",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "GitHub, CI/CD iş akışlarını tehlikeye atabilecek ve Actions hizmetini geçici olarak kesintiye uğratan bir güvenlik açığını gidermek için acele ediyor",
-   "ozetTr": "GitHub Çarşamba günü, bir siber saldırganın bazı Actions iş akışlarını ele geçirmesine yol açabilecek potansiyel bir güvenlik sorununu gidermek için derhal harekete geçtiğini açıkladı. \"Dün gece, bir siber saldırganın belirli Actions iş akışlarını ele geçirmesine yol açabilecek potansiyel bir güvenlik sorunundan haberdar olduk.\""
-  },
-  {
    "id": "9de55f857dce",
    "tarih": "2026-12-31",
    "yayinZamani": "2026-12-31T10:47:21+00:00",
@@ -559,21 +608,6 @@
    "oncelik": 50,
    "baslikTr": "Sosyal Mühendislik Saldırısı Sonucu Zoho Müşteri Verileri Çalındı",
    "ozetTr": "Bilgisayar korsanları, iki çalışan hesabını ele geçirdi ve bunları kullanarak Zoho’nun sistemlerinden müşteri bilgilerini kopyaladı. “Zoho Müşteri Verileri Sosyal Mühendislik Saldırısıyla Çalındı” başlıklı yazı ilk olarak SecurityWeek’te yayınlandı."
-  },
-  {
-   "id": "b0f0f1532c1e",
-   "tarih": "2026-12-31",
-   "yayinZamani": "2026-12-31T08:34:19+00:00",
-   "kaynak": "The Hacker News",
-   "baslik": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-   "ozet": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ",
-   "grup": "Google",
-   "kategori": "Genel",
-   "akis": "siber",
-   "oncelik": 50,
-   "baslikTr": "Google, Desteklenen Android 12 ve Daha Yeni Cihazlar İçin Kuantum Sonrası TLS Korumasını Hayata Geçiriyor",
-   "ozetTr": "Google, gelecekte ortaya çıkabilecek bir kuantum bilgisayarın oluşturduğu tehditle mücadele etmek amacıyla Android’in ağ yığınını kuantum saldırılarına karşı dayanıklı hale getireceğini duyurdu. Bu amaçla, teknoloji devi, klasik X25519 ile NIST'in "
   },
   {
    "id": "d5d62ae2917e",
@@ -666,6 +700,36 @@
    "ozetTr": "Google, bir saldırganın bir çalışanın kimlik bilgilerine ilişkin bir güvenlik açığını istismar ederek Gemini 4 Hydrogen ve Carbon'dan kod çaldığını doğruladı. Kullanıcı verileri bu olaydan etkilenmedi."
   },
   {
+   "id": "61968895a2b0",
+   "tarih": "2027-01-01",
+   "yayinZamani": "2027-01-01T10:00:00+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "Skyblivion Project Manager Rebelzize Says Every Flower, Mud Crab, and Bandit Was Hand-Placed in the Oblivion Remake Launching March 20, 2027",
+   "url": "https://wccftech.com/skyblivion-hand-placed-oblivion-remake-march-20-2027/",
+   "ozet": "The very first news of 2027 is one Oblivion and Skyrim fans have been waiting for a long time: Skyblivion finally has a release date. The ambitious total conversion mod that brings The Elder Scrolls IV: Oblivion to the more recent engine of The Elder Scrolls V: Skyrim has been in the works for nearl",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "Skyblivion Proje Yöneticisi Rebelzize, 20 Mart 2027’de piyasaya çıkacak Oblivion yeniden yapımında her çiçeğin, çamur yengeçlerinin ve haydutların tek tek elle yerleştirildiğini söyledi",
+   "ozetTr": "2027 yılının ilk haberi, Oblivion ve Skyrim hayranlarının uzun süredir beklediği bir haber: Skyblivion’un nihayet bir çıkış tarihi belli oldu. The Elder Scrolls IV: Oblivion'u The Elder Scrolls V: Skyrim'in daha yeni motoruna taşıyan bu iddialı tam dönüşüm modu, neredeyse"
+  },
+  {
+   "id": "3e25fc6bd835",
+   "tarih": "2027-01-01",
+   "yayinZamani": "2027-01-01T09:19:37+00:00",
+   "kaynak": "Wccftech",
+   "baslik": "Intel Has A Way To Fix Laptop Coil Whine Using Built-In Microphones And Dynamic Voltage Tuning, Without Sacrificing Performance And Adding Up To 30 Minutes Of Battery",
+   "url": "https://wccftech.com/intel-patent-reduce-laptop-coil-whine-dynamic-voltage-control/",
+   "ozet": "Coil whine emanating from laptops isn’t necessarily indicative of hardware failure, but it can definitely create panic for users who believe that this noise is something out of the ordinary. To address this problem, Intel has published a new patent application, which outlines a smart way to tackle o",
+   "grup": "Genel",
+   "kategori": "Genel",
+   "akis": "dijital",
+   "oncelik": 0,
+   "baslikTr": "Intel, performanstan ödün vermeden ve pil ömrünü 30 dakikaya kadar uzatmadan, yerleşik mikrofonlar ve Dinamik Gerilim Ayarlaması (DVT) teknolojisini kullanarak dizüstü bilgisayarlardaki bobin uğultusunu gidermenin bir yolunu buldu.",
+   "ozetTr": "Dizüstü bilgisayarlardan gelen bobin uğultusu, her zaman donanım arızasına işaret etmez; ancak bu sesin olağan dışı bir durum olduğunu düşünen kullanıcılar için kesinlikle paniğe yol açabilir. Bu sorunu çözmek amacıyla Intel, bu sorunu ele almanın akıllı bir yolunu özetleyen yeni bir patent başvurusu yayınladı."
+  },
+  {
    "id": "2f6746243ba3",
    "tarih": "2026-12-31",
    "yayinZamani": "2026-12-31T21:40:49+00:00",
@@ -709,36 +773,6 @@
    "oncelik": 0,
    "baslikTr": "Yeni açık kaynaklı Blender render motoru Tambora, oyunlara optimize edilmiş ışın izleme teknolojisini kullanıyor ve animasyon render sürelerini saatlerden dakikalara indiriyor",
    "ozetTr": "Bağımsız yazılım geliştiricisi ZDisket, Blender için ücretsiz ve açık kaynaklı bir render motoru olan Tambora’yı piyasaya sürdü. Bu motor, 3D sanatçılarına modern video oyunu ışın izleme tekniklerini ve Intel’in yapay zeka destekli Open Image Denoise 3.0 teknolojisini sunarak animasyon render sürecini önemli ölçüde hızlandırıyor ve gerçek zamanlı ra"
-  },
-  {
-   "id": "13c24f247c0a",
-   "tarih": "2026-12-31",
-   "yayinZamani": "2026-12-31T16:53:12+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "Xiaomi President Lu Weibing Celebrates A Massive 2026, But Shares A Grim 2027 Outlook For Consumer DRAM & Memory Prices, Which Cost 400% More In Q3 Alone",
-   "url": "https://wccftech.com/xiaomi-lu-weibing-2026-review-2027-dram-memory-prices/",
-   "ozet": "Xiaomi is about to close out 2026 by reflecting on a landmark year of technological breakthroughs. Unfortunately, the celebration will be short-lived because the company’s mobile business will continue to be adversely affected by rising DRAM prices heading into 2027. In a year-end review published o",
-   "grup": "Microsoft",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "Xiaomi Başkanı Lu Weibing, 2026 yılı için büyük bir başarıya imza attığını kutlarken, tüketici DRAM ve bellek fiyatları konusunda 2027 için karamsar bir öngörü paylaştı; bu fiyatlar yalnızca üçüncü çeyrekte %400 artış gösterdi",
-   "ozetTr": "Xiaomi, teknolojik atılımlarla dolu dönüm noktası niteliğindeki bir yılı geride bırakarak 2026’yı tamamlamak üzere. Ne yazık ki, bu kutlama kısa süreli olacak; zira şirketin mobil iş kolu, 2027’ye girerken artan DRAM fiyatlarından olumsuz etkilenmeye devam edecek. Yayınlanan bir yıl sonu değerlendirmesinde..."
-  },
-  {
-   "id": "dec07293f5fd",
-   "tarih": "2026-12-31",
-   "yayinZamani": "2026-12-31T15:31:57+00:00",
-   "kaynak": "Wccftech",
-   "baslik": "iPhone 3G Goes From Potential E-Waste Into A Fully Functional Web Server; Modder Uses 30-Pin Connector To Deliver A Proper Working Site",
-   "url": "https://wccftech.com/iphone-3g-2009-turned-into-web-server-reddit/",
-   "ozet": "A 17-year-old iPhone 3G or any other device that’s still functioning is honestly a miracle for two things: it has remained operational way past its life cycle, and somehow the owner resisted the temptation of trashing it when he or she upgraded to a newer model. One individual has taken the more res",
-   "grup": "Genel",
-   "kategori": "Genel",
-   "akis": "dijital",
-   "oncelik": 0,
-   "baslikTr": "iPhone 3G, potansiyel bir elektronik atık olmaktan çıkıp tam işlevsel bir web sunucusuna dönüştü; modifiye uzmanı, düzgün çalışan bir web sitesi sunmak için 30 pimli konektörü kullandı",
-   "ozetTr": "17 yaşındaki bir iPhone 3G ya da hâlâ çalışır durumda olan herhangi bir cihaz, iki açıdan gerçekten bir mucize sayılır: kullanım ömrünü çoktan aşmış olmasına rağmen hâlâ çalışır durumda ve sahibi, daha yeni bir modele geçtiğinde onu çöpe atma isteğine bir şekilde direnmiş. Bir kişi ise daha cesur bir adım atmış..."
   }
  ]
 }
